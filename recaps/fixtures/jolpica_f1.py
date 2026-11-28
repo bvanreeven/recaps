@@ -34,6 +34,7 @@ COUNTRIES_NL = {
     "United Kingdom": "Verenigd Koninkrijk", "Belgium": "België", "Hungary": "Hongarije", "Netherlands": "Nederland",
     "Azerbaijan": "Azerbeidzjan", "Singapore": "Singapore", "Mexico": "Mexico", "Brazil": "Brazilië",
     "Qatar": "Qatar", "UAE": "Verenigde Arabische Emiraten", "Malaysia": "Maleisië", "Portugal": "Portugal",
+    "Turkey": "Turkije", "Türkiye": "Turkije",
 }
 
 

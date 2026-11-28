@@ -1,12 +1,19 @@
 {% extends "base.html" %}
 {% from "macros.html" import weekend_card %}
+{% macro season_links(entry) %}
+{% if entry.seasons|length > 1 %}
+<nav class="seasons">
+  {% for s in entry.seasons %}<a href="{{ root }}{{ season_url(current_sport, entry.competition, s) }}"{% if s == entry.season_id %} aria-current="page"{% endif %}>{{ s|season_label }}</a>{% endfor %}
+</nav>
+{% endif %}
+{% endmacro %}
 {% block content %}
 <h1>{{ current_sport.name }}</h1>
 {% for entry in entries %}
 <p class="season-line">
   Seizoen {{ entry.season_id|season_label }}
   {%- if entry.events %} · <span class="progress" data-total="{{ entry.events|length }}">{{ entry.finished }} van {{ entry.events|length }} races verreden</span>{% endif %}
-  {%- for s in entry.pending_seasons %} · kalender {{ s|season_label }} nog niet bekend{% endfor %}
+  {%- for s in entry.pending_seasons %} · kalender {{ s|season_label }} volgt{% endfor %}
 </p>
 
 {% if entry.events %}
@@ -20,7 +27,10 @@
 </section>
 
 <section>
-  <h2>Kalender {{ entry.season_id|season_label }}</h2>
+  <div class="section-head">
+    <h2>Kalender {{ entry.season_id|season_label }}</h2>
+    {{ season_links(entry) }}
+  </div>
   <div class="tiles">
     {% for event in entry.events %}
     {% set race = event.sessions|selectattr("id", "equalto", "race")|first %}
@@ -32,12 +42,8 @@
     {% endfor %}
   </div>
 </section>
-{% endif %}
-
-{% if entry.seasons|length > 1 %}
-<nav class="seasons">
-  {% for s in entry.seasons %}<a href="{{ root }}{{ season_url(current_sport, entry.competition, s) }}"{% if s == entry.season_id %} aria-current="page"{% endif %}>{{ s|season_label }}</a>{% endfor %}
-</nav>
+{% else %}
+{{ season_links(entry) }}
 {% endif %}
 {% endfor %}
 {% endblock %}

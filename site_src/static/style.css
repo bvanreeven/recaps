@@ -387,6 +387,9 @@ button { font: inherit; cursor: pointer; }
 
 .season-line { color: var(--muted); margin: -4px 0 16px; }
 
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 28px 0 8px; }
+.section-head h2 { margin: 0; }
+
 .features { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .feature .kicker {
   margin: 0 0 -4px;
