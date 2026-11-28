@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "macros.html" import hub_row, logo %}
+{% block content %}
+<h1>{{ current_sport.name }}</h1>
+<section class="leagues">
+  {% for tile in tiles %}
+  {% set latest = tile.latest %}
+  <article class="league size-{{ tile.size }}" data-latest-videos="{{ tile.latest_videos|join('|') }}">
+    <a class="league-head" href="{{ root }}{{ tile.url }}">
+      {% if tile.logo %}
+      <span class="league-logo">{{ logo(root, tile.competition.id) }}</span>
+      {% endif %}
+      <span class="league-title">
+        <span class="league-name">{{ tile.competition.name }}</span>
+        <span class="league-season">{{ tile.season_id|season_label }}</span>
+      </span>
+      <span class="league-badge" hidden></span>
+    </a>
+    <dl class="league-facts">
+      {% if latest and tile.size != "small" %}
+      <div><dt>Laatste ronde</dt><dd>{{ latest[0].start|short_date }}{% if latest[0].start|short_date != latest[-1].start|short_date %} – {{ latest[-1].start|short_date }}{% endif %} · {{ latest|length }} {{ "samenvatting" if latest|length == 1 else "samenvattingen" }}</dd></div>
+      {% endif %}
+      <div class="league-next" data-starts="{{ tile.next_starts|join(' ') }}"><dt>Volgende</dt><dd>{{ tile.next_starts[0]|next_label if tile.next_starts else "Geen wedstrijden gepland" }}</dd></div>
+    </dl>
+    {% if tile.size == "large" and latest %}
+    <div class="league-rows" data-limit="4">
+      {% for event in latest|reverse %}{{ hub_row(tile, event, event.start|short_date) }}{% endfor %}
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

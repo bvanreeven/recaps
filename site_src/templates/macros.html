@@ -1,0 +1,69 @@
+{% macro sport_icon(sport_id) %}
+{% if sport_id == "voetbal" %}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.2l4.6 3.3-1.8 5.4H9.2l-1.8-5.4z"/><path d="M12 2.5v4.7M16.6 10.5l4.4-1.6M14.8 15.9l2.8 3.8M9.2 15.9l-2.8 3.8M7.4 10.5L3 8.9"/></svg>
+{% elif sport_id == "f1" %}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3.5"/><path d="M5 4h14v10H5z"/><path d="M5 4h3.5v3.3H5zM12 4h3.5v3.3H12zM8.5 7.3H12v3.4H8.5zM15.5 7.3H19v3.4h-3.5zM5 10.7h3.5V14H5zM12 10.7h3.5V14H12z" fill="currentColor" stroke="none"/></svg>
+{% endif %}
+{% endmacro %}
+
+{% macro logo(root, competition_id) %}
+<img class="logo-light" src="{{ root }}static/logos/{{ competition_id }}.png" alt="" width="128" height="128">
+<img class="logo-dark" src="{{ root }}static/logos/{{ competition_id }}-dark.png" alt="" width="128" height="128">
+{% endmacro %}
+
+{% macro video_link(video, text, cls="play") %}
+<a class="{{ cls }}" href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener" data-video="{{ video.id }}" title="{{ video.channel }} · opent op YouTube">{{ text }}</a>
+{% endmacro %}
+
+{% macro session_actions(session, text) %}
+{% if session.videos %}
+{{ video_link(session.videos[0], "▶ " ~ text ~ " · " ~ session.videos[0].channel|short_channel) }}
+{% for alt in session.videos[1:] %}{{ video_link(alt, alt.channel|short_channel, "alt") }}{% endfor %}
+{% else %}
+<span class="pending" data-start="{{ session.start }}">{{ text }}</span>
+{% endif %}
+{% endmacro %}
+
+{% set LEGS = {"1st Leg": "heen", "2nd Leg": "terug"} %}
+
+{% macro match_label(event) %}{{ event.home.display }} – {{ event.away.display }}{% endmacro %}
+
+{% macro match_row(event) %}
+<div class="match{% if event.status in ['postponed', 'cancelled', 'abandoned'] %} off{% endif %}">
+  <time datetime="{{ event.start }}">{{ event.start|local_time }}</time>
+  <span class="teams">
+    <span class="home">{{ event.home.display }}</span><span class="dash">–</span><span class="away">{{ event.away.display }}</span>
+    {% if event.leg %}<small class="tag">{{ LEGS.get(event.leg, event.leg) }}</small>{% endif %}
+    {% if event.status == 'postponed' %}<small class="tag">uitgesteld</small>{% elif event.status in ['cancelled', 'abandoned'] %}<small class="tag">afgelast</small>{% endif %}
+  </span>
+  <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
+</div>
+{% endmacro %}
+
+{% macro weekend_card(event, anchor=true, countdown=false) %}
+<article class="weekend"{% if anchor %} id="ronde-{{ event.round }}" data-context="{{ event.name }}"{% endif %} data-date="{{ event.end|local_date_iso }}">
+  <header>
+    <h3>{{ event.name }}</h3>
+    <span class="meta">Ronde {{ event.round }} · {{ event.location }} · {{ event.start|short_date }} – {{ event.end|short_date }}</span>
+  </header>
+  <div class="sessions">
+    {% for session in event.sessions %}
+    <div class="session">
+      <time datetime="{{ session.start }}">{{ session.start|short_date }} {{ session.start|local_time }}{% if countdown %} <span class="countdown" data-start="{{ session.start }}"></span>{% endif %}</time>
+      <span class="actions">{{ session_actions(session, session.label) }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</article>
+{% endmacro %}
+
+{% macro hub_row(entry, event, when) %}
+<div class="match hub-row">
+  <time datetime="{{ event.start }}">{{ when }}</time>
+  <span class="teams">
+    {% if event.stage and event.stage != entry.main_stage %}<small class="comp">{{ event.stage }}</small>{% endif %}
+    {{ match_label(event) }}
+  </span>
+  <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
+</div>
+{% endmacro %}

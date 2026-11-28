@@ -1,0 +1,8968 @@
+{
+ "sport": "voetbal",
+ "competition": "champions-league",
+ "season": "2026-27",
+ "updated": "2026-11-28T19:16:39Z",
+ "events": [
+  {
+   "id": "espn:401877823",
+   "kind": "match",
+   "start": "2026-07-07T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17856",
+    "provider_name": "Lincoln Red Imps",
+    "names": [
+     "Lincoln Red Imps",
+     "Red Imps"
+    ],
+    "abbreviation": "LRI",
+    "display": "Lincoln Red Imps"
+   },
+   "away": {
+    "id": "espn:20703",
+    "provider_name": "Inter D'Escaldes",
+    "names": [
+     "Inter D'Escaldes"
+    ],
+    "abbreviation": "IDE",
+    "display": "Inter D'Escaldes"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877829",
+   "kind": "match",
+   "start": "2026-07-07T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:576",
+    "provider_name": "The New Saints",
+    "names": [
+     "The New Saints"
+    ],
+    "abbreviation": "TNS",
+    "display": "The New Saints"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877831",
+   "kind": "match",
+   "start": "2026-07-07T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "away": {
+    "id": "espn:19243",
+    "provider_name": "Drita Gjilan",
+    "names": [
+     "Drita Gjilan"
+    ],
+    "abbreviation": "DRI",
+    "display": "Drita Gjilan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877833",
+   "kind": "match",
+   "start": "2026-07-07T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "away": {
+    "id": "espn:19246",
+    "provider_name": "Riga FC",
+    "names": [
+     "Riga FC"
+    ],
+    "abbreviation": "RIG",
+    "display": "Riga FC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877832",
+   "kind": "match",
+   "start": "2026-07-07T17:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:560",
+    "provider_name": "Vardar",
+    "names": [
+     "Vardar"
+    ],
+    "abbreviation": "VAR",
+    "display": "Vardar"
+   },
+   "away": {
+    "id": "espn:8169",
+    "provider_name": "KuPS Kuopio",
+    "names": [
+     "KuPS Kuopio"
+    ],
+    "abbreviation": "KUPS",
+    "display": "KuPS Kuopio"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877826",
+   "kind": "match",
+   "start": "2026-07-07T17:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7857",
+    "provider_name": "Floriana FC",
+    "names": [
+     "Floriana",
+     "Floriana FC"
+    ],
+    "abbreviation": "FLO",
+    "display": "Floriana FC"
+   },
+   "away": {
+    "id": "espn:2564",
+    "provider_name": "Shamrock Rovers",
+    "names": [
+     "Shamrock",
+     "Shamrock Rovers"
+    ],
+    "abbreviation": "SHR",
+    "display": "Shamrock Rovers"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877828",
+   "kind": "match",
+   "start": "2026-07-07T18:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20710",
+    "provider_name": "Borac Banja Luka",
+    "names": [
+     "Borac",
+     "Borac Banja Luka"
+    ],
+    "abbreviation": "BBL",
+    "display": "Borac Banja Luka"
+   },
+   "away": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T18:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877834",
+   "kind": "match",
+   "start": "2026-07-07T18:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8591",
+    "provider_name": "Tre Fiori",
+    "names": [
+     "Tre Fiori"
+    ],
+    "abbreviation": "TREF",
+    "display": "Tre Fiori"
+   },
+   "away": {
+    "id": "espn:20039",
+    "provider_name": "Larne",
+    "names": [
+     "Larne"
+    ],
+    "abbreviation": "LAR",
+    "display": "Larne"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T18:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877978",
+   "kind": "match",
+   "start": "2026-07-07T18:45:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2547",
+    "provider_name": "KI Klaksvik",
+    "names": [
+     "KI Klaksvik"
+    ],
+    "abbreviation": "KLA",
+    "display": "KI Klaksvik"
+   },
+   "away": {
+    "id": "espn:131796",
+    "provider_name": "FC Atert Bissen",
+    "names": [
+     "Atert",
+     "FC Atert Bissen"
+    ],
+    "abbreviation": "ATB",
+    "display": "FC Atert Bissen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877827",
+   "kind": "match",
+   "start": "2026-07-07T19:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8249",
+    "provider_name": "Vikingur Reykjavik",
+    "names": [
+     "Vikingur",
+     "Vikingur Reykjavik"
+    ],
+    "abbreviation": "VIK",
+    "display": "Vikingur Reykjavik"
+   },
+   "away": {
+    "id": "espn:12367",
+    "provider_name": "Györi ETO FC",
+    "names": [
+     "Györi ETO",
+     "Györi ETO FC"
+    ],
+    "abbreviation": "GYR",
+    "display": "Györi ETO FC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-07T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877824",
+   "kind": "match",
+   "start": "2026-07-08T15:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "away": {
+    "id": "espn:8281",
+    "provider_name": "FK Sutjeska",
+    "names": [
+     "FK Sutjeska"
+    ],
+    "abbreviation": "SUT",
+    "display": "FK Sutjeska"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-08T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877825",
+   "kind": "match",
+   "start": "2026-07-08T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:12146",
+    "provider_name": "Flora",
+    "names": [
+     "Flora"
+    ],
+    "abbreviation": "FLO",
+    "display": "Flora"
+   },
+   "away": {
+    "id": "espn:20025",
+    "provider_name": "Iberia 1999",
+    "names": [
+     "Iberia 1999"
+    ],
+    "abbreviation": "IBE",
+    "display": "Iberia 1999"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-08T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877830",
+   "kind": "match",
+   "start": "2026-07-08T17:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19250",
+    "provider_name": "Petrocub",
+    "names": [
+     "Petrocub"
+    ],
+    "abbreviation": "PET",
+    "display": "Petrocub"
+   },
+   "away": {
+    "id": "espn:21943",
+    "provider_name": "Egnatia",
+    "names": [
+     "Egnatia"
+    ],
+    "abbreviation": "EGN",
+    "display": "Egnatia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-08T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877979",
+   "kind": "match",
+   "start": "2026-07-08T17:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:131794",
+    "provider_name": "ML Vitebsk",
+    "names": [
+     "ML Vitebsk"
+    ],
+    "abbreviation": "MLV",
+    "display": "ML Vitebsk"
+   },
+   "away": {
+    "id": "espn:8089",
+    "provider_name": "Universitatea Craiova",
+    "names": [
+     "Craiova",
+     "Universitatea Craiova"
+    ],
+    "abbreviation": "CRA",
+    "display": "Universitatea Craiova"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-08T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877820",
+   "kind": "match",
+   "start": "2026-07-14T15:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8169",
+    "provider_name": "KuPS Kuopio",
+    "names": [
+     "KuPS Kuopio"
+    ],
+    "abbreviation": "KUPS",
+    "display": "KuPS Kuopio"
+   },
+   "away": {
+    "id": "espn:560",
+    "provider_name": "Vardar",
+    "names": [
+     "Vardar"
+    ],
+    "abbreviation": "VAR",
+    "display": "Vardar"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877811",
+   "kind": "match",
+   "start": "2026-07-14T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20703",
+    "provider_name": "Inter D'Escaldes",
+    "names": [
+     "Inter D'Escaldes"
+    ],
+    "abbreviation": "IDE",
+    "display": "Inter D'Escaldes"
+   },
+   "away": {
+    "id": "espn:17856",
+    "provider_name": "Lincoln Red Imps",
+    "names": [
+     "Lincoln Red Imps",
+     "Red Imps"
+    ],
+    "abbreviation": "LRI",
+    "display": "Lincoln Red Imps"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877813",
+   "kind": "match",
+   "start": "2026-07-14T16:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20025",
+    "provider_name": "Iberia 1999",
+    "names": [
+     "Iberia 1999"
+    ],
+    "abbreviation": "IBE",
+    "display": "Iberia 1999"
+   },
+   "away": {
+    "id": "espn:12146",
+    "provider_name": "Flora",
+    "names": [
+     "Flora"
+    ],
+    "abbreviation": "FLO",
+    "display": "Flora"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877815",
+   "kind": "match",
+   "start": "2026-07-14T17:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:12367",
+    "provider_name": "Györi ETO FC",
+    "names": [
+     "Györi ETO",
+     "Györi ETO FC"
+    ],
+    "abbreviation": "GYR",
+    "display": "Györi ETO FC"
+   },
+   "away": {
+    "id": "espn:8249",
+    "provider_name": "Vikingur Reykjavik",
+    "names": [
+     "Vikingur",
+     "Vikingur Reykjavik"
+    ],
+    "abbreviation": "VIK",
+    "display": "Vikingur Reykjavik"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877821",
+   "kind": "match",
+   "start": "2026-07-14T17:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19246",
+    "provider_name": "Riga FC",
+    "names": [
+     "Riga FC"
+    ],
+    "abbreviation": "RIG",
+    "display": "Riga FC"
+   },
+   "away": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877816",
+   "kind": "match",
+   "start": "2026-07-14T17:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "away": {
+    "id": "espn:20710",
+    "provider_name": "Borac Banja Luka",
+    "names": [
+     "Borac",
+     "Borac Banja Luka"
+    ],
+    "abbreviation": "BBL",
+    "display": "Borac Banja Luka"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877817",
+   "kind": "match",
+   "start": "2026-07-14T17:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:576",
+    "provider_name": "The New Saints",
+    "names": [
+     "The New Saints"
+    ],
+    "abbreviation": "TNS",
+    "display": "The New Saints"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877819",
+   "kind": "match",
+   "start": "2026-07-14T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19243",
+    "provider_name": "Drita Gjilan",
+    "names": [
+     "Drita Gjilan"
+    ],
+    "abbreviation": "DRI",
+    "display": "Drita Gjilan"
+   },
+   "away": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877814",
+   "kind": "match",
+   "start": "2026-07-14T19:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2564",
+    "provider_name": "Shamrock Rovers",
+    "names": [
+     "Shamrock",
+     "Shamrock Rovers"
+    ],
+    "abbreviation": "SHR",
+    "display": "Shamrock Rovers"
+   },
+   "away": {
+    "id": "espn:7857",
+    "provider_name": "Floriana FC",
+    "names": [
+     "Floriana",
+     "Floriana FC"
+    ],
+    "abbreviation": "FLO",
+    "display": "Floriana FC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877822",
+   "kind": "match",
+   "start": "2026-07-14T19:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20039",
+    "provider_name": "Larne",
+    "names": [
+     "Larne"
+    ],
+    "abbreviation": "LAR",
+    "display": "Larne"
+   },
+   "away": {
+    "id": "espn:8591",
+    "provider_name": "Tre Fiori",
+    "names": [
+     "Tre Fiori"
+    ],
+    "abbreviation": "TREF",
+    "display": "Tre Fiori"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-14T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877976",
+   "kind": "match",
+   "start": "2026-07-15T17:30:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8089",
+    "provider_name": "Universitatea Craiova",
+    "names": [
+     "Craiova",
+     "Universitatea Craiova"
+    ],
+    "abbreviation": "CRA",
+    "display": "Universitatea Craiova"
+   },
+   "away": {
+    "id": "espn:131794",
+    "provider_name": "ML Vitebsk",
+    "names": [
+     "ML Vitebsk"
+    ],
+    "abbreviation": "MLV",
+    "display": "ML Vitebsk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-15T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877977",
+   "kind": "match",
+   "start": "2026-07-15T18:15:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:131796",
+    "provider_name": "FC Atert Bissen",
+    "names": [
+     "Atert",
+     "FC Atert Bissen"
+    ],
+    "abbreviation": "ATB",
+    "display": "FC Atert Bissen"
+   },
+   "away": {
+    "id": "espn:2547",
+    "provider_name": "KI Klaksvik",
+    "names": [
+     "KI Klaksvik"
+    ],
+    "abbreviation": "KLA",
+    "display": "KI Klaksvik"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-15T18:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877812",
+   "kind": "match",
+   "start": "2026-07-15T19:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8281",
+    "provider_name": "FK Sutjeska",
+    "names": [
+     "FK Sutjeska"
+    ],
+    "abbreviation": "SUT",
+    "display": "FK Sutjeska"
+   },
+   "away": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-15T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877818",
+   "kind": "match",
+   "start": "2026-07-15T19:00:00Z",
+   "stage": "1e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21943",
+    "provider_name": "Egnatia",
+    "names": [
+     "Egnatia"
+    ],
+    "abbreviation": "EGN",
+    "display": "Egnatia"
+   },
+   "away": {
+    "id": "espn:19250",
+    "provider_name": "Petrocub",
+    "names": [
+     "Petrocub"
+    ],
+    "abbreviation": "PET",
+    "display": "Petrocub"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-15T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891563",
+   "kind": "match",
+   "start": "2026-07-21T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20025",
+    "provider_name": "Iberia 1999",
+    "names": [
+     "Iberia 1999"
+    ],
+    "abbreviation": "IBE",
+    "display": "Iberia 1999"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891564",
+   "kind": "match",
+   "start": "2026-07-21T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20301",
+    "provider_name": "Mjällby AIF",
+    "names": [
+     "Mjällby",
+     "Mjällby AIF"
+    ],
+    "abbreviation": "MJA",
+    "display": "Mjällby AIF"
+   },
+   "away": {
+    "id": "espn:17856",
+    "provider_name": "Lincoln Red Imps",
+    "names": [
+     "Lincoln Red Imps",
+     "Red Imps"
+    ],
+    "abbreviation": "LRI",
+    "display": "Lincoln Red Imps"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891587",
+   "kind": "match",
+   "start": "2026-07-21T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:8169",
+    "provider_name": "KuPS Kuopio",
+    "names": [
+     "KuPS Kuopio"
+    ],
+    "abbreviation": "KUPS",
+    "display": "KuPS Kuopio"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891670",
+   "kind": "match",
+   "start": "2026-07-21T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "away": {
+    "id": "espn:2564",
+    "provider_name": "Shamrock Rovers",
+    "names": [
+     "Shamrock",
+     "Shamrock Rovers"
+    ],
+    "abbreviation": "SHR",
+    "display": "Shamrock Rovers"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877837",
+   "kind": "match",
+   "start": "2026-07-21T17:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7853",
+    "provider_name": "AGF",
+    "names": [
+     "AGF"
+    ],
+    "abbreviation": "AGF",
+    "display": "AGF"
+   },
+   "away": {
+    "id": "espn:2990",
+    "provider_name": "Lech Poznan",
+    "names": [
+     "Lech Poznan"
+    ],
+    "abbreviation": "LECH",
+    "display": "Lech Poznan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877768",
+   "kind": "match",
+   "start": "2026-07-21T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:8180",
+    "provider_name": "Gornik Zabrze",
+    "names": [
+     "Gornik Zabrz",
+     "Gornik Zabrze"
+    ],
+    "abbreviation": "GOR",
+    "display": "Gornik Zabrze"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877769",
+   "kind": "match",
+   "start": "2026-07-21T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3024",
+    "provider_name": "FC Thun",
+    "names": [
+     "FC Thun"
+    ],
+    "abbreviation": "THUN",
+    "display": "FC Thun"
+   },
+   "away": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877836",
+   "kind": "match",
+   "start": "2026-07-21T18:30:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3746",
+    "provider_name": "SK Sturm Graz",
+    "names": [
+     "SK Sturm Graz",
+     "Sturm Graz"
+    ],
+    "abbreviation": "STG",
+    "display": "SK Sturm Graz"
+   },
+   "away": {
+    "id": "espn:262",
+    "provider_name": "Heart of Midlothian",
+    "names": [
+     "Heart of Midlothian",
+     "Hearts"
+    ],
+    "abbreviation": "HOM",
+    "display": "Heart of Midlothian"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T18:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891845",
+   "kind": "match",
+   "start": "2026-07-21T18:45:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2547",
+    "provider_name": "KI Klaksvik",
+    "names": [
+     "KI Klaksvik"
+    ],
+    "abbreviation": "KLA",
+    "display": "KI Klaksvik"
+   },
+   "away": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891588",
+   "kind": "match",
+   "start": "2026-07-21T19:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8249",
+    "provider_name": "Vikingur Reykjavik",
+    "names": [
+     "Vikingur",
+     "Vikingur Reykjavik"
+    ],
+    "abbreviation": "VIK",
+    "display": "Vikingur Reykjavik"
+   },
+   "away": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891687",
+   "kind": "match",
+   "start": "2026-07-21T19:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20039",
+    "provider_name": "Larne",
+    "names": [
+     "Larne"
+    ],
+    "abbreviation": "LAR",
+    "display": "Larne"
+   },
+   "away": {
+    "id": "espn:2290",
+    "provider_name": "Red Star Belgrade",
+    "names": [
+     "Crvena Zvezda",
+     "Red Star",
+     "Red Star Belgrade",
+     "Rode Ster Belgrado"
+    ],
+    "abbreviation": "RSB",
+    "display": "Rode Ster Belgrado"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-21T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891884",
+   "kind": "match",
+   "start": "2026-07-22T17:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:617",
+    "provider_name": "Omonia Nicosia",
+    "names": [
+     "Omonia",
+     "Omonia Nicosia"
+    ],
+    "abbreviation": "OMON",
+    "display": "Omonia Nicosia"
+   },
+   "away": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-22T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891788",
+   "kind": "match",
+   "start": "2026-07-22T17:30:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "away": {
+    "id": "espn:8089",
+    "provider_name": "Universitatea Craiova",
+    "names": [
+     "Craiova",
+     "Universitatea Craiova"
+    ],
+    "abbreviation": "CRA",
+    "display": "Universitatea Craiova"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-22T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891883",
+   "kind": "match",
+   "start": "2026-07-22T19:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21943",
+    "provider_name": "Egnatia",
+    "names": [
+     "Egnatia"
+    ],
+    "abbreviation": "EGN",
+    "display": "Egnatia"
+   },
+   "away": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-22T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891534",
+   "kind": "match",
+   "start": "2026-07-28T15:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8169",
+    "provider_name": "KuPS Kuopio",
+    "names": [
+     "KuPS Kuopio"
+    ],
+    "abbreviation": "KUPS",
+    "display": "KuPS Kuopio"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891562",
+   "kind": "match",
+   "start": "2026-07-28T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17856",
+    "provider_name": "Lincoln Red Imps",
+    "names": [
+     "Lincoln Red Imps",
+     "Red Imps"
+    ],
+    "abbreviation": "LRI",
+    "display": "Lincoln Red Imps"
+   },
+   "away": {
+    "id": "espn:20301",
+    "provider_name": "Mjällby AIF",
+    "names": [
+     "Mjällby",
+     "Mjällby AIF"
+    ],
+    "abbreviation": "MJA",
+    "display": "Mjällby AIF"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877835",
+   "kind": "match",
+   "start": "2026-07-28T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "away": {
+    "id": "espn:3024",
+    "provider_name": "FC Thun",
+    "names": [
+     "FC Thun"
+    ],
+    "abbreviation": "THUN",
+    "display": "FC Thun"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891861",
+   "kind": "match",
+   "start": "2026-07-28T18:15:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "away": {
+    "id": "espn:21943",
+    "provider_name": "Egnatia",
+    "names": [
+     "Egnatia"
+    ],
+    "abbreviation": "EGN",
+    "display": "Egnatia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T18:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877765",
+   "kind": "match",
+   "start": "2026-07-28T18:45:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:262",
+    "provider_name": "Heart of Midlothian",
+    "names": [
+     "Heart of Midlothian",
+     "Hearts"
+    ],
+    "abbreviation": "HOM",
+    "display": "Heart of Midlothian"
+   },
+   "away": {
+    "id": "espn:3746",
+    "provider_name": "SK Sturm Graz",
+    "names": [
+     "SK Sturm Graz",
+     "Sturm Graz"
+    ],
+    "abbreviation": "STG",
+    "display": "SK Sturm Graz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891668",
+   "kind": "match",
+   "start": "2026-07-28T19:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2564",
+    "provider_name": "Shamrock Rovers",
+    "names": [
+     "Shamrock",
+     "Shamrock Rovers"
+    ],
+    "abbreviation": "SHR",
+    "display": "Shamrock Rovers"
+   },
+   "away": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-28T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891862",
+   "kind": "match",
+   "start": "2026-07-29T15:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "away": {
+    "id": "espn:617",
+    "provider_name": "Omonia Nicosia",
+    "names": [
+     "Omonia",
+     "Omonia Nicosia"
+    ],
+    "abbreviation": "OMON",
+    "display": "Omonia Nicosia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891844",
+   "kind": "match",
+   "start": "2026-07-29T16:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "away": {
+    "id": "espn:2547",
+    "provider_name": "KI Klaksvik",
+    "names": [
+     "KI Klaksvik"
+    ],
+    "abbreviation": "KLA",
+    "display": "KI Klaksvik"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877766",
+   "kind": "match",
+   "start": "2026-07-29T17:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2990",
+    "provider_name": "Lech Poznan",
+    "names": [
+     "Lech Poznan"
+    ],
+    "abbreviation": "LECH",
+    "display": "Lech Poznan"
+   },
+   "away": {
+    "id": "espn:7853",
+    "provider_name": "AGF",
+    "names": [
+     "AGF"
+    ],
+    "abbreviation": "AGF",
+    "display": "AGF"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891533",
+   "kind": "match",
+   "start": "2026-07-29T17:30:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "away": {
+    "id": "espn:8249",
+    "provider_name": "Vikingur Reykjavik",
+    "names": [
+     "Vikingur",
+     "Vikingur Reykjavik"
+    ],
+    "abbreviation": "VIK",
+    "display": "Vikingur Reykjavik"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891787",
+   "kind": "match",
+   "start": "2026-07-29T17:30:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8089",
+    "provider_name": "Universitatea Craiova",
+    "names": [
+     "Craiova",
+     "Universitatea Craiova"
+    ],
+    "abbreviation": "CRA",
+    "display": "Universitatea Craiova"
+   },
+   "away": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401877767",
+   "kind": "match",
+   "start": "2026-07-29T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8180",
+    "provider_name": "Gornik Zabrze",
+    "names": [
+     "Gornik Zabrz",
+     "Gornik Zabrze"
+    ],
+    "abbreviation": "GOR",
+    "display": "Gornik Zabrze"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891667",
+   "kind": "match",
+   "start": "2026-07-29T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2290",
+    "provider_name": "Red Star Belgrade",
+    "names": [
+     "Crvena Zvezda",
+     "Red Star",
+     "Red Star Belgrade",
+     "Rode Ster Belgrado"
+    ],
+    "abbreviation": "RSB",
+    "display": "Rode Ster Belgrado"
+   },
+   "away": {
+    "id": "espn:20039",
+    "provider_name": "Larne",
+    "names": [
+     "Larne"
+    ],
+    "abbreviation": "LAR",
+    "display": "Larne"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401891561",
+   "kind": "match",
+   "start": "2026-07-29T18:15:00Z",
+   "stage": "2e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:20025",
+    "provider_name": "Iberia 1999",
+    "names": [
+     "Iberia 1999"
+    ],
+    "abbreviation": "IBE",
+    "display": "Iberia 1999"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-07-29T18:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902564",
+   "kind": "match",
+   "start": "2026-08-04T16:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "away": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902705",
+   "kind": "match",
+   "start": "2026-08-04T16:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20301",
+    "provider_name": "Mjällby AIF",
+    "names": [
+     "Mjällby",
+     "Mjällby AIF"
+    ],
+    "abbreviation": "MJA",
+    "display": "Mjällby AIF"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902701",
+   "kind": "match",
+   "start": "2026-08-04T17:30:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "away": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902702",
+   "kind": "match",
+   "start": "2026-08-04T17:30:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "away": {
+    "id": "espn:2290",
+    "provider_name": "Red Star Belgrade",
+    "names": [
+     "Crvena Zvezda",
+     "Red Star",
+     "Red Star Belgrade",
+     "Rode Ster Belgrado"
+    ],
+    "abbreviation": "RSB",
+    "display": "Rode Ster Belgrado"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401898019",
+   "kind": "match",
+   "start": "2026-08-04T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:435",
+    "provider_name": "Olympiacos",
+    "names": [
+     "Olympiacos",
+     "Olympiakos"
+    ],
+    "abbreviation": "OLY",
+    "display": "Olympiakos"
+   },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "display": "NEC Nijmegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T18:00:00Z",
+     "videos": [
+      {
+       "id": "hhuPGriFoqQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401898023",
+   "kind": "match",
+   "start": "2026-08-04T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:433",
+    "provider_name": "Sparta Prague",
+    "names": [
+     "Sparta",
+     "Sparta Prague"
+    ],
+    "abbreviation": "SPP",
+    "display": "Sparta Prague"
+   },
+   "away": {
+    "id": "espn:167",
+    "provider_name": "Lyon",
+    "names": [
+     "Lyon"
+    ],
+    "abbreviation": "LYON",
+    "display": "Lyon"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401898024",
+   "kind": "match",
+   "start": "2026-08-04T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:5807",
+    "provider_name": "Union St.-Gilloise",
+    "names": [
+     "Union",
+     "Union SG",
+     "Union Sint-Gillis",
+     "Union St.-Gilloise"
+    ],
+    "abbreviation": "USG",
+    "display": "Union Sint-Gillis"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902668",
+   "kind": "match",
+   "start": "2026-08-04T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "away": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-04T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902678",
+   "kind": "match",
+   "start": "2026-08-05T17:10:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7853",
+    "provider_name": "AGF",
+    "names": [
+     "AGF"
+    ],
+    "abbreviation": "AGF",
+    "display": "AGF"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-05T17:10:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902674",
+   "kind": "match",
+   "start": "2026-08-05T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:3746",
+    "provider_name": "SK Sturm Graz",
+    "names": [
+     "SK Sturm Graz",
+     "Sturm Graz"
+    ],
+    "abbreviation": "STG",
+    "display": "SK Sturm Graz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-05T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902671",
+   "kind": "match",
+   "start": "2026-08-11T15:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2528",
+    "provider_name": "Kairat Almaty",
+    "names": [
+     "Kairat Almaty"
+    ],
+    "abbreviation": "KAI",
+    "display": "Kairat Almaty"
+   },
+   "away": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401898018",
+   "kind": "match",
+   "start": "2026-08-11T16:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:5807",
+    "provider_name": "Union St.-Gilloise",
+    "names": [
+     "Union",
+     "Union SG",
+     "Union Sint-Gillis",
+     "Union St.-Gilloise"
+    ],
+    "abbreviation": "USG",
+    "display": "Union Sint-Gillis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902676",
+   "kind": "match",
+   "start": "2026-08-11T16:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:7853",
+    "provider_name": "AGF",
+    "names": [
+     "AGF"
+    ],
+    "abbreviation": "AGF",
+    "display": "AGF"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902666",
+   "kind": "match",
+   "start": "2026-08-11T17:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20028",
+    "provider_name": "Kauno Zalgiris",
+    "names": [
+     "Kauno Zalgiris"
+    ],
+    "abbreviation": "ZAL",
+    "display": "Kauno Zalgiris"
+   },
+   "away": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401898002",
+   "kind": "match",
+   "start": "2026-08-11T17:30:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "display": "NEC Nijmegen"
+   },
+   "away": {
+    "id": "espn:435",
+    "provider_name": "Olympiacos",
+    "names": [
+     "Olympiacos",
+     "Olympiakos"
+    ],
+    "abbreviation": "OLY",
+    "display": "Olympiakos"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T17:30:00Z",
+     "videos": [
+      {
+       "id": "9dfvt7xHuHs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401902670",
+   "kind": "match",
+   "start": "2026-08-11T18:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2290",
+    "provider_name": "Red Star Belgrade",
+    "names": [
+     "Crvena Zvezda",
+     "Red Star",
+     "Red Star Belgrade",
+     "Rode Ster Belgrado"
+    ],
+    "abbreviation": "RSB",
+    "display": "Rode Ster Belgrado"
+   },
+   "away": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902563",
+   "kind": "match",
+   "start": "2026-08-11T18:15:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "away": {
+    "id": "espn:20024",
+    "provider_name": "Ararat-Armenia",
+    "names": [
+     "Ararat-Armenia"
+    ],
+    "abbreviation": "ARA",
+    "display": "Ararat-Armenia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T18:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902677",
+   "kind": "match",
+   "start": "2026-08-11T18:15:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:20301",
+    "provider_name": "Mjällby AIF",
+    "names": [
+     "Mjällby",
+     "Mjällby AIF"
+    ],
+    "abbreviation": "MJA",
+    "display": "Mjällby AIF"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T18:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401902700",
+   "kind": "match",
+   "start": "2026-08-11T18:30:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3746",
+    "provider_name": "SK Sturm Graz",
+    "names": [
+     "SK Sturm Graz",
+     "Sturm Graz"
+    ],
+    "abbreviation": "STG",
+    "display": "SK Sturm Graz"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T18:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401898000",
+   "kind": "match",
+   "start": "2026-08-11T19:00:00Z",
+   "stage": "3e voorronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:167",
+    "provider_name": "Lyon",
+    "names": [
+     "Lyon"
+    ],
+    "abbreviation": "LYON",
+    "display": "Lyon"
+   },
+   "away": {
+    "id": "espn:433",
+    "provider_name": "Sparta Prague",
+    "names": [
+     "Sparta",
+     "Sparta Prague"
+    ],
+    "abbreviation": "SPP",
+    "display": "Sparta Prague"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-11T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909156",
+   "kind": "match",
+   "start": "2026-08-18T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "away": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-18T19:00:00Z",
+     "videos": [
+      {
+       "id": "ZcrKbQRO0i8",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909158",
+   "kind": "match",
+   "start": "2026-08-18T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "away": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-18T19:00:00Z",
+     "videos": [
+      {
+       "id": "MAZJFv46z2U",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909204",
+   "kind": "match",
+   "start": "2026-08-18T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:167",
+    "provider_name": "Lyon",
+    "names": [
+     "Lyon"
+    ],
+    "abbreviation": "LYON",
+    "display": "Lyon"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-18T19:00:00Z",
+     "videos": [
+      {
+       "id": "IFXJyoHuqCc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401903528",
+   "kind": "match",
+   "start": "2026-08-19T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:256",
+    "provider_name": "Celtic",
+    "names": [
+     "Celtic"
+    ],
+    "abbreviation": "CEL",
+    "display": "Celtic"
+   },
+   "away": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-19T19:00:00Z",
+     "videos": [
+      {
+       "id": "fL1DLyePB2s",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909193",
+   "kind": "match",
+   "start": "2026-08-19T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-19T19:00:00Z",
+     "videos": [
+      {
+       "id": "k5D2UY--P10",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909195",
+   "kind": "match",
+   "start": "2026-08-19T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-19T19:00:00Z",
+     "videos": [
+      {
+       "id": "HcPPYHAk3TM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909197",
+   "kind": "match",
+   "start": "2026-08-19T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "display": "NEC Nijmegen"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-19T19:00:00Z",
+     "videos": [
+      {
+       "id": "wvIFyp-dTLk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909192",
+   "kind": "match",
+   "start": "2026-08-25T16:45:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:13083",
+    "provider_name": "Hapoel Be'er",
+    "names": [
+     "Beer Sheva",
+     "Beer-Sheva",
+     "Hapoel Be'er",
+     "Hapoel Beer Sheva"
+    ],
+    "abbreviation": "HBE",
+    "display": "Hapoel Beer Sheva"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-25T16:45:00Z",
+     "videos": [
+      {
+       "id": "Wbwh6rnDkbI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401903707",
+   "kind": "match",
+   "start": "2026-08-25T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "away": {
+    "id": "espn:256",
+    "provider_name": "Celtic",
+    "names": [
+     "Celtic"
+    ],
+    "abbreviation": "CEL",
+    "display": "Celtic"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-25T19:00:00Z",
+     "videos": [
+      {
+       "id": "f35MT4A8D2o",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909196",
+   "kind": "match",
+   "start": "2026-08-25T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "display": "NEC Nijmegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-25T19:00:00Z",
+     "videos": [
+      {
+       "id": "ch7onvjhkmY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909157",
+   "kind": "match",
+   "start": "2026-08-26T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "away": {
+    "id": "espn:597",
+    "provider_name": "Dinamo Zagreb",
+    "names": [
+     "Dinamo Zagreb"
+    ],
+    "abbreviation": "DZG",
+    "display": "Dinamo Zagreb"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-26T19:00:00Z",
+     "videos": [
+      {
+       "id": "FyxF7eExmaw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909181",
+   "kind": "match",
+   "start": "2026-08-26T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "away": {
+    "id": "espn:490",
+    "provider_name": "Levski Sofia",
+    "names": [
+     "Levski Sofia"
+    ],
+    "abbreviation": "LEV",
+    "display": "Levski Sofia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-26T19:00:00Z",
+     "videos": [
+      {
+       "id": "bxf3EN1a2oI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909194",
+   "kind": "match",
+   "start": "2026-08-26T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3362",
+    "provider_name": "NK Celje",
+    "names": [
+     "NK Celje"
+    ],
+    "abbreviation": "NKC",
+    "display": "NK Celje"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-26T19:00:00Z",
+     "videos": [
+      {
+       "id": "yxCG0d9on5A",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401909203",
+   "kind": "match",
+   "start": "2026-08-26T19:00:00Z",
+   "stage": "Play-offronde",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:167",
+    "provider_name": "Lyon",
+    "names": [
+     "Lyon"
+    ],
+    "abbreviation": "LYON",
+    "display": "Lyon"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-08-26T19:00:00Z",
+     "videos": [
+      {
+       "id": "iRRjHw0X_Z4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915426",
+   "kind": "match",
+   "start": "2026-09-08T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "away": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T16:45:00Z",
+     "videos": [
+      {
+       "id": "BLOtYYYPC6k",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915452",
+   "kind": "match",
+   "start": "2026-09-08T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "away": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T16:45:00Z",
+     "videos": [
+      {
+       "id": "YqVC55c7eZA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915425",
+   "kind": "match",
+   "start": "2026-09-08T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "away": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T19:00:00Z",
+     "videos": [
+      {
+       "id": "p9hdT8K3qq0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915449",
+   "kind": "match",
+   "start": "2026-09-08T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "away": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T19:00:00Z",
+     "videos": [
+      {
+       "id": "sMVbOgGtGEI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915450",
+   "kind": "match",
+   "start": "2026-09-08T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "away": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T19:00:00Z",
+     "videos": [
+      {
+       "id": "p0kUmUcINIs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915451",
+   "kind": "match",
+   "start": "2026-09-08T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "away": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-08T19:00:00Z",
+     "videos": [
+      {
+       "id": "ydFfwcIi3pc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915424",
+   "kind": "match",
+   "start": "2026-09-09T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T16:45:00Z",
+     "videos": [
+      {
+       "id": "vH_QtVicADw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915448",
+   "kind": "match",
+   "start": "2026-09-09T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "away": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T16:45:00Z",
+     "videos": [
+      {
+       "id": "C-3O24Rm6CE",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915423",
+   "kind": "match",
+   "start": "2026-09-09T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T19:00:00Z",
+     "videos": [
+      {
+       "id": "3UopUpEA5SY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915445",
+   "kind": "match",
+   "start": "2026-09-09T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T19:00:00Z",
+     "videos": [
+      {
+       "id": "Utek1EDm1GU",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915446",
+   "kind": "match",
+   "start": "2026-09-09T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "away": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T19:00:00Z",
+     "videos": [
+      {
+       "id": "YZLUh28qHPs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915447",
+   "kind": "match",
+   "start": "2026-09-09T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "away": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-09T19:00:00Z",
+     "videos": [
+      {
+       "id": "VgAn2u37Lvg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915422",
+   "kind": "match",
+   "start": "2026-09-10T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T16:45:00Z",
+     "videos": [
+      {
+       "id": "kOw6w3x96zc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915444",
+   "kind": "match",
+   "start": "2026-09-10T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T16:45:00Z",
+     "videos": [
+      {
+       "id": "UIALIlXm1FA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915440",
+   "kind": "match",
+   "start": "2026-09-10T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "away": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T19:00:00Z",
+     "videos": [
+      {
+       "id": "sDuOwmUzAhc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915441",
+   "kind": "match",
+   "start": "2026-09-10T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T19:00:00Z",
+     "videos": [
+      {
+       "id": "s4RVIKkUR-A",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915442",
+   "kind": "match",
+   "start": "2026-09-10T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T19:00:00Z",
+     "videos": [
+      {
+       "id": "QpJ3FThYt2c",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915443",
+   "kind": "match",
+   "start": "2026-09-10T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-10T19:00:00Z",
+     "videos": [
+      {
+       "id": "b-WeFpsDRm4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915418",
+   "kind": "match",
+   "start": "2026-10-13T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "away": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T16:45:00Z",
+     "videos": [
+      {
+       "id": "zrEK_b7IxWw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915436",
+   "kind": "match",
+   "start": "2026-10-13T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T16:45:00Z",
+     "videos": [
+      {
+       "id": "y51rm1VxoiI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915410",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "away": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915411",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "away": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "zbJSQOSnifk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915412",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "away": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "J08XhA4TpY0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915413",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "away": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "t_IDhdLzTTA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915417",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "Uz-d66V57nU",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915434",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "g9yildPlxDY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915435",
+   "kind": "match",
+   "start": "2026-10-13T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "away": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-13T19:00:00Z",
+     "videos": [
+      {
+       "id": "3QxWowRJ74M",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915415",
+   "kind": "match",
+   "start": "2026-10-14T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T16:45:00Z",
+     "videos": [
+      {
+       "id": "U8Udm7xlhg8",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915416",
+   "kind": "match",
+   "start": "2026-10-14T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "away": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T16:45:00Z",
+     "videos": [
+      {
+       "id": "xyoFbHGNKvg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915393",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": [
+      {
+       "id": "kxOB8X14A2c",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915405",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915406",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "away": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915407",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "away": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": [
+      {
+       "id": "KfbBAVD3gAY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915408",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "away": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": [
+      {
+       "id": "j6GMJcRAh30",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915409",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": [
+      {
+       "id": "KLJk_AMoYwk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915414",
+   "kind": "match",
+   "start": "2026-10-14T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "away": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-14T19:00:00Z",
+     "videos": [
+      {
+       "id": "XA9lhfTUYzc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915403",
+   "kind": "match",
+   "start": "2026-10-20T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T16:45:00Z",
+     "videos": [
+      {
+       "id": "6KpL2I7RYik",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915404",
+   "kind": "match",
+   "start": "2026-10-20T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T16:45:00Z",
+     "videos": [
+      {
+       "id": "_p65eYpfOFI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915392",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "away": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915397",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "away": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": [
+      {
+       "id": "rUiTlxIVsb0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915398",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": [
+      {
+       "id": "mbLLp09GyAI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915399",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "away": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": [
+      {
+       "id": "9DmMfyRCEzs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915400",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915401",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "away": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": [
+      {
+       "id": "Df-a1kuoIac",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915402",
+   "kind": "match",
+   "start": "2026-10-20T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-20T19:00:00Z",
+     "videos": [
+      {
+       "id": "0PcdVpWEnjc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915395",
+   "kind": "match",
+   "start": "2026-10-21T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "away": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T16:45:00Z",
+     "videos": [
+      {
+       "id": "8qzUE9EBELU",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915396",
+   "kind": "match",
+   "start": "2026-10-21T16:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "away": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T16:45:00Z",
+     "videos": [
+      {
+       "id": "lzh_Cv6iblQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915312",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": [
+      {
+       "id": "aneTNkWY5SQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915313",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": [
+      {
+       "id": "nQK8WdPpFqY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915388",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "away": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915389",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": [
+      {
+       "id": "qvXvbH_yrcI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915390",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "away": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": [
+      {
+       "id": "gwrQ-JfZa0Y",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915391",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "away": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915394",
+   "kind": "match",
+   "start": "2026-10-21T19:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "away": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-21T19:00:00Z",
+     "videos": [
+      {
+       "id": "AWznUO_J98w",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915310",
+   "kind": "match",
+   "start": "2026-11-03T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "away": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T17:45:00Z",
+     "videos": [
+      {
+       "id": "eylYpQ1BFJQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915311",
+   "kind": "match",
+   "start": "2026-11-03T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "away": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T17:45:00Z",
+     "videos": [
+      {
+       "id": "PGtQKrbf6ow",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915307",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "away": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "-_VmwcfQ5mk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915308",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "FZ9JNkG8Z6A",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915309",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "away": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "VgFowmgytB0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915384",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915385",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915386",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "away": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "ZGsVhS9NvUA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915387",
+   "kind": "match",
+   "start": "2026-11-03T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "away": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "_Ty_5thr9YE",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915382",
+   "kind": "match",
+   "start": "2026-11-04T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T17:45:00Z",
+     "videos": [
+      {
+       "id": "CVIpNOf_-W8",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915383",
+   "kind": "match",
+   "start": "2026-11-04T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "away": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T17:45:00Z",
+     "videos": [
+      {
+       "id": "45qMZHg_RsM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915301",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "away": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "j50DUOZi_nw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915302",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915303",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "rdBIqElqLFM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915304",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "away": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "BTFyXu0mw-A",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915305",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "away": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "pyQl82FnkwQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915306",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "away": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "QBC0gCLauFg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915381",
+   "kind": "match",
+   "start": "2026-11-04T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-04T20:00:00Z",
+     "videos": [
+      {
+       "id": "jGbWvMU1Tdo",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915300",
+   "kind": "match",
+   "start": "2026-11-24T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "away": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T17:45:00Z",
+     "videos": [
+      {
+       "id": "NbI9lxRf8eM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915380",
+   "kind": "match",
+   "start": "2026-11-24T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T17:45:00Z",
+     "videos": [
+      {
+       "id": "vsSDIfTntIg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915294",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "away": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "2WamRxHgQcc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915295",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "kAJoNOKTtUM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915296",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "away": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "mEyc_a-BAhA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915297",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915298",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "t6e-pfcoOiY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915299",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "away": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915379",
+   "kind": "match",
+   "start": "2026-11-24T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "away": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "tPy_Ldb1o5s",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915293",
+   "kind": "match",
+   "start": "2026-11-25T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "away": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T17:45:00Z",
+     "videos": [
+      {
+       "id": "LOjNyue3bI4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915378",
+   "kind": "match",
+   "start": "2026-11-25T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T17:45:00Z",
+     "videos": [
+      {
+       "id": "n7M9Ge_NZeo",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915291",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "away": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "vHt-U_ky0RM",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915292",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "PIAZjQAU0a4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915373",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "away": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "mgFc9VSuG_g",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915374",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "away": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "9kFoInPhp2E",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915375",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915376",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "away": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915377",
+   "kind": "match",
+   "start": "2026-11-25T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "away": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "gDib4tiLwq0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401915290",
+   "kind": "match",
+   "start": "2026-12-08T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915372",
+   "kind": "match",
+   "start": "2026-12-08T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915284",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "away": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915285",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "away": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915286",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "away": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915287",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "away": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915288",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "away": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915289",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "away": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915371",
+   "kind": "match",
+   "start": "2026-12-08T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915282",
+   "kind": "match",
+   "start": "2026-12-09T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915283",
+   "kind": "match",
+   "start": "2026-12-09T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "away": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915281",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915365",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "away": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915366",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915367",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915368",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "away": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915369",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "away": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915370",
+   "kind": "match",
+   "start": "2026-12-09T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-09T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915363",
+   "kind": "match",
+   "start": "2027-01-19T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915364",
+   "kind": "match",
+   "start": "2027-01-19T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "away": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915278",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "away": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915279",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "away": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915280",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "away": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915359",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "away": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915360",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915361",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "away": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915362",
+   "kind": "match",
+   "start": "2027-01-19T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "away": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-19T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915277",
+   "kind": "match",
+   "start": "2027-01-20T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "away": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915358",
+   "kind": "match",
+   "start": "2027-01-20T17:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "away": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915272",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915273",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "away": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915274",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "away": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915275",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915276",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "away": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915356",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "away": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915357",
+   "kind": "match",
+   "start": "2027-01-20T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-20T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915264",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:83",
+    "provider_name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "Barça"
+    ],
+    "abbreviation": "BAR",
+    "display": "Barcelona"
+   },
+   "away": {
+    "id": "espn:2572",
+    "provider_name": "Como",
+    "names": [
+     "Como"
+    ],
+    "abbreviation": "COMO",
+    "display": "Como"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915265",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "display": "Borussia Dortmund"
+   },
+   "away": {
+    "id": "espn:887",
+    "provider_name": "AEK Athens",
+    "names": [
+     "AEK Athene",
+     "AEK Athens"
+    ],
+    "abbreviation": "AEK",
+    "display": "AEK Athene"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915266",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:570",
+    "provider_name": "Club Brugge",
+    "names": [
+     "Club Brugge"
+    ],
+    "abbreviation": "BRU",
+    "display": "Club Brugge"
+   },
+   "away": {
+    "id": "espn:2980",
+    "provider_name": "Bodo/Glimt",
+    "names": [
+     "Bodo/Glimt",
+     "Bodø/Glimt"
+    ],
+    "abbreviation": "BODO",
+    "display": "Bodø/Glimt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915267",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:160",
+    "provider_name": "Paris Saint-Germain",
+    "names": [
+     "PSG",
+     "Parijs",
+     "Paris SG",
+     "Paris Saint-Germain"
+    ],
+    "abbreviation": "PSG",
+    "display": "PSG"
+   },
+   "away": {
+    "id": "espn:432",
+    "provider_name": "Galatasaray",
+    "names": [
+     "Galatasaray"
+    ],
+    "abbreviation": "GAL",
+    "display": "Galatasaray"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915268",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:114",
+    "provider_name": "Napoli",
+    "names": [
+     "Napoli"
+    ],
+    "abbreviation": "NAP",
+    "display": "Napoli"
+   },
+   "away": {
+    "id": "espn:510",
+    "provider_name": "Viking FK",
+    "names": [
+     "Viking FK"
+    ],
+    "abbreviation": "VFK",
+    "display": "Viking FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915269",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:521",
+    "provider_name": "Slovan Bratislava",
+    "names": [
+     "S Bratislava",
+     "Slovan Bratislava"
+    ],
+    "abbreviation": "SLB",
+    "display": "Slovan Bratislava"
+   },
+   "away": {
+    "id": "espn:110",
+    "provider_name": "Internazionale",
+    "names": [
+     "Inter",
+     "Inter Milan",
+     "Internazionale"
+    ],
+    "abbreviation": "INT",
+    "display": "Inter"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915270",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:493",
+    "provider_name": "Shakhtar Donetsk",
+    "names": [
+     "Shakhtar",
+     "Shakhtar Donetsk",
+     "Sjachtar Donetsk"
+    ],
+    "abbreviation": "SHK",
+    "display": "Sjachtar Donetsk"
+   },
+   "away": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "display": "Real Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915271",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915346",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:21922",
+    "provider_name": "Sabah FK",
+    "names": [
+     "Sabah",
+     "Sabah FK"
+    ],
+    "abbreviation": "SAB",
+    "display": "Sabah FK"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915347",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "display": "Atlético Madrid"
+   },
+   "away": {
+    "id": "espn:436",
+    "provider_name": "Fenerbahce",
+    "names": [
+     "Fenerbahce"
+    ],
+    "abbreviation": "FEN",
+    "display": "Fenerbahce"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915348",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "display": "Bayern München"
+   },
+   "away": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "display": "Real Betis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915349",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "display": "Villarreal"
+   },
+   "away": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "display": "Manchester United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915350",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "display": "VfB Stuttgart"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915351",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:494",
+    "provider_name": "Slavia Prague",
+    "names": [
+     "Slavia Praag",
+     "Slavia Prague"
+    ],
+    "abbreviation": "SLP",
+    "display": "Slavia Praag"
+   },
+   "away": {
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
+    "names": [
+     "Aston Villa"
+    ],
+    "abbreviation": "AVL",
+    "display": "Aston Villa"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915352",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "display": "Manchester City"
+   },
+   "away": {
+    "id": "espn:2250",
+    "provider_name": "Sporting CP",
+    "names": [
+     "Sporting",
+     "Sporting CP",
+     "Sporting Portugal"
+    ],
+    "abbreviation": "SCP",
+    "display": "Sporting Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915353",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "display": "Liverpool"
+   },
+   "away": {
+    "id": "espn:175",
+    "provider_name": "Lens",
+    "names": [
+     "Lens"
+    ],
+    "abbreviation": "RCL",
+    "display": "Lens"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915354",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:104",
+    "provider_name": "AS Roma",
+    "names": [
+     "AS Roma"
+    ],
+    "abbreviation": "ROMA",
+    "display": "AS Roma"
+   },
+   "away": {
+    "id": "espn:166",
+    "provider_name": "Lille",
+    "names": [
+     "Lille"
+    ],
+    "abbreviation": "LILL",
+    "display": "Lille"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401915355",
+   "kind": "match",
+   "start": "2027-01-27T20:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:4411",
+    "provider_name": "LASK Linz",
+    "names": [
+     "LASK Linz"
+    ],
+    "abbreviation": "LAS",
+    "display": "LASK Linz"
+   },
+   "away": {
+    "id": "espn:437",
+    "provider_name": "FC Porto",
+    "names": [
+     "FC Porto"
+    ],
+    "abbreviation": "FCP",
+    "display": "FC Porto"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-27T20:00:00Z",
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

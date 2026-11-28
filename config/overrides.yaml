@@ -1,0 +1,13 @@
+# Manual corrections, applied after automatic matching.
+#
+# pin: force a YouTube video onto an event session.
+#   key = video id, value = <sport>/<competition>/<season>/<event id>[/<session id>]
+#   (session defaults to "match"; event ids are listed in data/<sport>/<competition>/<season>.json)
+# ignore: YouTube video ids that must never be matched.
+
+pin:
+#  abc123XYZ00: voetbal/eredivisie/2026-27/espn:401875541
+  bdN4GrEzevU: voetbal/keuken-kampioen-divisie/2026-27/espn:401875902  # title omits "Jong"
+
+ignore: []
+#  - abc123XYZ00

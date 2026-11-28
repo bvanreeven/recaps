@@ -1,0 +1,3499 @@
+{
+ "sport": "voetbal",
+ "competition": "knvb-beker",
+ "season": "2026-27",
+ "updated": "2026-11-28T19:16:39Z",
+ "events": [
+  {
+   "id": "espn:401907192",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8487",
+    "provider_name": "Be Quick 1887",
+    "names": [
+     "Be Quick 1887"
+    ],
+    "abbreviation": "QUI",
+    "display": "Be Quick 1887"
+   },
+   "away": {
+    "id": "espn:8491",
+    "provider_name": "AFC",
+    "names": [
+     "AFC"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907193",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7046",
+    "provider_name": "SC Genemuiden",
+    "names": [
+     "Genemuiden",
+     "SC Genemuiden"
+    ],
+    "abbreviation": "GEN",
+    "display": "SC Genemuiden"
+   },
+   "away": {
+    "id": "espn:8493",
+    "provider_name": "FC Lisse",
+    "names": [
+     "FC Lisse"
+    ],
+    "abbreviation": "LIS",
+    "display": "FC Lisse"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907194",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8486",
+    "provider_name": "Elinkwijk",
+    "names": [
+     "Elinkwijk"
+    ],
+    "abbreviation": "ELI",
+    "display": "Elinkwijk"
+   },
+   "away": {
+    "id": "espn:19318",
+    "provider_name": "Eemdijk",
+    "names": [
+     "Eemdijk"
+    ],
+    "abbreviation": "EMK",
+    "display": "Eemdijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907255",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21516",
+    "provider_name": "Sportlust '46",
+    "names": [
+     "Sportlust '46"
+    ],
+    "abbreviation": "S46",
+    "display": "Sportlust '46"
+   },
+   "away": {
+    "id": "espn:18838",
+    "provider_name": "SV Blauw Geel '38",
+    "names": [
+     "Blauw Geel '38",
+     "SV Blauw Geel '38"
+    ],
+    "abbreviation": "SVB",
+    "display": "SV Blauw Geel '38"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907256",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8499",
+    "provider_name": "ADO '20",
+    "names": [
+     "ADO '20"
+    ],
+    "abbreviation": "ADO",
+    "display": "ADO '20"
+   },
+   "away": {
+    "id": "espn:10618",
+    "provider_name": "Excelsior Maassluis",
+    "names": [
+     "Excelsior Maassluis",
+     "Maassluis"
+    ],
+    "abbreviation": "EXM",
+    "display": "Excelsior Maassluis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907260",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17985",
+    "provider_name": "Longa '30",
+    "names": [
+     "Longa '30"
+    ],
+    "abbreviation": "LON",
+    "display": "Longa '30"
+   },
+   "away": {
+    "id": "espn:17992",
+    "provider_name": "Koninklijke HFC",
+    "names": [
+     "Koninklijke ",
+     "Koninklijke HFC"
+    ],
+    "abbreviation": "HFC",
+    "display": "Koninklijke HFC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907267",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8510",
+    "provider_name": "Harkemase Boys",
+    "names": [
+     "Harkemase",
+     "Harkemase Boys"
+    ],
+    "abbreviation": "HAR",
+    "display": "Harkemase Boys"
+   },
+   "away": {
+    "id": "espn:7049",
+    "provider_name": "Excelsior '31",
+    "names": [
+     "Excelsior '31"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior '31"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909257",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:18377",
+    "provider_name": "TEC VV",
+    "names": [
+     "TEC",
+     "TEC VV"
+    ],
+    "abbreviation": "TEC",
+    "display": "TEC VV"
+   },
+   "away": {
+    "id": "espn:133005",
+    "provider_name": "VV Almkerk",
+    "names": [
+     "VV Almkerk"
+    ],
+    "abbreviation": "ALMK",
+    "display": "VV Almkerk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909258",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:10600",
+    "provider_name": "AFC '34",
+    "names": [
+     "AFC '34"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC '34"
+   },
+   "away": {
+    "id": "espn:133007",
+    "provider_name": "VV Scherpenzeel",
+    "names": [
+     "Scherpenzeel",
+     "VV Scherpenzeel"
+    ],
+    "abbreviation": "SCRP",
+    "display": "VV Scherpenzeel"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909259",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132997",
+    "provider_name": "NSVV Numansdorp",
+    "names": [
+     "NSVV Numansdorp",
+     "Numansdorp"
+    ],
+    "abbreviation": "NUMN",
+    "display": "NSVV Numansdorp"
+   },
+   "away": {
+    "id": "espn:10397",
+    "provider_name": "Kloetinge",
+    "names": [
+     "Kloetinge"
+    ],
+    "abbreviation": "KLO",
+    "display": "Kloetinge"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909260",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:18379",
+    "provider_name": "Achilles Veen",
+    "names": [
+     "Achilles Veen"
+    ],
+    "abbreviation": "ACV",
+    "display": "Achilles Veen"
+   },
+   "away": {
+    "id": "espn:131500",
+    "provider_name": "SV Poortugaal",
+    "names": [
+     "Poortugaal",
+     "SV Poortugaal"
+    ],
+    "abbreviation": "SV ",
+    "display": "SV Poortugaal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909261",
+   "kind": "match",
+   "start": "2026-09-01T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133106",
+    "provider_name": "HZVV",
+    "names": [
+     "HZVV"
+    ],
+    "abbreviation": "HZVV",
+    "display": "HZVV"
+   },
+   "away": {
+    "id": "espn:132996",
+    "provider_name": "LAC Frisia 1883",
+    "names": [
+     "LAC Frisia",
+     "LAC Frisia 1883"
+    ],
+    "abbreviation": "LAC",
+    "display": "LAC Frisia 1883"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-01T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907257",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11171",
+    "provider_name": "Dongen",
+    "names": [
+     "Dongen"
+    ],
+    "abbreviation": "DON",
+    "display": "Dongen"
+   },
+   "away": {
+    "id": "espn:132995",
+    "provider_name": "JOS Watergraafsmeer",
+    "names": [
+     "JOS Watergraafsmeer",
+     "Watergraafsmeer"
+    ],
+    "abbreviation": "WAT",
+    "display": "JOS Watergraafsmeer"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907258",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:18380",
+    "provider_name": "FC Rijnvogels",
+    "names": [
+     "FC Rijnvogels",
+     "Rijnvogels"
+    ],
+    "abbreviation": "RIJ",
+    "display": "FC Rijnvogels"
+   },
+   "away": {
+    "id": "espn:7068",
+    "provider_name": "Bennekom",
+    "names": [
+     "Bennekom"
+    ],
+    "abbreviation": "BEN",
+    "display": "Bennekom"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907259",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17982",
+    "provider_name": "USV Hercules",
+    "names": [
+     "USV Hercules"
+    ],
+    "abbreviation": "HER",
+    "display": "USV Hercules"
+   },
+   "away": {
+    "id": "espn:7065",
+    "provider_name": "EVV Echt",
+    "names": [
+     "EVV",
+     "EVV Echt"
+    ],
+    "abbreviation": "EVV",
+    "display": "EVV Echt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907261",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8489",
+    "provider_name": "ACV",
+    "names": [
+     "ACV"
+    ],
+    "abbreviation": "ACV",
+    "display": "ACV"
+   },
+   "away": {
+    "id": "espn:9992",
+    "provider_name": "RKVV Westlandia",
+    "names": [
+     "RKVV Westlandia",
+     "Westlandia"
+    ],
+    "abbreviation": "WES",
+    "display": "RKVV Westlandia"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907262",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20177",
+    "provider_name": "VV Goes",
+    "names": [
+     "VV Goes"
+    ],
+    "abbreviation": "GOE",
+    "display": "VV Goes"
+   },
+   "away": {
+    "id": "espn:8503",
+    "provider_name": "Noordwijk",
+    "names": [
+     "Noordwijk"
+    ],
+    "abbreviation": "NOO",
+    "display": "Noordwijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907263",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133006",
+    "provider_name": "HVV Hollandia",
+    "names": [
+     "HVV Hollandia",
+     "Hollandia"
+    ],
+    "abbreviation": "HOL",
+    "display": "HVV Hollandia"
+   },
+   "away": {
+    "id": "espn:131458",
+    "provider_name": "RKSV Halsteren",
+    "names": [
+     "Halsteren",
+     "RKSV Halsteren"
+    ],
+    "abbreviation": "RKSV",
+    "display": "RKSV Halsteren"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907264",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:20121",
+    "provider_name": "FC 's-Gravenzande",
+    "names": [
+     "FC 's-Gravenzande",
+     "s-Gravenzande"
+    ],
+    "abbreviation": "GRV",
+    "display": "FC 's-Gravenzande"
+   },
+   "away": {
+    "id": "espn:8507",
+    "provider_name": "Gemert",
+    "names": [
+     "Gemert"
+    ],
+    "abbreviation": "GEM",
+    "display": "Gemert"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907265",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11812",
+    "provider_name": "VV Staphorst",
+    "names": [
+     "Staphorst",
+     "VV Staphorst"
+    ],
+    "abbreviation": "STA",
+    "display": "VV Staphorst"
+   },
+   "away": {
+    "id": "espn:8501",
+    "provider_name": "UNA",
+    "names": [
+     "UNA"
+    ],
+    "abbreviation": "UNA",
+    "display": "UNA"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401907266",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8609",
+    "provider_name": "VVSB",
+    "names": [
+     "VVSB"
+    ],
+    "abbreviation": "VVSB",
+    "display": "VVSB"
+   },
+   "away": {
+    "id": "espn:9994",
+    "provider_name": "Ajax Amateurs",
+    "names": [
+     "Ajax Amateurs"
+    ],
+    "abbreviation": "AJAA",
+    "display": "Ajax Amateurs"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909230",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132999",
+    "provider_name": "RKSV Mierlo-Hout",
+    "names": [
+     "Mierlo-Hout",
+     "RKSV Mierlo-Hout"
+    ],
+    "abbreviation": "MIER",
+    "display": "RKSV Mierlo-Hout"
+   },
+   "away": {
+    "id": "espn:133103",
+    "provider_name": "Germania",
+    "names": [
+     "Germania"
+    ],
+    "abbreviation": "GERM",
+    "display": "Germania"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909231",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132998",
+    "provider_name": "Purmersteijn",
+    "names": [
+     "Purmersteijn"
+    ],
+    "abbreviation": "PURM",
+    "display": "Purmersteijn"
+   },
+   "away": {
+    "id": "espn:133001",
+    "provider_name": "RKVV Zwalu VFC",
+    "names": [
+     "RKVV Zwalu",
+     "RKVV Zwalu VFC"
+    ],
+    "abbreviation": "ZWAL",
+    "display": "RKVV Zwalu VFC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909232",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133004",
+    "provider_name": "Tot Ons Genoegen Berkel",
+    "names": [
+     "TOGB",
+     "Tot Ons Genoegen Berkel"
+    ],
+    "abbreviation": "TOGB",
+    "display": "Tot Ons Genoegen Berkel"
+   },
+   "away": {
+    "id": "espn:11170",
+    "provider_name": "VV Katwijk",
+    "names": [
+     "Katwijk",
+     "VV Katwijk"
+    ],
+    "abbreviation": "VVK",
+    "display": "VV Katwijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909233",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133003",
+    "provider_name": "SV Lierop",
+    "names": [
+     "SV Lierop"
+    ],
+    "abbreviation": "LIRP",
+    "display": "SV Lierop"
+   },
+   "away": {
+    "id": "espn:11813",
+    "provider_name": "Zwaluwen '30",
+    "names": [
+     "Zwaluwen '30"
+    ],
+    "abbreviation": "ZWAL",
+    "display": "Zwaluwen '30"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909234",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133105",
+    "provider_name": "ATC '65",
+    "names": [
+     "ATC '65"
+    ],
+    "abbreviation": "ATC",
+    "display": "ATC '65"
+   },
+   "away": {
+    "id": "espn:15682",
+    "provider_name": "DVS '33 Ermelo",
+    "names": [
+     "DVS '33",
+     "DVS '33 Ermelo"
+    ],
+    "abbreviation": "DVS",
+    "display": "DVS '33 Ermelo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909245",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8511",
+    "provider_name": "RKSV Groene Ster",
+    "names": [
+     "Groene Ster",
+     "RKSV Groene Ster"
+    ],
+    "abbreviation": "GRS",
+    "display": "RKSV Groene Ster"
+   },
+   "away": {
+    "id": "espn:133102",
+    "provider_name": "Heerjansdam",
+    "names": [
+     "Heerjansdam"
+    ],
+    "abbreviation": "HEER",
+    "display": "Heerjansdam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909246",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132994",
+    "provider_name": "GSV '28",
+    "names": [
+     "GSV '28"
+    ],
+    "abbreviation": "GSV",
+    "display": "GSV '28"
+   },
+   "away": {
+    "id": "espn:150",
+    "provider_name": "RBC Roosendaal",
+    "names": [
+     "RBC Roosendaal",
+     "Roosendaal"
+    ],
+    "abbreviation": "ROOS",
+    "display": "RBC Roosendaal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909247",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7048",
+    "provider_name": "Sparta Nijkerk",
+    "names": [
+     "Sparta Nijkerk"
+    ],
+    "abbreviation": "SPA",
+    "display": "Sparta Nijkerk"
+   },
+   "away": {
+    "id": "espn:11149",
+    "provider_name": "SV Venray",
+    "names": [
+     "SV Venray"
+    ],
+    "abbreviation": "VEN",
+    "display": "SV Venray"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909248",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133000",
+    "provider_name": "RKSV Spartaan'20",
+    "names": [
+     "RKSV Spartaan'20",
+     "Spartaan'20"
+    ],
+    "abbreviation": "SPAR",
+    "display": "RKSV Spartaan'20"
+   },
+   "away": {
+    "id": "espn:133104",
+    "provider_name": "UDI 19",
+    "names": [
+     "UDI 19"
+    ],
+    "abbreviation": "UDI",
+    "display": "UDI 19"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909255",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:22038",
+    "provider_name": "Hoogeveen",
+    "names": [
+     "Hoogeveen"
+    ],
+    "abbreviation": "HOO",
+    "display": "Hoogeveen"
+   },
+   "away": {
+    "id": "espn:133002",
+    "provider_name": "Sport Vereniging Zwaluwen Wierden",
+    "names": [
+     "Sport Vereniging Zwaluwen Wierden",
+     "Zwaluwen Wierden"
+    ],
+    "abbreviation": "SVZW",
+    "display": "Sport Vereniging Zwaluwen Wierden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401909256",
+   "kind": "match",
+   "start": "2026-09-02T18:00:00Z",
+   "stage": "1e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132993",
+    "provider_name": "FC Surhústerf",
+    "names": [
+     "FC Surhústerf",
+     "Surhústerf"
+    ],
+    "abbreviation": "SURH",
+    "display": "FC Surhústerf"
+   },
+   "away": {
+    "id": "espn:10411",
+    "provider_name": "DOVO",
+    "names": [
+     "DOVO"
+    ],
+    "abbreviation": "DOVO",
+    "display": "DOVO"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-02T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916452",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7051",
+    "provider_name": "HHC Hardenberg",
+    "names": [
+     "HHC Hardenberg",
+     "Hardenberg"
+    ],
+    "abbreviation": "HHC",
+    "display": "HHC Hardenberg"
+   },
+   "away": {
+    "id": "espn:8490",
+    "provider_name": "BVV Barendrecht",
+    "names": [
+     "BVV Barendrecht",
+     "Barendrecht"
+    ],
+    "abbreviation": "BVV",
+    "display": "BVV Barendrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916454",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:9987",
+    "provider_name": "GVVV",
+    "names": [
+     "GVVV"
+    ],
+    "abbreviation": "GVVV",
+    "display": "GVVV"
+   },
+   "away": {
+    "id": "espn:15682",
+    "provider_name": "DVS '33 Ermelo",
+    "names": [
+     "DVS '33",
+     "DVS '33 Ermelo"
+    ],
+    "abbreviation": "DVS",
+    "display": "DVS '33 Ermelo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916456",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8489",
+    "provider_name": "ACV",
+    "names": [
+     "ACV"
+    ],
+    "abbreviation": "ACV",
+    "display": "ACV"
+   },
+   "away": {
+    "id": "espn:22038",
+    "provider_name": "Hoogeveen",
+    "names": [
+     "Hoogeveen"
+    ],
+    "abbreviation": "HOO",
+    "display": "Hoogeveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916457",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8503",
+    "provider_name": "Noordwijk",
+    "names": [
+     "Noordwijk"
+    ],
+    "abbreviation": "NOO",
+    "display": "Noordwijk"
+   },
+   "away": {
+    "id": "espn:132996",
+    "provider_name": "LAC Frisia 1883",
+    "names": [
+     "LAC Frisia",
+     "LAC Frisia 1883"
+    ],
+    "abbreviation": "LAC",
+    "display": "LAC Frisia 1883"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916459",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:10397",
+    "provider_name": "Kloetinge",
+    "names": [
+     "Kloetinge"
+    ],
+    "abbreviation": "KLO",
+    "display": "Kloetinge"
+   },
+   "away": {
+    "id": "espn:18379",
+    "provider_name": "Achilles Veen",
+    "names": [
+     "Achilles Veen"
+    ],
+    "abbreviation": "ACV",
+    "display": "Achilles Veen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916460",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19321",
+    "provider_name": "RKAV Volendam",
+    "names": [
+     "RKAV Volendam",
+     "Volendam"
+    ],
+    "abbreviation": "RKAV",
+    "display": "RKAV Volendam"
+   },
+   "away": {
+    "id": "espn:8506",
+    "provider_name": "Spakenburg",
+    "names": [
+     "Spakenburg"
+    ],
+    "abbreviation": "SPK",
+    "display": "Spakenburg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916461",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:18380",
+    "provider_name": "FC Rijnvogels",
+    "names": [
+     "FC Rijnvogels",
+     "Rijnvogels"
+    ],
+    "abbreviation": "RIJ",
+    "display": "FC Rijnvogels"
+   },
+   "away": {
+    "id": "espn:8609",
+    "provider_name": "VVSB",
+    "names": [
+     "VVSB"
+    ],
+    "abbreviation": "VVSB",
+    "display": "VVSB"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916908",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8511",
+    "provider_name": "RKSV Groene Ster",
+    "names": [
+     "Groene Ster",
+     "RKSV Groene Ster"
+    ],
+    "abbreviation": "GRS",
+    "display": "RKSV Groene Ster"
+   },
+   "away": {
+    "id": "espn:8491",
+    "provider_name": "AFC",
+    "names": [
+     "AFC"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916910",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19318",
+    "provider_name": "Eemdijk",
+    "names": [
+     "Eemdijk"
+    ],
+    "abbreviation": "EMK",
+    "display": "Eemdijk"
+   },
+   "away": {
+    "id": "espn:150",
+    "provider_name": "RBC Roosendaal",
+    "names": [
+     "RBC Roosendaal",
+     "Roosendaal"
+    ],
+    "abbreviation": "ROOS",
+    "display": "RBC Roosendaal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916911",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11812",
+    "provider_name": "VV Staphorst",
+    "names": [
+     "Staphorst",
+     "VV Staphorst"
+    ],
+    "abbreviation": "STA",
+    "display": "VV Staphorst"
+   },
+   "away": {
+    "id": "espn:7046",
+    "provider_name": "SC Genemuiden",
+    "names": [
+     "Genemuiden",
+     "SC Genemuiden"
+    ],
+    "abbreviation": "GEN",
+    "display": "SC Genemuiden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916914",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7049",
+    "provider_name": "Excelsior '31",
+    "names": [
+     "Excelsior '31"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior '31"
+   },
+   "away": {
+    "id": "espn:10600",
+    "provider_name": "AFC '34",
+    "names": [
+     "AFC '34"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC '34"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916915",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17992",
+    "provider_name": "Koninklijke HFC",
+    "names": [
+     "Koninklijke ",
+     "Koninklijke HFC"
+    ],
+    "abbreviation": "HFC",
+    "display": "Koninklijke HFC"
+   },
+   "away": {
+    "id": "espn:10411",
+    "provider_name": "DOVO",
+    "names": [
+     "DOVO"
+    ],
+    "abbreviation": "DOVO",
+    "display": "DOVO"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916916",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:21516",
+    "provider_name": "Sportlust '46",
+    "names": [
+     "Sportlust '46"
+    ],
+    "abbreviation": "S46",
+    "display": "Sportlust '46"
+   },
+   "away": {
+    "id": "espn:10618",
+    "provider_name": "Excelsior Maassluis",
+    "names": [
+     "Excelsior Maassluis",
+     "Maassluis"
+    ],
+    "abbreviation": "EXM",
+    "display": "Excelsior Maassluis"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916917",
+   "kind": "match",
+   "start": "2026-09-22T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7065",
+    "provider_name": "EVV Echt",
+    "names": [
+     "EVV",
+     "EVV Echt"
+    ],
+    "abbreviation": "EVV",
+    "display": "EVV Echt"
+   },
+   "away": {
+    "id": "espn:131458",
+    "provider_name": "RKSV Halsteren",
+    "names": [
+     "Halsteren",
+     "RKSV Halsteren"
+    ],
+    "abbreviation": "RKSV",
+    "display": "RKSV Halsteren"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-22T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916453",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132995",
+    "provider_name": "JOS Watergraafsmeer",
+    "names": [
+     "JOS Watergraafsmeer",
+     "Watergraafsmeer"
+    ],
+    "abbreviation": "WAT",
+    "display": "JOS Watergraafsmeer"
+   },
+   "away": {
+    "id": "espn:18377",
+    "provider_name": "TEC VV",
+    "names": [
+     "TEC",
+     "TEC VV"
+    ],
+    "abbreviation": "TEC",
+    "display": "TEC VV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916455",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7044",
+    "provider_name": "IJsselmeervogels",
+    "names": [
+     "IJsselmeervogels"
+    ],
+    "abbreviation": "IJS",
+    "display": "IJsselmeervogels"
+   },
+   "away": {
+    "id": "espn:8507",
+    "provider_name": "Gemert",
+    "names": [
+     "Gemert"
+    ],
+    "abbreviation": "GEM",
+    "display": "Gemert"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916458",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133004",
+    "provider_name": "Tot Ons Genoegen Berkel",
+    "names": [
+     "TOGB",
+     "Tot Ons Genoegen Berkel"
+    ],
+    "abbreviation": "TOGB",
+    "display": "Tot Ons Genoegen Berkel"
+   },
+   "away": {
+    "id": "espn:15683",
+    "provider_name": "ROHDA Raalte",
+    "names": [
+     "ROHDA Raalte"
+    ],
+    "abbreviation": "ROH",
+    "display": "ROHDA Raalte"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916909",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7048",
+    "provider_name": "Sparta Nijkerk",
+    "names": [
+     "Sparta Nijkerk"
+    ],
+    "abbreviation": "SPA",
+    "display": "Sparta Nijkerk"
+   },
+   "away": {
+    "id": "espn:133104",
+    "provider_name": "UDI 19",
+    "names": [
+     "UDI 19"
+    ],
+    "abbreviation": "UDI",
+    "display": "UDI 19"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916912",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:11813",
+    "provider_name": "Zwaluwen '30",
+    "names": [
+     "Zwaluwen '30"
+    ],
+    "abbreviation": "ZWAL",
+    "display": "Zwaluwen '30"
+   },
+   "away": {
+    "id": "espn:132998",
+    "provider_name": "Purmersteijn",
+    "names": [
+     "Purmersteijn"
+    ],
+    "abbreviation": "PURM",
+    "display": "Purmersteijn"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401916913",
+   "kind": "match",
+   "start": "2026-09-23T18:00:00Z",
+   "stage": "2e voorronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:133103",
+    "provider_name": "Germania",
+    "names": [
+     "Germania"
+    ],
+    "abbreviation": "GERM",
+    "display": "Germania"
+   },
+   "away": {
+    "id": "espn:7059",
+    "provider_name": "Kozakken Boys",
+    "names": [
+     "Kozakken Boys"
+    ],
+    "abbreviation": "KOZ",
+    "display": "Kozakken Boys"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-23T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401925175",
+   "kind": "match",
+   "start": "2026-10-27T17:45:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7049",
+    "provider_name": "Excelsior '31",
+    "names": [
+     "Excelsior '31"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior '31"
+   },
+   "away": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "display": "ADO Den Haag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T17:45:00Z",
+     "videos": [
+      {
+       "id": "lWMpODiX56c",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925180",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7043",
+    "provider_name": "Rijnsburgse Boys",
+    "names": [
+     "Rijnsburgse",
+     "Rijnsburgse Boys"
+    ],
+    "abbreviation": "RBB",
+    "display": "Rijnsburgse Boys"
+   },
+   "away": {
+    "id": "espn:271",
+    "provider_name": "FC Den Bosch",
+    "names": [
+     "FC Den Bosch"
+    ],
+    "abbreviation": "DBO",
+    "display": "FC Den Bosch"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "ZxUz5DoHyaQ",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925225",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3735",
+    "provider_name": "Telstar",
+    "names": [
+     "Telstar"
+    ],
+    "abbreviation": "TEL",
+    "display": "Telstar"
+   },
+   "away": {
+    "id": "espn:5291",
+    "provider_name": "Almere City",
+    "names": [
+     "Almere City"
+    ],
+    "abbreviation": "ALM",
+    "display": "Almere City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "viHnndRZXo0",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925226",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8490",
+    "provider_name": "BVV Barendrecht",
+    "names": [
+     "BVV Barendrecht",
+     "Barendrecht"
+    ],
+    "abbreviation": "BVV",
+    "display": "BVV Barendrecht"
+   },
+   "away": {
+    "id": "espn:155",
+    "provider_name": "RKC Waalwijk",
+    "names": [
+     "RKC Waalwijk"
+    ],
+    "abbreviation": "RKC",
+    "display": "RKC Waalwijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "55J3B0q11fQ",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925230",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:10397",
+    "provider_name": "Kloetinge",
+    "names": [
+     "Kloetinge"
+    ],
+    "abbreviation": "KLO",
+    "display": "Kloetinge"
+   },
+   "away": {
+    "id": "espn:3736",
+    "provider_name": "SC Cambuur",
+    "names": [
+     "Cambuur",
+     "SC Cambuur"
+    ],
+    "abbreviation": "CAM",
+    "display": "SC Cambuur"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "l2OtMGdPjro",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925235",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3775",
+    "provider_name": "Helmond Sport",
+    "names": [
+     "Helmond Spor",
+     "Helmond Sport"
+    ],
+    "abbreviation": "HEL",
+    "display": "Helmond Sport"
+   },
+   "away": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "display": "Willem II"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "j4jIcTE9XpM",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925236",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3732",
+    "provider_name": "FC Eindhoven",
+    "names": [
+     "FC Eindhoven"
+    ],
+    "abbreviation": "EIN",
+    "display": "FC Eindhoven"
+   },
+   "away": {
+    "id": "espn:2727",
+    "provider_name": "FC Volendam",
+    "names": [
+     "FC Volendam"
+    ],
+    "abbreviation": "VOL",
+    "display": "FC Volendam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "cfdRKwvQkio",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925241",
+   "kind": "match",
+   "start": "2026-10-27T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:149",
+    "provider_name": "Roda JC Kerkrade",
+    "names": [
+     "Roda JC",
+     "Roda JC Kerkrade"
+    ],
+    "abbreviation": "RJC",
+    "display": "Roda JC Kerkrade"
+   },
+   "away": {
+    "id": "espn:144",
+    "provider_name": "De Graafschap",
+    "names": [
+     "De Graafschap"
+    ],
+    "abbreviation": "GRA",
+    "display": "De Graafschap"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T19:00:00Z",
+     "videos": [
+      {
+       "id": "6-RoQjMwD30",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925181",
+   "kind": "match",
+   "start": "2026-10-27T20:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:17992",
+    "provider_name": "Koninklijke HFC",
+    "names": [
+     "Koninklijke ",
+     "Koninklijke HFC"
+    ],
+    "abbreviation": "HFC",
+    "display": "Koninklijke HFC"
+   },
+   "away": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "display": "Go Ahead Eagles"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-27T20:00:00Z",
+     "videos": [
+      {
+       "id": "4H3ZeMKQ1Ug",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925177",
+   "kind": "match",
+   "start": "2026-10-28T17:45:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "display": "Sparta Rotterdam"
+   },
+   "away": {
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
+    "names": [
+     "Fortuna",
+     "Fortuna Sittard"
+    ],
+    "abbreviation": "FOR",
+    "display": "Fortuna Sittard"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T17:45:00Z",
+     "videos": [
+      {
+       "id": "oc14IQsiTcE",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925176",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "display": "PEC Zwolle"
+   },
+   "away": {
+    "id": "espn:3728",
+    "provider_name": "TOP Oss",
+    "names": [
+     "TOP Oss"
+    ],
+    "abbreviation": "TOP",
+    "display": "TOP Oss"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "LzUUhNPI1Gs",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925178",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3731",
+    "provider_name": "VVV-Venlo",
+    "names": [
+     "VVV Venlo",
+     "VVV-Venlo"
+    ],
+    "abbreviation": "VVV",
+    "display": "VVV-Venlo"
+   },
+   "away": {
+    "id": "espn:154",
+    "provider_name": "Vitesse",
+    "names": [
+     "Vitesse"
+    ],
+    "abbreviation": "VIT",
+    "display": "Vitesse"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "RaGiZLSxkDc",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925179",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7046",
+    "provider_name": "SC Genemuiden",
+    "names": [
+     "Genemuiden",
+     "SC Genemuiden"
+    ],
+    "abbreviation": "GEN",
+    "display": "SC Genemuiden"
+   },
+   "away": {
+    "id": "espn:4426",
+    "provider_name": "FC Dordrecht",
+    "names": [
+     "Dordrecht",
+     "FC Dordrecht"
+    ],
+    "abbreviation": "DOR",
+    "display": "FC Dordrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "5uBgYKps7t4",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925228",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8497",
+    "provider_name": "Quick Boys",
+    "names": [
+     "Quick Boys"
+    ],
+    "abbreviation": "QBO",
+    "display": "Quick Boys"
+   },
+   "away": {
+    "id": "espn:19318",
+    "provider_name": "Eemdijk",
+    "names": [
+     "Eemdijk"
+    ],
+    "abbreviation": "EMK",
+    "display": "Eemdijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "QJPTsSXAxMc",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925233",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:3730",
+    "provider_name": "MVV Maastricht",
+    "names": [
+     "MVV Maastricht",
+     "Maastricht"
+    ],
+    "abbreviation": "MVV",
+    "display": "MVV Maastricht"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "KnKUtqTP7Sw",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925239",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8609",
+    "provider_name": "VVSB",
+    "names": [
+     "VVSB"
+    ],
+    "abbreviation": "VVSB",
+    "display": "VVSB"
+   },
+   "away": {
+    "id": "espn:7065",
+    "provider_name": "EVV Echt",
+    "names": [
+     "EVV",
+     "EVV Echt"
+    ],
+    "abbreviation": "EVV",
+    "display": "EVV Echt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "aCzaay7bSp4",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925240",
+   "kind": "match",
+   "start": "2026-10-28T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132995",
+    "provider_name": "JOS Watergraafsmeer",
+    "names": [
+     "JOS Watergraafsmeer",
+     "Watergraafsmeer"
+    ],
+    "abbreviation": "WAT",
+    "display": "JOS Watergraafsmeer"
+   },
+   "away": {
+    "id": "espn:141",
+    "provider_name": "NAC Breda",
+    "names": [
+     "NAC Breda"
+    ],
+    "abbreviation": "NAC",
+    "display": "NAC Breda"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T19:00:00Z",
+     "videos": [
+      {
+       "id": "IfMZS0NNo6g",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925223",
+   "kind": "match",
+   "start": "2026-10-28T20:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:10618",
+    "provider_name": "Excelsior Maassluis",
+    "names": [
+     "Excelsior Maassluis",
+     "Maassluis"
+    ],
+    "abbreviation": "EXM",
+    "display": "Excelsior Maassluis"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-28T20:00:00Z",
+     "videos": [
+      {
+       "id": "3PgN4QQrg94",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925224",
+   "kind": "match",
+   "start": "2026-10-29T17:45:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7059",
+    "provider_name": "Kozakken Boys",
+    "names": [
+     "Kozakken Boys"
+    ],
+    "abbreviation": "KOZ",
+    "display": "Kozakken Boys"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T17:45:00Z",
+     "videos": [
+      {
+       "id": "aGB2W1GE9WQ",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925227",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:132998",
+    "provider_name": "Purmersteijn",
+    "names": [
+     "Purmersteijn"
+    ],
+    "abbreviation": "PURM",
+    "display": "Purmersteijn"
+   },
+   "away": {
+    "id": "espn:8507",
+    "provider_name": "Gemert",
+    "names": [
+     "Gemert"
+    ],
+    "abbreviation": "GEM",
+    "display": "Gemert"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": [
+      {
+       "id": "aFs5rL9QIFo",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925229",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:19321",
+    "provider_name": "RKAV Volendam",
+    "names": [
+     "RKAV Volendam",
+     "Volendam"
+    ],
+    "abbreviation": "RKAV",
+    "display": "RKAV Volendam"
+   },
+   "away": {
+    "id": "espn:15683",
+    "provider_name": "ROHDA Raalte",
+    "names": [
+     "ROHDA Raalte"
+    ],
+    "abbreviation": "ROH",
+    "display": "ROHDA Raalte"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": [
+      {
+       "id": "z6Rewf7ojRQ",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925231",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:8489",
+    "provider_name": "ACV",
+    "names": [
+     "ACV"
+    ],
+    "abbreviation": "ACV",
+    "display": "ACV"
+   },
+   "away": {
+    "id": "espn:8491",
+    "provider_name": "AFC",
+    "names": [
+     "AFC"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401925232",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:9987",
+    "provider_name": "GVVV",
+    "names": [
+     "GVVV"
+    ],
+    "abbreviation": "GVVV",
+    "display": "GVVV"
+   },
+   "away": {
+    "id": "espn:8503",
+    "provider_name": "Noordwijk",
+    "names": [
+     "Noordwijk"
+    ],
+    "abbreviation": "NOO",
+    "display": "Noordwijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": [
+      {
+       "id": "bzopC5rRh8I",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925234",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:18836",
+    "provider_name": "HSV Hoek",
+    "names": [
+     "HSV Hoek",
+     "Hoek"
+    ],
+    "abbreviation": "HOEK",
+    "display": "HSV Hoek"
+   },
+   "away": {
+    "id": "espn:7048",
+    "provider_name": "Sparta Nijkerk",
+    "names": [
+     "Sparta Nijkerk"
+    ],
+    "abbreviation": "SPA",
+    "display": "Sparta Nijkerk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": [
+      {
+       "id": "MzRcCNqb7O4",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925238",
+   "kind": "match",
+   "start": "2026-10-29T19:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:7057",
+    "provider_name": "De Treffers",
+    "names": [
+     "De Treffers"
+    ],
+    "abbreviation": "TRE",
+    "display": "De Treffers"
+   },
+   "away": {
+    "id": "espn:3708",
+    "provider_name": "Heracles Almelo",
+    "names": [
+     "Heracles",
+     "Heracles Almelo"
+    ],
+    "abbreviation": "HER",
+    "display": "Heracles Almelo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T19:00:00Z",
+     "videos": [
+      {
+       "id": "L3YtZ6ASr78",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401925237",
+   "kind": "match",
+   "start": "2026-10-29T20:00:00Z",
+   "stage": "1e ronde",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "display": "FC Groningen"
+   },
+   "away": {
+    "id": "espn:3707",
+    "provider_name": "FC Emmen",
+    "names": [
+     "Emmen",
+     "FC Emmen"
+    ],
+    "abbreviation": "EMM",
+    "display": "FC Emmen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-29T20:00:00Z",
+     "videos": [
+      {
+       "id": "jsrw62ktowE",
+       "channel": "ESPN NL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401932564",
+   "kind": "match",
+   "start": "2026-12-01T17:45:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:155",
+    "provider_name": "RKC Waalwijk",
+    "names": [
+     "RKC Waalwijk"
+    ],
+    "abbreviation": "RKC",
+    "display": "RKC Waalwijk"
+   },
+   "away": {
+    "id": "espn:3736",
+    "provider_name": "SC Cambuur",
+    "names": [
+     "Cambuur",
+     "SC Cambuur"
+    ],
+    "abbreviation": "CAM",
+    "display": "SC Cambuur"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932560",
+   "kind": "match",
+   "start": "2026-12-01T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:8491",
+    "provider_name": "AFC",
+    "names": [
+     "AFC"
+    ],
+    "abbreviation": "AFC",
+    "display": "AFC"
+   },
+   "away": {
+    "id": "espn:132998",
+    "provider_name": "Purmersteijn",
+    "names": [
+     "Purmersteijn"
+    ],
+    "abbreviation": "PURM",
+    "display": "Purmersteijn"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932565",
+   "kind": "match",
+   "start": "2026-12-01T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:141",
+    "provider_name": "NAC Breda",
+    "names": [
+     "NAC Breda"
+    ],
+    "abbreviation": "NAC",
+    "display": "NAC Breda"
+   },
+   "away": {
+    "id": "espn:7046",
+    "provider_name": "SC Genemuiden",
+    "names": [
+     "Genemuiden",
+     "SC Genemuiden"
+    ],
+    "abbreviation": "GEN",
+    "display": "SC Genemuiden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932628",
+   "kind": "match",
+   "start": "2026-12-01T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "display": "Willem II"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932629",
+   "kind": "match",
+   "start": "2026-12-01T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:5291",
+    "provider_name": "Almere City",
+    "names": [
+     "Almere City"
+    ],
+    "abbreviation": "ALM",
+    "display": "Almere City"
+   },
+   "away": {
+    "id": "espn:8609",
+    "provider_name": "VVSB",
+    "names": [
+     "VVSB"
+    ],
+    "abbreviation": "VVSB",
+    "display": "VVSB"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932566",
+   "kind": "match",
+   "start": "2026-12-01T20:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "display": "Go Ahead Eagles"
+   },
+   "away": {
+    "id": "espn:3728",
+    "provider_name": "TOP Oss",
+    "names": [
+     "TOP Oss"
+    ],
+    "abbreviation": "TOP",
+    "display": "TOP Oss"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-01T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932563",
+   "kind": "match",
+   "start": "2026-12-02T17:45:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "display": "Heerenveen"
+   },
+   "away": {
+    "id": "espn:7057",
+    "provider_name": "De Treffers",
+    "names": [
+     "De Treffers"
+    ],
+    "abbreviation": "TRE",
+    "display": "De Treffers"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-02T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932562",
+   "kind": "match",
+   "start": "2026-12-02T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3732",
+    "provider_name": "FC Eindhoven",
+    "names": [
+     "FC Eindhoven"
+    ],
+    "abbreviation": "EIN",
+    "display": "FC Eindhoven"
+   },
+   "away": {
+    "id": "espn:8497",
+    "provider_name": "Quick Boys",
+    "names": [
+     "Quick Boys"
+    ],
+    "abbreviation": "QBO",
+    "display": "Quick Boys"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-02T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932559",
+   "kind": "match",
+   "start": "2026-12-02T20:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
+    "names": [
+     "Fortuna",
+     "Fortuna Sittard"
+    ],
+    "abbreviation": "FOR",
+    "display": "Fortuna Sittard"
+   },
+   "away": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "display": "FC Twente"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-02T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932561",
+   "kind": "match",
+   "start": "2026-12-03T17:45:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3707",
+    "provider_name": "FC Emmen",
+    "names": [
+     "Emmen",
+     "FC Emmen"
+    ],
+    "abbreviation": "EMM",
+    "display": "FC Emmen"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-03T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932630",
+   "kind": "match",
+   "start": "2026-12-03T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:149",
+    "provider_name": "Roda JC Kerkrade",
+    "names": [
+     "Roda JC",
+     "Roda JC Kerkrade"
+    ],
+    "abbreviation": "RJC",
+    "display": "Roda JC Kerkrade"
+   },
+   "away": {
+    "id": "espn:19321",
+    "provider_name": "RKAV Volendam",
+    "names": [
+     "RKAV Volendam",
+     "Volendam"
+    ],
+    "abbreviation": "RKAV",
+    "display": "RKAV Volendam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-03T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932558",
+   "kind": "match",
+   "start": "2026-12-03T20:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
+    "names": [
+     "Ajax",
+     "Ajax Amsterdam"
+    ],
+    "abbreviation": "AJA",
+    "display": "Ajax"
+   },
+   "away": {
+    "id": "espn:271",
+    "provider_name": "FC Den Bosch",
+    "names": [
+     "FC Den Bosch"
+    ],
+    "abbreviation": "DBO",
+    "display": "FC Den Bosch"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-03T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932626",
+   "kind": "match",
+   "start": "2026-12-16T17:45:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:9987",
+    "provider_name": "GVVV",
+    "names": [
+     "GVVV"
+    ],
+    "abbreviation": "GVVV",
+    "display": "GVVV"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-16T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932556",
+   "kind": "match",
+   "start": "2026-12-16T19:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:18836",
+    "provider_name": "HSV Hoek",
+    "names": [
+     "HSV Hoek",
+     "Hoek"
+    ],
+    "abbreviation": "HOEK",
+    "display": "HSV Hoek"
+   },
+   "away": {
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
+    "names": [
+     "AZ",
+     "AZ Alkmaar"
+    ],
+    "abbreviation": "AZ",
+    "display": "AZ"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-16T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932557",
+   "kind": "match",
+   "start": "2026-12-16T20:00:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:154",
+    "provider_name": "Vitesse",
+    "names": [
+     "Vitesse"
+    ],
+    "abbreviation": "VIT",
+    "display": "Vitesse"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-16T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401932627",
+   "kind": "match",
+   "start": "2026-12-17T17:45:00Z",
+   "stage": "2e ronde",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:7049",
+    "provider_name": "Excelsior '31",
+    "names": [
+     "Excelsior '31"
+    ],
+    "abbreviation": "EXC",
+    "display": "Excelsior '31"
+   },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "display": "NEC Nijmegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-17T17:45:00Z",
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

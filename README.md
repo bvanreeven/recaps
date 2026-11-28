@@ -1,0 +1,136 @@
+# Recaps
+
+A static site that links to YouTube match recaps without spoiling the result. It shows the full
+schedule for each competition and season and fills in the recaps as they appear. Scores, standings
+and video titles are never shown.
+
+## Setup (once)
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+No API keys are needed.
+
+## Updating the site
+
+```sh
+.venv/bin/python -m recaps all      # update + build
+git add -A && git commit -m "Update" && git push
+```
+
+Or with make: `make update`, then `make publish`. Run `make` to list all targets. `ONLY=eredivisie`
+and `ARGS='--skip-fixtures'` are passed through, and `make run` serves `docs/` locally.
+
+`all` runs these two steps, which you can also run separately:
+
+- `update`: fetches the fixtures, lists new uploads on the configured YouTube channels and matches them to
+  matches or sessions. It finishes with a report (also saved in `data/report.txt`) that lists:
+  - matches played more than 30 hours ago that have no recap yet,
+  - recap-like uploads that matched nothing. These usually point to a missing team alias.
+- `build`: renders `docs/`, which GitHub Pages serves.
+
+Useful flags for `update`:
+
+| Flag | Effect |
+|---|---|
+| `--only eredivisie` | limit to one sport or competition id |
+| `--skip-fixtures` | reuse the stored schedule |
+| `--skip-youtube` | re-match the already listed uploads without fetching new ones (for example after editing `teams.yaml`) |
+| `--full-rescan` | list channel uploads deeply again (needed after adding a competition to an existing channel) |
+
+## Fixing a missed or wrong match
+
+1. Recap title uses a different team name: add an alias in `config/teams.yaml`, then run
+   `update --skip-youtube`.
+2. One-off cases: add the video to `pin` or `ignore` in `config/overrides.yaml`. Event ids are in
+   `data/<sport>/<competition>/<season>.json`.
+
+## How it works
+
+| Part | Where |
+|---|---|
+| Competitions, seasons, channels, source priority | `config/competitions.yaml` |
+| Dutch team names and title aliases | `config/teams.yaml` |
+| Fixture providers: ESPN public JSON (football), Jolpica (F1) | `recaps/fixtures/` |
+| YouTube channel listing (yt-dlp) and watch-page metadata, cached in `data/youtube/` | `recaps/youtube.py` |
+| Title matchers per sport | `recaps/matchers/` |
+| Generated schedules with matched videos | `data/<sport>/<competition>/<season>.json` |
+| Templates, CSS, JS | `site_src/` |
+
+The YouTube titles are only kept in `data/youtube/`. The published site (`docs/`) contains just the
+video ids.
+
+### Source choice
+
+Every recap opens on youtube.com in a new tab, where the video title is visible. For each match the
+main button links to the first video from a channel with `neutral_titles`, then follows the order of
+`sources`. Other videos are shown as small alternative buttons.
+
+| Channel | Used for | Titles |
+|---|---|---|
+| NOS Sport | Eredivisie, Nations League (Oranje) | neutral |
+| ESPN NL | Keuken Kampioen Divisie, KNVB Beker, Eredivisie (fallback) | spoilers |
+| Ziggo Sport | Champions League, Conference League, Nations League | spoilers |
+| Viaplay Sport | Premier League, Formule 1 | spoilers |
+| FORMULA 1 | Formule 1 (English) | neutral |
+
+### Start pages
+
+- **Voetbal**: shows a tile for each competition with its logo, the latest round, the number of
+  unwatched recaps and the next match. The order and size of the tiles are set in the sport's `home`
+  list in `config/competitions.yaml`. Large tiles also list the recaps of the latest round. Logos are
+  `site_src/static/logos/<competition id>.png`, with a `-dark.png` variant for dark mode.
+- **Formule 1**: shows two cards: the last weekend with its recaps, and the next weekend with session
+  times and countdowns. Below them are a season progress line and a calendar grid that marks each GP
+  as upcoming, available (▶) or watched (✓).
+
+Everything that depends on the current time is computed in the browser, so the pages stay correct
+between updates.
+
+### Watched recaps
+
+Watched recaps are marked ✓. This, and the light or dark theme choice, are remembered in the
+browser's localStorage.
+
+## Adding things
+
+- **New season**: add it to `seasons` in `config/competitions.yaml`.
+- **New football competition covered by ESPN**: add an entry with:
+  - the ESPN league slug (e.g. `esp.1`, `ger.1`, `uefa.europa`),
+  - title `keywords`,
+  - `sources`.
+
+  Then run `update --full-rescan` if it reuses an already cached channel. Add it to the sport's
+  `home` list, and add its logo: the scoreboard API's `leagues[0].logos` lists a light and a dark
+  version.
+- **New channel**: add it under `channels`, with a `short` name for the play buttons. The YouTube id is the `UC...` id of the channel page.
+- **New sport**: add a fixture provider in `recaps/fixtures/`, a matcher in
+  `recaps/matchers/`, and a `sports` entry.
+
+## Previewing locally
+
+```sh
+make run   # then open http://localhost:8000
+```
+
+## Updating on GitHub Actions
+
+`.github/workflows/update.yml` runs `make update` four times a day (05:17, 11:17, 17:17 and 21:17
+UTC) and pushes any changes to `data/` and `docs/`, which republishes the site. Start a run by hand
+under Actions → Update → Run workflow. The update report is shown on the run's summary page.
+
+YouTube sometimes blocks requests from GitHub's servers. If channel listing or the watch-page
+metadata starts failing there, run `make update` locally instead.
+
+## Hosting on GitHub Pages
+
+Push the repository to GitHub. Then go to Settings → Pages → Deploy from branch, and pick `main` with
+the `/docs` folder.
+
+## Notes
+
+- yt-dlp no longer supports Python 3.9. `make venv` recreates `.venv` with `python3` and the latest
+  packages; use `make venv PYTHON=python3.12` to pick a specific interpreter.
+- ESPN's JSON API is public but unofficial.

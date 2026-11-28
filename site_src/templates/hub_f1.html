@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "macros.html" import weekend_card %}
+{% block content %}
+<h1>{{ current_sport.name }}</h1>
+{% for entry in entries %}
+<p class="season-line">
+  Seizoen {{ entry.season_id|season_label }}
+  {%- if entry.events %} · <span class="progress" data-total="{{ entry.events|length }}">{{ entry.finished }} van {{ entry.events|length }} races verreden</span>{% endif %}
+  {%- for s in entry.pending_seasons %} · kalender {{ s|season_label }} nog niet bekend{% endfor %}
+</p>
+
+{% if entry.events %}
+<section class="features">
+  {% for event in entry.events %}
+  <div class="feature" data-start="{{ event.start }}" data-end="{{ event.end }}" data-has-video="{{ 'true' if event.sessions|selectattr('videos')|list else 'false' }}" hidden>
+    <p class="kicker"></p>
+    {{ weekend_card(event, anchor=false, countdown=true) }}
+  </div>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Kalender {{ entry.season_id|season_label }}</h2>
+  <div class="tiles">
+    {% for event in entry.events %}
+    {% set race = event.sessions|selectattr("id", "equalto", "race")|first %}
+    <a class="tile{% if race and race.videos %} available{% endif %}" href="{{ root }}{{ entry.url }}#ronde-{{ event.round }}" data-end="{{ event.end }}" data-race-videos="{{ race.videos|map(attribute='id')|join(' ') if race else '' }}">
+      <span class="round">{{ event.round }}</span>
+      <span class="name">{{ event.name|replace("GP van ", "") }}</span>
+      <span class="date">{{ event.start|short_date }} – {{ event.end|short_date }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if entry.seasons|length > 1 %}
+<nav class="seasons">
+  {% for s in entry.seasons %}<a href="{{ root }}{{ season_url(current_sport, entry.competition, s) }}"{% if s == entry.season_id %} aria-current="page"{% endif %}>{{ s|season_label }}</a>{% endfor %}
+</nav>
+{% endif %}
+{% endfor %}
+{% endblock %}

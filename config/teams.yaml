@@ -1,0 +1,88 @@
+# Keyed by the team name used by the fixture provider (ESPN displayName).
+# display: name shown on the site. aliases: extra names that appear in YouTube titles.
+# Matching already tolerates prefixes, accents and dropped words (FC, SC, ...), so only
+# names that share no word with the provider name need an alias.
+
+teams:
+  # Nations
+  Albania: {display: Albanië}
+  Andorra: {display: Andorra}
+  Armenia: {display: Armenië}
+  Austria: {display: Oostenrijk}
+  Azerbaijan: {display: Azerbeidzjan}
+  Belarus: {display: Wit-Rusland}
+  Belgium: {display: België}
+  Bosnia-Herzegovina: {display: Bosnië-Herzegovina, aliases: [Bosnië]}
+  Bulgaria: {display: Bulgarije}
+  Croatia: {display: Kroatië}
+  Cyprus: {display: Cyprus}
+  Czechia: {display: Tsjechië}
+  Denmark: {display: Denemarken}
+  England: {display: Engeland}
+  Estonia: {display: Estland}
+  Faroe Islands: {display: Faeröer, aliases: [Faeröer Eilanden]}
+  Finland: {display: Finland}
+  France: {display: Frankrijk}
+  Georgia: {display: Georgië}
+  Germany: {display: Duitsland}
+  Gibraltar: {display: Gibraltar}
+  Greece: {display: Griekenland}
+  Hungary: {display: Hongarije}
+  Iceland: {display: IJsland}
+  Israel: {display: Israël}
+  Italy: {display: Italië}
+  Kazakhstan: {display: Kazachstan}
+  Kosovo: {display: Kosovo}
+  Latvia: {display: Letland}
+  Liechtenstein: {display: Liechtenstein}
+  Lithuania: {display: Litouwen}
+  Luxembourg: {display: Luxemburg}
+  Malta: {display: Malta}
+  Moldova: {display: Moldavië}
+  Montenegro: {display: Montenegro}
+  Netherlands: {display: Nederland, aliases: [Oranje]}
+  North Macedonia: {display: Noord-Macedonië}
+  Northern Ireland: {display: Noord-Ierland}
+  Norway: {display: Noorwegen}
+  Poland: {display: Polen}
+  Portugal: {display: Portugal}
+  Republic of Ireland: {display: Ierland}
+  Romania: {display: Roemenië}
+  Russia: {display: Rusland}
+  San Marino: {display: San Marino}
+  Scotland: {display: Schotland}
+  Serbia: {display: Servië}
+  Slovakia: {display: Slowakije}
+  Slovenia: {display: Slovenië}
+  Spain: {display: Spanje}
+  Sweden: {display: Zweden}
+  Switzerland: {display: Zwitserland}
+  Türkiye: {display: Turkije, aliases: [Turkey]}
+  Ukraine: {display: Oekraïne}
+  Wales: {display: Wales}
+
+  # Clubs
+  Internazionale: {display: Inter}
+  Barcelona: {display: Barcelona, aliases: [Barça]}
+  Bayern Munich: {display: Bayern München}
+  Paris Saint-Germain: {display: PSG, aliases: [Paris SG, Parijs]}
+  Feyenoord Rotterdam: {display: Feyenoord}
+  Ajax Amsterdam: {display: Ajax}
+  AZ Alkmaar: {display: AZ}
+  PSV Eindhoven: {display: PSV}
+  Slavia Prague: {display: Slavia Praag}
+  Bodo/Glimt: {display: Bodø/Glimt}
+  AEK Athens: {display: AEK Athene}
+  Olympiacos: {display: Olympiakos}
+  "Hapoel Be'er": {display: Hapoel Beer Sheva, aliases: [Beer-Sheva, Beer Sheva]}
+  Red Star Belgrade: {display: Rode Ster Belgrado, aliases: [Crvena Zvezda]}
+  "F.C. København": {display: FC Kopenhagen, aliases: [Kopenhagen]}
+  Union St.-Gilloise: {display: Union Sint-Gillis, aliases: [Union SG, Union]}
+  Tottenham Hotspur: {display: Tottenham Hotspur, aliases: [Spurs]}
+  Wolverhampton Wanderers: {display: Wolverhampton Wanderers, aliases: [Wolves]}
+  Brighton & Hove Albion: {display: Brighton}
+  Nottingham Forest: {display: Nottingham Forest}
+  Manchester United: {display: Manchester United, aliases: [Man United]}
+  West Ham United: {display: West Ham United, aliases: [Hammers]}
+  Sporting CP: {display: Sporting Portugal}
+  Shakhtar Donetsk: {display: Sjachtar Donetsk}

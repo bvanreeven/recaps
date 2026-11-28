@@ -1,0 +1,6925 @@
+{
+ "sport": "voetbal",
+ "competition": "nations-league",
+ "season": "2026-27",
+ "updated": "2026-11-28T19:16:39Z",
+ "events": [
+  {
+   "id": "espn:401861047",
+   "kind": "match",
+   "start": "2026-09-24T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:587",
+    "provider_name": "Andorra",
+    "names": [
+     "Andorra"
+    ],
+    "abbreviation": "AND",
+    "display": "Andorra"
+   },
+   "away": {
+    "id": "espn:453",
+    "provider_name": "Malta",
+    "names": [
+     "Malta"
+    ],
+    "abbreviation": "MLT",
+    "display": "Malta"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861041",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "away": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": [
+      {
+       "id": "6ohtxI28mo0",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "KhF2_GEqHyQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861042",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "away": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861043",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:589",
+    "provider_name": "Liechtenstein",
+    "names": [
+     "Liechtenstein"
+    ],
+    "abbreviation": "LIE",
+    "display": "Liechtenstein"
+   },
+   "away": {
+    "id": "espn:460",
+    "provider_name": "Lithuania",
+    "names": [
+     "Lithuania",
+     "Litouwen"
+    ],
+    "abbreviation": "LTU",
+    "display": "Litouwen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861044",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "away": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": [
+      {
+       "id": "KRCtTPClEto",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861045",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "away": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861046",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "away": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861048",
+   "kind": "match",
+   "start": "2026-09-24T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "away": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-24T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861049",
+   "kind": "match",
+   "start": "2026-09-25T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "away": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T16:00:00Z",
+     "videos": [
+      {
+       "id": "zfHu87QSgSU",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861050",
+   "kind": "match",
+   "start": "2026-09-25T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "away": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861051",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "away": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861052",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "away": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": [
+      {
+       "id": "_hdyv-O02ug",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861053",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "away": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": [
+      {
+       "id": "HVGXrlFB92M",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861054",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "away": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861055",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "away": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861056",
+   "kind": "match",
+   "start": "2026-09-25T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "away": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-25T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861057",
+   "kind": "match",
+   "start": "2026-09-26T13:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "away": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T13:00:00Z",
+     "videos": [
+      {
+       "id": "xWLNdm4jGfc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861058",
+   "kind": "match",
+   "start": "2026-09-26T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "away": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T16:00:00Z",
+     "videos": [
+      {
+       "id": "g3qGMrC8Ysg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861059",
+   "kind": "match",
+   "start": "2026-09-26T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "away": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861060",
+   "kind": "match",
+   "start": "2026-09-26T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "away": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861061",
+   "kind": "match",
+   "start": "2026-09-26T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "away": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861062",
+   "kind": "match",
+   "start": "2026-09-26T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "away": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861063",
+   "kind": "match",
+   "start": "2026-09-26T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "away": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T18:45:00Z",
+     "videos": [
+      {
+       "id": "pn5AzPk6GtA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861064",
+   "kind": "match",
+   "start": "2026-09-26T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "away": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861065",
+   "kind": "match",
+   "start": "2026-09-26T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "away": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861066",
+   "kind": "match",
+   "start": "2026-09-26T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "away": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-26T18:45:00Z",
+     "videos": [
+      {
+       "id": "TcWSHwff9pI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861067",
+   "kind": "match",
+   "start": "2026-09-27T13:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:460",
+    "provider_name": "Lithuania",
+    "names": [
+     "Lithuania",
+     "Litouwen"
+    ],
+    "abbreviation": "LTU",
+    "display": "Litouwen"
+   },
+   "away": {
+    "id": "espn:581",
+    "provider_name": "Azerbaijan",
+    "names": [
+     "Azerbaijan",
+     "Azerbeidzjan"
+    ],
+    "abbreviation": "AZE",
+    "display": "Azerbeidzjan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861068",
+   "kind": "match",
+   "start": "2026-09-27T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "away": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T16:00:00Z",
+     "videos": [
+      {
+       "id": "C4vpXsIVnZk",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "rthGdcBAnC0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861069",
+   "kind": "match",
+   "start": "2026-09-27T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:16721",
+    "provider_name": "Gibraltar",
+    "names": [
+     "Gibraltar"
+    ],
+    "abbreviation": "GIB",
+    "display": "Gibraltar"
+   },
+   "away": {
+    "id": "espn:587",
+    "provider_name": "Andorra",
+    "names": [
+     "Andorra"
+    ],
+    "abbreviation": "AND",
+    "display": "Andorra"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861070",
+   "kind": "match",
+   "start": "2026-09-27T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "away": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T16:00:00Z",
+     "videos": [
+      {
+       "id": "Os6ojymF_Y4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861071",
+   "kind": "match",
+   "start": "2026-09-27T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "away": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861072",
+   "kind": "match",
+   "start": "2026-09-27T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "away": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861073",
+   "kind": "match",
+   "start": "2026-09-27T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "away": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T18:45:00Z",
+     "videos": [
+      {
+       "id": "eqTvdx95Cuc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861074",
+   "kind": "match",
+   "start": "2026-09-27T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "away": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-27T18:45:00Z",
+     "videos": [
+      {
+       "id": "GKIDHZmf-28",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861075",
+   "kind": "match",
+   "start": "2026-09-28T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "away": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T16:00:00Z",
+     "videos": [
+      {
+       "id": "Dn2kd_RckJs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861076",
+   "kind": "match",
+   "start": "2026-09-28T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "away": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861082",
+   "kind": "match",
+   "start": "2026-09-28T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "away": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861077",
+   "kind": "match",
+   "start": "2026-09-28T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "away": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T18:45:00Z",
+     "videos": [
+      {
+       "id": "AXiylSQ2JaQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861078",
+   "kind": "match",
+   "start": "2026-09-28T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "away": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861079",
+   "kind": "match",
+   "start": "2026-09-28T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "away": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861080",
+   "kind": "match",
+   "start": "2026-09-28T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "away": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861081",
+   "kind": "match",
+   "start": "2026-09-28T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "away": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-28T18:45:00Z",
+     "videos": [
+      {
+       "id": "RrEtZLFlf6w",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861089",
+   "kind": "match",
+   "start": "2026-09-29T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "away": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861090",
+   "kind": "match",
+   "start": "2026-09-29T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "away": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861083",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "away": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861084",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "away": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": [
+      {
+       "id": "zPnAkMpuGYk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861085",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "away": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861086",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "away": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861087",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "away": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861088",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "away": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861091",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "away": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861092",
+   "kind": "match",
+   "start": "2026-09-29T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "away": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-09-29T18:45:00Z",
+     "videos": [
+      {
+       "id": "zfssEGeeVV0",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861093",
+   "kind": "match",
+   "start": "2026-10-01T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:581",
+    "provider_name": "Azerbaijan",
+    "names": [
+     "Azerbaijan",
+     "Azerbeidzjan"
+    ],
+    "abbreviation": "AZE",
+    "display": "Azerbeidzjan"
+   },
+   "away": {
+    "id": "espn:589",
+    "provider_name": "Liechtenstein",
+    "names": [
+     "Liechtenstein"
+    ],
+    "abbreviation": "LIE",
+    "display": "Liechtenstein"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861094",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "away": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": [
+      {
+       "id": "_tSdw2ZGH0s",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861095",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "away": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861096",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "away": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": [
+      {
+       "id": "5Tfcg5AM45M",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861097",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "away": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": [
+      {
+       "id": "sxMfglTWUnk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861098",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "away": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": [
+      {
+       "id": "VhabvR4r4n8",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "ikkiH6xPT8o",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861099",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:453",
+    "provider_name": "Malta",
+    "names": [
+     "Malta"
+    ],
+    "abbreviation": "MLT",
+    "display": "Malta"
+   },
+   "away": {
+    "id": "espn:16721",
+    "provider_name": "Gibraltar",
+    "names": [
+     "Gibraltar"
+    ],
+    "abbreviation": "GIB",
+    "display": "Gibraltar"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861100",
+   "kind": "match",
+   "start": "2026-10-01T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "away": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-01T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861101",
+   "kind": "match",
+   "start": "2026-10-02T14:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "away": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861104",
+   "kind": "match",
+   "start": "2026-10-02T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "away": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861105",
+   "kind": "match",
+   "start": "2026-10-02T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "away": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861102",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "away": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861103",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "away": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": [
+      {
+       "id": "Kq0VKai1a6k",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861106",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "away": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861107",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "away": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861108",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "away": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861109",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "away": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": [
+      {
+       "id": "_KA7mNm6bKk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861110",
+   "kind": "match",
+   "start": "2026-10-02T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "away": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-02T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861111",
+   "kind": "match",
+   "start": "2026-10-03T13:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "away": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861112",
+   "kind": "match",
+   "start": "2026-10-03T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "away": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861113",
+   "kind": "match",
+   "start": "2026-10-03T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "away": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T16:00:00Z",
+     "videos": [
+      {
+       "id": "N7mMaPA8Roc",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861114",
+   "kind": "match",
+   "start": "2026-10-03T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "away": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861115",
+   "kind": "match",
+   "start": "2026-10-03T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "away": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861116",
+   "kind": "match",
+   "start": "2026-10-03T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "away": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861117",
+   "kind": "match",
+   "start": "2026-10-03T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "away": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861118",
+   "kind": "match",
+   "start": "2026-10-03T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "away": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-03T18:45:00Z",
+     "videos": [
+      {
+       "id": "kAI2GxJY1XE",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861119",
+   "kind": "match",
+   "start": "2026-10-04T13:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:581",
+    "provider_name": "Azerbaijan",
+    "names": [
+     "Azerbaijan",
+     "Azerbeidzjan"
+    ],
+    "abbreviation": "AZE",
+    "display": "Azerbeidzjan"
+   },
+   "away": {
+    "id": "espn:460",
+    "provider_name": "Lithuania",
+    "names": [
+     "Lithuania",
+     "Litouwen"
+    ],
+    "abbreviation": "LTU",
+    "display": "Litouwen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861120",
+   "kind": "match",
+   "start": "2026-10-04T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:453",
+    "provider_name": "Malta",
+    "names": [
+     "Malta"
+    ],
+    "abbreviation": "MLT",
+    "display": "Malta"
+   },
+   "away": {
+    "id": "espn:587",
+    "provider_name": "Andorra",
+    "names": [
+     "Andorra"
+    ],
+    "abbreviation": "AND",
+    "display": "Andorra"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861121",
+   "kind": "match",
+   "start": "2026-10-04T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "away": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861122",
+   "kind": "match",
+   "start": "2026-10-04T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "away": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T18:45:00Z",
+     "videos": [
+      {
+       "id": "Xet8gktSojU",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "0r0hpmUffjw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861123",
+   "kind": "match",
+   "start": "2026-10-04T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "away": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T18:45:00Z",
+     "videos": [
+      {
+       "id": "P9AMtBTowU8",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861124",
+   "kind": "match",
+   "start": "2026-10-04T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "away": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861125",
+   "kind": "match",
+   "start": "2026-10-04T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "away": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861126",
+   "kind": "match",
+   "start": "2026-10-04T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "away": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-04T18:45:00Z",
+     "videos": [
+      {
+       "id": "ZuBQii3TiMg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861127",
+   "kind": "match",
+   "start": "2026-10-05T16:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "away": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861128",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "away": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861129",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "away": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": [
+      {
+       "id": "yLjEr01S43g",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861130",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "away": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861131",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "away": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": [
+      {
+       "id": "0TErig5bu_E",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861132",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "away": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861133",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "away": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861134",
+   "kind": "match",
+   "start": "2026-10-05T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "away": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-05T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861135",
+   "kind": "match",
+   "start": "2026-10-06T14:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "away": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861136",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "away": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861137",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "away": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": [
+      {
+       "id": "gr1XqeXMmNA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861138",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "away": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861139",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "away": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861140",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "away": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861141",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "away": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861142",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "away": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": [
+      {
+       "id": "oQXMxTZASgQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861143",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "away": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861144",
+   "kind": "match",
+   "start": "2026-10-06T18:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "away": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-10-06T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861145",
+   "kind": "match",
+   "start": "2026-11-12T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "away": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T17:00:00Z",
+     "videos": [
+      {
+       "id": "jfcnlzStqAA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861146",
+   "kind": "match",
+   "start": "2026-11-12T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "away": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861147",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "away": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861148",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "away": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": [
+      {
+       "id": "KbePIpuprfg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861149",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "away": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861150",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "away": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": [
+      {
+       "id": "YDx-NpOKCbg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861151",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "away": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": [
+      {
+       "id": "1mGlZTS4PRA",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861152",
+   "kind": "match",
+   "start": "2026-11-12T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "away": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-12T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861162",
+   "kind": "match",
+   "start": "2026-11-13T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "away": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861153",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:589",
+    "provider_name": "Liechtenstein",
+    "names": [
+     "Liechtenstein"
+    ],
+    "abbreviation": "LIE",
+    "display": "Liechtenstein"
+   },
+   "away": {
+    "id": "espn:581",
+    "provider_name": "Azerbaijan",
+    "names": [
+     "Azerbaijan",
+     "Azerbeidzjan"
+    ],
+    "abbreviation": "AZE",
+    "display": "Azerbeidzjan"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861154",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "away": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861155",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:587",
+    "provider_name": "Andorra",
+    "names": [
+     "Andorra"
+    ],
+    "abbreviation": "AND",
+    "display": "Andorra"
+   },
+   "away": {
+    "id": "espn:16721",
+    "provider_name": "Gibraltar",
+    "names": [
+     "Gibraltar"
+    ],
+    "abbreviation": "GIB",
+    "display": "Gibraltar"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861156",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "away": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861157",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "away": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861158",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "away": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": [
+      {
+       "id": "U_R4eA3Rczg",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861159",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "away": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": [
+      {
+       "id": "3iBPg3T5C-E",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "KPlh43H4ArQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861160",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "away": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861161",
+   "kind": "match",
+   "start": "2026-11-13T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "away": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861163",
+   "kind": "match",
+   "start": "2026-11-14T14:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "away": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861164",
+   "kind": "match",
+   "start": "2026-11-14T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "away": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861165",
+   "kind": "match",
+   "start": "2026-11-14T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "away": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T17:00:00Z",
+     "videos": [
+      {
+       "id": "4nQJaz2XHiw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861166",
+   "kind": "match",
+   "start": "2026-11-14T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "away": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861167",
+   "kind": "match",
+   "start": "2026-11-14T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "away": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T19:45:00Z",
+     "videos": [
+      {
+       "id": "wFykRVxKIGY",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861168",
+   "kind": "match",
+   "start": "2026-11-14T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "away": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861169",
+   "kind": "match",
+   "start": "2026-11-14T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "away": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861170",
+   "kind": "match",
+   "start": "2026-11-14T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "away": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-14T19:45:00Z",
+     "videos": [
+      {
+       "id": "zAYiiOAxo2U",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861171",
+   "kind": "match",
+   "start": "2026-11-15T14:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:456",
+    "provider_name": "Latvia",
+    "names": [
+     "Latvia",
+     "Letland"
+    ],
+    "abbreviation": "LVA",
+    "display": "Letland"
+   },
+   "away": {
+    "id": "espn:579",
+    "provider_name": "Armenia",
+    "names": [
+     "Armenia",
+     "Armenië"
+    ],
+    "abbreviation": "ARM",
+    "display": "Armenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861172",
+   "kind": "match",
+   "start": "2026-11-15T14:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C2",
+   "status": "finished",
+   "home": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "away": {
+    "id": "espn:6775",
+    "provider_name": "Montenegro",
+    "names": [
+     "Montenegro"
+    ],
+    "abbreviation": "MNE",
+    "display": "Montenegro"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861173",
+   "kind": "match",
+   "start": "2026-11-15T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "away": {
+    "id": "espn:585",
+    "provider_name": "Albania",
+    "names": [
+     "Albania",
+     "Albanië"
+    ],
+    "abbreviation": "ALB",
+    "display": "Albanië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861174",
+   "kind": "match",
+   "start": "2026-11-15T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C1",
+   "status": "finished",
+   "home": {
+    "id": "espn:458",
+    "provider_name": "Finland",
+    "names": [
+     "Finland"
+    ],
+    "abbreviation": "FIN",
+    "display": "Finland"
+   },
+   "away": {
+    "id": "espn:588",
+    "provider_name": "San Marino",
+    "names": [
+     "San Marino"
+    ],
+    "abbreviation": "SMR",
+    "display": "San Marino"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861175",
+   "kind": "match",
+   "start": "2026-11-15T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "away": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T19:45:00Z",
+     "videos": [
+      {
+       "id": "eYdZTQOxTaI",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861176",
+   "kind": "match",
+   "start": "2026-11-15T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "away": {
+    "id": "espn:162",
+    "provider_name": "Italy",
+    "names": [
+     "Italië",
+     "Italy"
+    ],
+    "abbreviation": "ITA",
+    "display": "Italië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T19:45:00Z",
+     "videos": [
+      {
+       "id": "rUg8iTsz3sw",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861177",
+   "kind": "match",
+   "start": "2026-11-15T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A1",
+   "status": "finished",
+   "home": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "away": {
+    "id": "espn:465",
+    "provider_name": "Türkiye",
+    "names": [
+     "Turkey",
+     "Turkije",
+     "Türkiye"
+    ],
+    "abbreviation": "TUR",
+    "display": "Turkije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T19:45:00Z",
+     "videos": [
+      {
+       "id": "Ds2YajLDSp4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861178",
+   "kind": "match",
+   "start": "2026-11-15T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A3",
+   "status": "finished",
+   "home": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "away": {
+    "id": "espn:450",
+    "provider_name": "Czechia",
+    "names": [
+     "Czechia",
+     "Tsjechië"
+    ],
+    "abbreviation": "CZE",
+    "display": "Tsjechië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-15T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861180",
+   "kind": "match",
+   "start": "2026-11-16T15:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "away": {
+    "id": "espn:483",
+    "provider_name": "Moldova",
+    "names": [
+     "Moldavië",
+     "Moldova"
+    ],
+    "abbreviation": "MDA",
+    "display": "Moldavië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861181",
+   "kind": "match",
+   "start": "2026-11-16T15:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C3",
+   "status": "finished",
+   "home": {
+    "id": "espn:2619",
+    "provider_name": "Kazakhstan",
+    "names": [
+     "Kazachstan",
+     "Kazakhstan"
+    ],
+    "abbreviation": "KAZ",
+    "display": "Kazachstan"
+   },
+   "away": {
+    "id": "espn:468",
+    "provider_name": "Slovakia",
+    "names": [
+     "Slovakia",
+     "Slowakije"
+    ],
+    "abbreviation": "SVK",
+    "display": "Slowakije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T15:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861182",
+   "kind": "match",
+   "start": "2026-11-16T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:470",
+    "provider_name": "Iceland",
+    "names": [
+     "IJsland",
+     "Iceland"
+    ],
+    "abbreviation": "ISL",
+    "display": "IJsland"
+   },
+   "away": {
+    "id": "espn:582",
+    "provider_name": "Luxembourg",
+    "names": [
+     "Luxembourg",
+     "Luxemburg"
+    ],
+    "abbreviation": "LUX",
+    "display": "Luxemburg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861183",
+   "kind": "match",
+   "start": "2026-11-16T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group C4",
+   "status": "finished",
+   "home": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "away": {
+    "id": "espn:462",
+    "provider_name": "Bulgaria",
+    "names": [
+     "Bulgaria",
+     "Bulgarije"
+    ],
+    "abbreviation": "BUL",
+    "display": "Bulgarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861184",
+   "kind": "match",
+   "start": "2026-11-16T17:00:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D2",
+   "status": "finished",
+   "home": {
+    "id": "espn:460",
+    "provider_name": "Lithuania",
+    "names": [
+     "Lithuania",
+     "Litouwen"
+    ],
+    "abbreviation": "LTU",
+    "display": "Litouwen"
+   },
+   "away": {
+    "id": "espn:589",
+    "provider_name": "Liechtenstein",
+    "names": [
+     "Liechtenstein"
+    ],
+    "abbreviation": "LIE",
+    "display": "Liechtenstein"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861179",
+   "kind": "match",
+   "start": "2026-11-16T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group D1",
+   "status": "finished",
+   "home": {
+    "id": "espn:16721",
+    "provider_name": "Gibraltar",
+    "names": [
+     "Gibraltar"
+    ],
+    "abbreviation": "GIB",
+    "display": "Gibraltar"
+   },
+   "away": {
+    "id": "espn:453",
+    "provider_name": "Malta",
+    "names": [
+     "Malta"
+    ],
+    "abbreviation": "MLT",
+    "display": "Malta"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861185",
+   "kind": "match",
+   "start": "2026-11-16T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "away": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T19:45:00Z",
+     "videos": [
+      {
+       "id": "iTsEpBCAYAs",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "rZKtKRzajlk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861186",
+   "kind": "match",
+   "start": "2026-11-16T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:475",
+    "provider_name": "Switzerland",
+    "names": [
+     "Switzerland",
+     "Zwitserland"
+    ],
+    "abbreviation": "SUI",
+    "display": "Zwitserland"
+   },
+   "away": {
+    "id": "espn:580",
+    "provider_name": "Scotland",
+    "names": [
+     "Schotland",
+     "Scotland"
+    ],
+    "abbreviation": "SCO",
+    "display": "Schotland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861187",
+   "kind": "match",
+   "start": "2026-11-16T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B1",
+   "status": "finished",
+   "home": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "away": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861188",
+   "kind": "match",
+   "start": "2026-11-16T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A2",
+   "status": "finished",
+   "home": {
+    "id": "espn:455",
+    "provider_name": "Greece",
+    "names": [
+     "Greece",
+     "Griekenland"
+    ],
+    "abbreviation": "GRE",
+    "display": "Griekenland"
+   },
+   "away": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-16T19:45:00Z",
+     "videos": [
+      {
+       "id": "CyKanyiGxVs",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861189",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "away": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": [
+      {
+       "id": "NW805TKQON4",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861190",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:457",
+    "provider_name": "Ukraine",
+    "names": [
+     "Oekraïne",
+     "Ukraine"
+    ],
+    "abbreviation": "UKR",
+    "display": "Oekraïne"
+   },
+   "away": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861191",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B2",
+   "status": "finished",
+   "home": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "away": {
+    "id": "espn:586",
+    "provider_name": "Northern Ireland",
+    "names": [
+     "N Ireland",
+     "Noord-Ierland",
+     "Northern Ireland"
+    ],
+    "abbreviation": "NIR",
+    "display": "Noord-Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861192",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "away": {
+    "id": "espn:18272",
+    "provider_name": "Kosovo",
+    "names": [
+     "Kosovo"
+    ],
+    "abbreviation": "KOS",
+    "display": "Kosovo"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861193",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B3",
+   "status": "finished",
+   "home": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "away": {
+    "id": "espn:474",
+    "provider_name": "Austria",
+    "names": [
+     "Austria",
+     "Oostenrijk"
+    ],
+    "abbreviation": "AUT",
+    "display": "Oostenrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861194",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group A4",
+   "status": "finished",
+   "home": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "away": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": [
+      {
+       "id": "tqKzaR4A5dk",
+       "channel": "Ziggo Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn:401861195",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:471",
+    "provider_name": "Poland",
+    "names": [
+     "Poland",
+     "Polen"
+    ],
+    "abbreviation": "POL",
+    "display": "Polen"
+   },
+   "away": {
+    "id": "espn:466",
+    "provider_name": "Sweden",
+    "names": [
+     "Sweden",
+     "Zweden"
+    ],
+    "abbreviation": "SWE",
+    "display": "Zweden"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401861196",
+   "kind": "match",
+   "start": "2026-11-17T19:45:00Z",
+   "stage": "Competitiefase",
+   "leg": null,
+   "group": "Group B4",
+   "status": "finished",
+   "home": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "away": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-11-17T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936083",
+   "kind": "match",
+   "start": "2027-03-25T17:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "away": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936088",
+   "kind": "match",
+   "start": "2027-03-25T19:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "away": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936095",
+   "kind": "match",
+   "start": "2027-03-25T19:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "away": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936099",
+   "kind": "match",
+   "start": "2027-03-25T19:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "away": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936102",
+   "kind": "match",
+   "start": "2027-03-25T19:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "away": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936104",
+   "kind": "match",
+   "start": "2027-03-25T19:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "away": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-25T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936082",
+   "kind": "match",
+   "start": "2027-03-27T14:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "away": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936091",
+   "kind": "match",
+   "start": "2027-03-27T17:00:00Z",
+   "stage": "Kwartfinales",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "away": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936096",
+   "kind": "match",
+   "start": "2027-03-27T17:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "away": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T17:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936087",
+   "kind": "match",
+   "start": "2027-03-27T19:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "away": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936098",
+   "kind": "match",
+   "start": "2027-03-27T19:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "away": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936103",
+   "kind": "match",
+   "start": "2027-03-27T19:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "1st Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "away": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-27T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936081",
+   "kind": "match",
+   "start": "2027-03-28T13:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:463",
+    "provider_name": "North Macedonia",
+    "names": [
+     "Noord-Macedonië",
+     "North Macedonia"
+    ],
+    "abbreviation": "MKD",
+    "display": "Noord-Macedonië"
+   },
+   "away": {
+    "id": "espn:445",
+    "provider_name": "Cyprus",
+    "names": [
+     "Cyprus"
+    ],
+    "abbreviation": "CYP",
+    "display": "Cyprus"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936086",
+   "kind": "match",
+   "start": "2027-03-28T16:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:6757",
+    "provider_name": "Serbia",
+    "names": [
+     "Serbia",
+     "Servië"
+    ],
+    "abbreviation": "SRB",
+    "display": "Servië"
+   },
+   "away": {
+    "id": "espn:480",
+    "provider_name": "Hungary",
+    "names": [
+     "Hongarije",
+     "Hungary"
+    ],
+    "abbreviation": "HUN",
+    "display": "Hongarije"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936072",
+   "kind": "match",
+   "start": "2027-03-28T18:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:461",
+    "provider_name": "Israel",
+    "names": [
+     "Israel",
+     "Israël"
+    ],
+    "abbreviation": "ISR",
+    "display": "Israël"
+   },
+   "away": {
+    "id": "espn:583",
+    "provider_name": "Belarus",
+    "names": [
+     "Belarus",
+     "Wit-Rusland"
+    ],
+    "abbreviation": "BLR",
+    "display": "Wit-Rusland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936089",
+   "kind": "match",
+   "start": "2027-03-28T18:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:481",
+    "provider_name": "Germany",
+    "names": [
+     "Duitsland",
+     "Germany"
+    ],
+    "abbreviation": "GER",
+    "display": "Duitsland"
+   },
+   "away": {
+    "id": "espn:459",
+    "provider_name": "Belgium",
+    "names": [
+     "Belgium",
+     "België"
+    ],
+    "abbreviation": "BEL",
+    "display": "België"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936097",
+   "kind": "match",
+   "start": "2027-03-28T18:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:479",
+    "provider_name": "Denmark",
+    "names": [
+     "Denemarken",
+     "Denmark"
+    ],
+    "abbreviation": "DEN",
+    "display": "Denemarken"
+   },
+   "away": {
+    "id": "espn:452",
+    "provider_name": "Bosnia-Herzegovina",
+    "names": [
+     "Bosnia-Herz",
+     "Bosnia-Herzegovina",
+     "Bosnië",
+     "Bosnië-Herzegovina"
+    ],
+    "abbreviation": "BIH",
+    "display": "Bosnië-Herzegovina"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936101",
+   "kind": "match",
+   "start": "2027-03-28T18:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:478",
+    "provider_name": "France",
+    "names": [
+     "France",
+     "Frankrijk"
+    ],
+    "abbreviation": "FRA",
+    "display": "Frankrijk"
+   },
+   "away": {
+    "id": "espn:164",
+    "provider_name": "Spain",
+    "names": [
+     "Spain",
+     "Spanje"
+    ],
+    "abbreviation": "ESP",
+    "display": "Spanje"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-28T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936093",
+   "kind": "match",
+   "start": "2027-03-30T16:00:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:584",
+    "provider_name": "Georgia",
+    "names": [
+     "Georgia",
+     "Georgië"
+    ],
+    "abbreviation": "GEO",
+    "display": "Georgië"
+   },
+   "away": {
+    "id": "espn:447",
+    "provider_name": "Faroe Islands",
+    "names": [
+     "Faeröer",
+     "Faeröer Eilanden",
+     "Faroe Islands"
+    ],
+    "abbreviation": "FRO",
+    "display": "Faeröer"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936084",
+   "kind": "match",
+   "start": "2027-03-30T18:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:578",
+    "provider_name": "Wales",
+    "names": [
+     "Wales"
+    ],
+    "abbreviation": "WAL",
+    "display": "Wales"
+   },
+   "away": {
+    "id": "espn:472",
+    "provider_name": "Slovenia",
+    "names": [
+     "Slovenia",
+     "Slovenië"
+    ],
+    "abbreviation": "SVN",
+    "display": "Slovenië"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936085",
+   "kind": "match",
+   "start": "2027-03-30T18:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:477",
+    "provider_name": "Croatia",
+    "names": [
+     "Croatia",
+     "Kroatië"
+    ],
+    "abbreviation": "CRO",
+    "display": "Kroatië"
+   },
+   "away": {
+    "id": "espn:476",
+    "provider_name": "Republic of Ireland",
+    "names": [
+     "Ierland",
+     "Rep Ireland",
+     "Republic of Ireland"
+    ],
+    "abbreviation": "IRL",
+    "display": "Ierland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936090",
+   "kind": "match",
+   "start": "2027-03-30T18:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:448",
+    "provider_name": "England",
+    "names": [
+     "Engeland",
+     "England"
+    ],
+    "abbreviation": "ENG",
+    "display": "Engeland"
+   },
+   "away": {
+    "id": "espn:464",
+    "provider_name": "Norway",
+    "names": [
+     "Noorwegen",
+     "Norway"
+    ],
+    "abbreviation": "NOR",
+    "display": "Noorwegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936094",
+   "kind": "match",
+   "start": "2027-03-30T18:45:00Z",
+   "stage": "Promotionrelegation playoffs",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:473",
+    "provider_name": "Romania",
+    "names": [
+     "Roemenië",
+     "Romania"
+    ],
+    "abbreviation": "ROU",
+    "display": "Roemenië"
+   },
+   "away": {
+    "id": "espn:444",
+    "provider_name": "Estonia",
+    "names": [
+     "Estland",
+     "Estonia"
+    ],
+    "abbreviation": "EST",
+    "display": "Estland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T18:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401936100",
+   "kind": "match",
+   "start": "2027-03-30T18:45:00Z",
+   "stage": "Kwartfinales",
+   "leg": "2nd Leg",
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:482",
+    "provider_name": "Portugal",
+    "names": [
+     "Portugal"
+    ],
+    "abbreviation": "POR",
+    "display": "Portugal"
+   },
+   "away": {
+    "id": "espn:449",
+    "provider_name": "Netherlands",
+    "names": [
+     "Nederland",
+     "Netherlands",
+     "Oranje"
+    ],
+    "abbreviation": "NED",
+    "display": "Nederland"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-30T18:45:00Z",
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+yt-dlp
+pyyaml
+jinja2

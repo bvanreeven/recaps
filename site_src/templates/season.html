@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% from "macros.html" import match_row, weekend_card, logo %}
+{% block page_head %}
+<header class="page-head">
+  <div class="page-head-inner">
+  {% if has_logo %}
+  <span class="page-logo">{{ logo(root, competition.id) }}</span>
+  {% endif %}
+  <div class="page-title">
+    <h1>{{ competition.name }}</h1>
+    <span class="page-context" data-default="Seizoen {{ season_id|season_label }}">Seizoen {{ season_id|season_label }}</span>
+  </div>
+  <nav class="seasons">
+    {% for s in seasons|reverse %}<a href="{{ s }}.html"{% if s == season_id %} aria-current="page"{% endif %}>{{ s|season_label }}</a>{% endfor %}
+  </nav>
+  </div>
+</header>
+{% endblock %}
+{% block content %}
+{% if not stages %}
+<p class="empty">Het programma voor dit seizoen is nog niet bekend.</p>
+{% endif %}
+{% for stage in stages %}
+<section class="stage">
+  {% if stage.label %}<h2>{{ stage.label }}</h2>{% endif %}
+  {% for day in stage.days %}
+  {% if day.events[0].kind == 'weekend' %}
+  {% for event in day.events %}{{ weekend_card(event) }}{% endfor %}
+  {% else %}
+  <div class="day" data-date="{{ day.date }}" data-context="{% if stage.label %}{{ stage.label }} · {% endif %}{{ day.label }}">
+    <h3>{{ day.label }}</h3>
+    {% for event in day.events %}{{ match_row(event) }}{% endfor %}
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

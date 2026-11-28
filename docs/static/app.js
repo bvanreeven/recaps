@@ -1,0 +1,223 @@
+(function () {
+  var store = {
+    get: function (key) {
+      try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+    },
+    set: function (key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+    }
+  };
+
+  var systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme || (systemDark.matches ? "dark" : "light");
+  }
+
+  systemDark.addEventListener("change", function () { applyTheme(store.get("theme")); });
+
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".theme-toggle")) return;
+    var theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    store.set("theme", theme);
+    applyTheme(theme);
+  });
+
+  var watched = store.get("watched") || {};
+
+  function markWatched(videoId) {
+    watched[videoId] = Date.now();
+    store.set("watched", watched);
+    applyWatched();
+  }
+
+  function applyWatched() {
+    document.querySelectorAll("[data-video]").forEach(function (button) {
+      button.classList.toggle("watched", !!watched[button.dataset.video]);
+    });
+    document.querySelectorAll("[data-race-videos]").forEach(function (tile) {
+      var ids = tile.dataset.raceVideos.split(" ").filter(Boolean);
+      tile.classList.toggle("watched", ids.some(function (id) { return watched[id]; }));
+    });
+    document.querySelectorAll("[data-latest-videos]").forEach(function (league) {
+      var groups = league.dataset.latestVideos.split("|").filter(Boolean);
+      var badge = league.querySelector(".league-badge");
+      var fresh = groups.filter(function (group) {
+        return !group.split(" ").some(function (id) { return watched[id]; });
+      }).length;
+      badge.hidden = !groups.length;
+      badge.classList.toggle("seen", !fresh);
+      badge.textContent = fresh ? fresh + " nieuw" : "✓ gezien";
+    });
+  }
+
+  function onVideoClick(event) {
+    var link = event.target.closest("[data-video]");
+    if (link) markWatched(link.dataset.video);
+  }
+
+  document.addEventListener("click", onVideoClick);
+  document.addEventListener("auxclick", onVideoClick);
+
+  function applyLimits() {
+    document.querySelectorAll("[data-limit]").forEach(function (box) {
+      var limit = Number(box.dataset.limit);
+      var expanded = box.classList.contains("expanded");
+      var rows = box.querySelectorAll(".hub-row");
+      rows.forEach(function (row, index) { row.classList.toggle("over", !expanded && index >= limit); });
+      if (rows.length <= limit) return;
+      var more = box.querySelector(".more");
+      if (!more) {
+        more = document.createElement("button");
+        more.type = "button";
+        more.className = "more";
+        box.appendChild(more);
+      }
+      more.textContent = expanded ? "Toon minder" : "Toon alle " + rows.length;
+    });
+  }
+
+  document.addEventListener("click", function (event) {
+    var more = event.target.closest(".more");
+    if (!more) return;
+    more.closest("[data-limit]").classList.toggle("expanded");
+    applyLimits();
+  });
+
+  function markPending() {
+    var now = Date.now();
+    document.querySelectorAll(".pending[data-start]").forEach(function (el) {
+      var future = Date.parse(el.dataset.start) > now;
+      el.classList.toggle("future", future);
+      el.title = future ? "Nog niet gespeeld" : "Nog geen samenvatting gevonden";
+    });
+  }
+
+  function scrollToToday() {
+    if (location.hash) return;
+    var today = new Date();
+    var iso = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
+    var blocks = document.querySelectorAll(".stage [data-date]");
+    if (!blocks.length) return;
+    var target = null;
+    blocks.forEach(function (el) { if (el.dataset.date <= iso) target = el; });
+    if (target && target !== blocks[0]) target.scrollIntoView({ block: "start" });
+  }
+
+  var MINUTE = 60000, HOUR = 60 * MINUTE, DAY = 24 * HOUR;
+
+  function relative(ms) {
+    if (ms < HOUR) return "over " + Math.max(1, Math.round(ms / MINUTE)) + " min";
+    if (ms < DAY) return "over " + Math.round(ms / HOUR) + " uur";
+    var days = Math.round(ms / DAY);
+    return "over " + days + (days === 1 ? " dag" : " dagen");
+  }
+
+  function updateCountdowns(now) {
+    document.querySelectorAll(".countdown[data-start]").forEach(function (el) {
+      var diff = Date.parse(el.dataset.start) - now;
+      el.textContent = diff > 0 ? relative(diff) : diff > -2 * HOUR ? "nu bezig" : "";
+      el.classList.toggle("live", diff <= 0 && diff > -2 * HOUR);
+    });
+  }
+
+  var nextFormat = new Intl.DateTimeFormat("nl-NL", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Amsterdam" });
+
+  function nextLabel(ms) {
+    var parts = {};
+    nextFormat.formatToParts(new Date(ms)).forEach(function (part) { parts[part.type] = part.value; });
+    return parts.weekday.replace(".", "") + " " + parts.day + " " + parts.month.replace(".", "") + " " + parts.hour + ":" + parts.minute;
+  }
+
+  function updateNext(now) {
+    document.querySelectorAll(".league-next[data-starts]").forEach(function (el) {
+      var starts = el.dataset.starts.split(" ").filter(Boolean).map(Date.parse);
+      var live = starts.some(function (start) { return start <= now && start > now - 2 * HOUR; });
+      var next = starts.filter(function (start) { return start > now; })[0];
+      var dd = el.querySelector("dd");
+      dd.classList.toggle("live", live);
+      if (live) dd.textContent = "Nu bezig";
+      else if (next) dd.textContent = nextLabel(next) + " · " + relative(next - now);
+      else dd.textContent = "Geen wedstrijden gepland";
+    });
+  }
+
+  function updateFeatures(now) {
+    var features = Array.prototype.slice.call(document.querySelectorAll(".feature"));
+    if (!features.length) return;
+    var next = null, last = null;
+    features.forEach(function (feature) {
+      if (!next && Date.parse(feature.dataset.end) + 3 * HOUR > now) next = feature;
+      if (feature.dataset.hasVideo === "true" && Date.parse(feature.dataset.start) < now) last = feature;
+      feature.hidden = true;
+    });
+    if (last && last !== next) {
+      last.hidden = false;
+      last.querySelector(".kicker").textContent = "Laatste weekend";
+    }
+    if (next) {
+      next.hidden = false;
+      next.querySelector(".kicker").textContent = Date.parse(next.dataset.start) <= now ? "Dit weekend" : "Volgend weekend";
+    }
+  }
+
+  function updateTiles(now) {
+    var done = 0;
+    var tiles = document.querySelectorAll(".tile[data-end]");
+    tiles.forEach(function (tile) {
+      var finished = Date.parse(tile.dataset.end) + 2 * HOUR < now;
+      tile.classList.toggle("upcoming", !finished);
+      if (finished) done++;
+    });
+    var progress = document.querySelector(".progress[data-total]");
+    if (progress && tiles.length) {
+      var left = tiles.length - done;
+      progress.textContent = done + " van " + tiles.length + " races verreden" + (left ? " · nog " + left + " te gaan" : "");
+    }
+  }
+
+  function updateTimeBased() {
+    var now = Date.now();
+    markPending();
+    updateCountdowns(now);
+    updateNext(now);
+    updateFeatures(now);
+    updateTiles(now);
+  }
+
+  function measurePageHead() {
+    var head = document.querySelector(".page-head");
+    if (head) document.documentElement.style.setProperty("--page-head-h", head.offsetHeight + "px");
+  }
+
+  var context = document.querySelector(".page-context");
+  var contextQueued = false;
+
+  function updateContext() {
+    contextQueued = false;
+    if (!context) return;
+    var limit = document.querySelector(".page-head").getBoundingClientRect().bottom + 40;
+    var current = null;
+    document.querySelectorAll("[data-context]").forEach(function (el) {
+      if (el.offsetParent !== null && el.getBoundingClientRect().top <= limit) current = el;
+    });
+    context.textContent = current ? current.dataset.context : context.dataset.default;
+    context.classList.toggle("scrolled", !!current);
+  }
+
+  function queueContext() {
+    if (contextQueued) return;
+    contextQueued = true;
+    requestAnimationFrame(updateContext);
+  }
+
+  measurePageHead();
+  window.addEventListener("resize", function () { measurePageHead(); queueContext(); });
+  window.addEventListener("scroll", queueContext, { passive: true });
+  applyWatched();
+  applyLimits();
+  updateTimeBased();
+  scrollToToday();
+  updateContext();
+  setInterval(updateTimeBased, MINUTE);
+})();

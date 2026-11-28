@@ -1,0 +1,1160 @@
+{
+ "sport": "f1",
+ "competition": "formule-1",
+ "season": "2026",
+ "updated": "2026-11-28T19:16:39Z",
+ "events": [
+  {
+   "id": "f1:2026:1",
+   "kind": "weekend",
+   "start": "2026-03-07T05:00:00Z",
+   "end": "2026-03-08T04:00:00Z",
+   "round": 1,
+   "name": "GP van Australië",
+   "provider_name": "Australian Grand Prix",
+   "location": "Melbourne, Australië",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-03-07T05:00:00Z",
+     "videos": [
+      {
+       "id": "QztBs3IZBHk",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "XRgojr7NtxI",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-03-08T04:00:00Z",
+     "videos": [
+      {
+       "id": "lL_d84cN1UY",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "z7MGexmP4Mk",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:2",
+   "kind": "weekend",
+   "start": "2026-03-13T07:30:00Z",
+   "end": "2026-03-15T07:00:00Z",
+   "round": 2,
+   "name": "GP van China",
+   "provider_name": "Chinese Grand Prix",
+   "location": "Shanghai, China",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-03-13T07:30:00Z",
+     "videos": [
+      {
+       "id": "-LnHUI4DxRs",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "KM0YRdzRjgc",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-03-14T03:00:00Z",
+     "videos": [
+      {
+       "id": "ynRZQ9EBfRI",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "N2d6Sak7Pm8",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-03-14T07:00:00Z",
+     "videos": [
+      {
+       "id": "75-_kMm0mb8",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "RfrB2UV3PzE",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-03-15T07:00:00Z",
+     "videos": [
+      {
+       "id": "t8HpVlineX4",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "O5twVgiQAj4",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:3",
+   "kind": "weekend",
+   "start": "2026-03-28T06:00:00Z",
+   "end": "2026-03-29T05:00:00Z",
+   "round": 3,
+   "name": "GP van Japan",
+   "provider_name": "Japanese Grand Prix",
+   "location": "Suzuka, Japan",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-03-28T06:00:00Z",
+     "videos": [
+      {
+       "id": "oZH_7pYJPTE",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "CGPyTWNsfbY",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-03-29T05:00:00Z",
+     "videos": [
+      {
+       "id": "oAtYfF0_4-I",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "Kn0BZSoZ65w",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:4",
+   "kind": "weekend",
+   "start": "2026-05-01T20:30:00Z",
+   "end": "2026-05-03T20:00:00Z",
+   "round": 4,
+   "name": "GP van Miami",
+   "provider_name": "Miami Grand Prix",
+   "location": "Miami, Verenigde Staten",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-05-01T20:30:00Z",
+     "videos": [
+      {
+       "id": "zV_UPEsZl-s",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "uDK_88RECrg",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-05-02T16:00:00Z",
+     "videos": [
+      {
+       "id": "0XlphgCNbwQ",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "av4u1UcTa-k",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-05-02T20:00:00Z",
+     "videos": [
+      {
+       "id": "83GJM1S0FnE",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "v3d9oHBSxWU",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-05-03T20:00:00Z",
+     "videos": [
+      {
+       "id": "5gYys4GL7S0",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "qHPCa1Ocqg4",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:5",
+   "kind": "weekend",
+   "start": "2026-05-22T20:30:00Z",
+   "end": "2026-05-24T20:00:00Z",
+   "round": 5,
+   "name": "GP van Canada",
+   "provider_name": "Canadian Grand Prix",
+   "location": "Montreal, Canada",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-05-22T20:30:00Z",
+     "videos": [
+      {
+       "id": "d2urQDKqZhU",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "qeSbItQUUUY",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-05-23T16:00:00Z",
+     "videos": [
+      {
+       "id": "l3aB-W19bnc",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "GN8E1ZjiF4A",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-05-23T20:00:00Z",
+     "videos": [
+      {
+       "id": "rjLDgDc0td4",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "qs5_ptuUZXs",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-05-24T20:00:00Z",
+     "videos": [
+      {
+       "id": "QrRh2vOJQbw",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "WeYOhfgGRiI",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:6",
+   "kind": "weekend",
+   "start": "2026-06-06T14:00:00Z",
+   "end": "2026-06-07T13:00:00Z",
+   "round": 6,
+   "name": "GP van Monaco",
+   "provider_name": "Monaco Grand Prix",
+   "location": "Monte Carlo, Monaco",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-06-06T14:00:00Z",
+     "videos": [
+      {
+       "id": "xmk0j-HdgwY",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "Xc9dUQtbF-w",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-06-07T13:00:00Z",
+     "videos": [
+      {
+       "id": "ipOT9ruRobc",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "AloQgXL3mT0",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:7",
+   "kind": "weekend",
+   "start": "2026-06-13T14:00:00Z",
+   "end": "2026-06-14T13:00:00Z",
+   "round": 7,
+   "name": "GP van Barcelona",
+   "provider_name": "Barcelona Grand Prix",
+   "location": "Barcelona, Spanje",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-06-13T14:00:00Z",
+     "videos": [
+      {
+       "id": "Q2fMM4H9bWY",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "jIPW7ATmcSc",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-06-14T13:00:00Z",
+     "videos": [
+      {
+       "id": "Ey8j_BlLvFM",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "XNTOJIrsiDg",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:8",
+   "kind": "weekend",
+   "start": "2026-06-27T14:00:00Z",
+   "end": "2026-06-28T13:00:00Z",
+   "round": 8,
+   "name": "GP van Oostenrijk",
+   "provider_name": "Austrian Grand Prix",
+   "location": "Spielberg, Oostenrijk",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-06-27T14:00:00Z",
+     "videos": [
+      {
+       "id": "sZb7_vNeA9o",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "SWtxqJ2tdI8",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-06-28T13:00:00Z",
+     "videos": [
+      {
+       "id": "usP9O0zFVaA",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "IJv6iXepluY",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:9",
+   "kind": "weekend",
+   "start": "2026-07-03T15:30:00Z",
+   "end": "2026-07-05T14:00:00Z",
+   "round": 9,
+   "name": "GP van Groot-Brittannië",
+   "provider_name": "British Grand Prix",
+   "location": "Silverstone, Verenigd Koninkrijk",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-07-03T15:30:00Z",
+     "videos": [
+      {
+       "id": "WN6mB8Acs2Y",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "TL-hQ14Ct8M",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-07-04T11:00:00Z",
+     "videos": [
+      {
+       "id": "v52utVGuAxQ",
+       "channel": "FORMULA 1"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-07-04T15:00:00Z",
+     "videos": [
+      {
+       "id": "rx41vYOBLFE",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "UG7YdUqm36U",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-07-05T14:00:00Z",
+     "videos": [
+      {
+       "id": "rnjmSOUYVp8",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "RkP14YESe2Y",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:10",
+   "kind": "weekend",
+   "start": "2026-07-18T14:00:00Z",
+   "end": "2026-07-19T13:00:00Z",
+   "round": 10,
+   "name": "GP van België",
+   "provider_name": "Belgian Grand Prix",
+   "location": "Spa, België",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-07-18T14:00:00Z",
+     "videos": [
+      {
+       "id": "CmzXqYzymzg",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "767vMnk7Oa8",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-07-19T13:00:00Z",
+     "videos": [
+      {
+       "id": "I6RfOY_7leA",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "JBu05fLef3k",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:11",
+   "kind": "weekend",
+   "start": "2026-07-25T14:00:00Z",
+   "end": "2026-07-26T13:00:00Z",
+   "round": 11,
+   "name": "GP van Hongarije",
+   "provider_name": "Hungarian Grand Prix",
+   "location": "Budapest, Hongarije",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-07-25T14:00:00Z",
+     "videos": [
+      {
+       "id": "rqTTczYv93A",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "kyG9Ca-vlSM",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-07-26T13:00:00Z",
+     "videos": [
+      {
+       "id": "_JeaXt_3Mhc",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "fj9ltlRK3BM",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:12",
+   "kind": "weekend",
+   "start": "2026-08-21T14:30:00Z",
+   "end": "2026-08-23T13:00:00Z",
+   "round": 12,
+   "name": "GP van Nederland",
+   "provider_name": "Dutch Grand Prix",
+   "location": "Zandvoort, Nederland",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-08-21T14:30:00Z",
+     "videos": [
+      {
+       "id": "wBiZ8HJHAIA",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "hn3mrtCHYCY",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-08-22T10:00:00Z",
+     "videos": [
+      {
+       "id": "1_utIsvJzBY",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "-E7tMPB1qAg",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-08-22T14:00:00Z",
+     "videos": [
+      {
+       "id": "l5ORxUVrhVQ",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "JdCLNegVzOs",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-08-23T13:00:00Z",
+     "videos": [
+      {
+       "id": "3OMLs3yI-KE",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "elOW1oIwlVI",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:13",
+   "kind": "weekend",
+   "start": "2026-09-05T14:00:00Z",
+   "end": "2026-09-06T13:00:00Z",
+   "round": 13,
+   "name": "GP van Italië",
+   "provider_name": "Italian Grand Prix",
+   "location": "Monza, Italië",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-09-05T14:00:00Z",
+     "videos": [
+      {
+       "id": "aTqIIB2HrNg",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "k5NxJGUH5eg",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-09-06T13:00:00Z",
+     "videos": [
+      {
+       "id": "uptj3to1l7o",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "z_PbjCiSU8g",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:14",
+   "kind": "weekend",
+   "start": "2026-09-12T14:00:00Z",
+   "end": "2026-09-13T13:00:00Z",
+   "round": 14,
+   "name": "GP van Spanje",
+   "provider_name": "Spanish Grand Prix",
+   "location": "Madrid, Spanje",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-09-12T14:00:00Z",
+     "videos": [
+      {
+       "id": "C99UPegyFsM",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "pgIx5VPW_B4",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-09-13T13:00:00Z",
+     "videos": [
+      {
+       "id": "NK7AfP_wi8M",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "kZdaephkA7s",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:15",
+   "kind": "weekend",
+   "start": "2026-09-25T12:00:00Z",
+   "end": "2026-09-26T11:00:00Z",
+   "round": 15,
+   "name": "GP van Azerbeidzjan",
+   "provider_name": "Azerbaijan Grand Prix",
+   "location": "Baku, Azerbeidzjan",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-09-25T12:00:00Z",
+     "videos": [
+      {
+       "id": "nMrCLLJemBM",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "-YbbRs87kPw",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-09-26T11:00:00Z",
+     "videos": [
+      {
+       "id": "I9oahfzac0I",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "2btaUS7FTYc",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:16",
+   "kind": "weekend",
+   "start": "2026-10-03T08:00:00Z",
+   "end": "2026-10-04T07:00:00Z",
+   "round": 16,
+   "name": "GP van Bahrein in Maleisië",
+   "provider_name": "Bahrain Grand Prix in Malaysia",
+   "location": "Kuala Lumpur, Maleisië",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-10-03T08:00:00Z",
+     "videos": [
+      {
+       "id": "XoC8pcPo7A4",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "uNbZ27nDOWI",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-10-04T07:00:00Z",
+     "videos": [
+      {
+       "id": "U-V7IfBwN1I",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "axP6tLKspRE",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:17",
+   "kind": "weekend",
+   "start": "2026-10-09T12:30:00Z",
+   "end": "2026-10-11T12:00:00Z",
+   "round": 17,
+   "name": "GP van Singapore",
+   "provider_name": "Singapore Grand Prix",
+   "location": "Marina Bay, Singapore",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "sprint_qualifying",
+     "label": "Sprintkwalificatie",
+     "start": "2026-10-09T12:30:00Z",
+     "videos": [
+      {
+       "id": "1glxSkFKTPk",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "5Aij5lK5XHI",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint",
+     "start": "2026-10-10T09:00:00Z",
+     "videos": [
+      {
+       "id": "Rf7NEIpm5vI",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "khnQPZDSYio",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-10-10T13:00:00Z",
+     "videos": [
+      {
+       "id": "ofZbJdPaH3A",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "AVOU1pFf1ZY",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-10-11T12:00:00Z",
+     "videos": [
+      {
+       "id": "ohgEehLtucc",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "CqsTSp54RlE",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:18",
+   "kind": "weekend",
+   "start": "2026-10-24T21:00:00Z",
+   "end": "2026-10-25T20:00:00Z",
+   "round": 18,
+   "name": "GP van Verenigde Staten",
+   "provider_name": "United States Grand Prix",
+   "location": "Austin, Verenigde Staten",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-10-24T21:00:00Z",
+     "videos": [
+      {
+       "id": "EQ74or790IM",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "JLdQsifdZgc",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-10-25T20:00:00Z",
+     "videos": [
+      {
+       "id": "srLm23RUAH0",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "hSTNwxJYFIs",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:19",
+   "kind": "weekend",
+   "start": "2026-10-31T21:00:00Z",
+   "end": "2026-11-01T20:00:00Z",
+   "round": 19,
+   "name": "GP van Mexico",
+   "provider_name": "Mexico City Grand Prix",
+   "location": "Mexico City, Mexico",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-10-31T21:00:00Z",
+     "videos": [
+      {
+       "id": "O9kbG2tTX10",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "tf4_QXjjHwM",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-11-01T20:00:00Z",
+     "videos": [
+      {
+       "id": "tIiRK7hKScU",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "-hLzfb5gvNQ",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:20",
+   "kind": "weekend",
+   "start": "2026-11-07T18:00:00Z",
+   "end": "2026-11-08T17:00:00Z",
+   "round": 20,
+   "name": "GP van Brazilië",
+   "provider_name": "Brazilian Grand Prix",
+   "location": "São Paulo, Brazilië",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-11-07T18:00:00Z",
+     "videos": [
+      {
+       "id": "Cn4C153hCLk",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "RZhO0dIDQ3M",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-11-08T17:00:00Z",
+     "videos": [
+      {
+       "id": "lkb5kqDJYXk",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "Vb7ATLR2eJE",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:21",
+   "kind": "weekend",
+   "start": "2026-11-21T04:00:00Z",
+   "end": "2026-11-22T04:00:00Z",
+   "round": 21,
+   "name": "GP van Las Vegas",
+   "provider_name": "Las Vegas Grand Prix",
+   "location": "Las Vegas, Verenigde Staten",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-11-21T04:00:00Z",
+     "videos": [
+      {
+       "id": "jiBlTDJ-mFw",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "JckJFRAy5Xc",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-11-22T04:00:00Z",
+     "videos": [
+      {
+       "id": "Vyk_6bNm7lo",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "uJJAnCHgMtk",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:22",
+   "kind": "weekend",
+   "start": "2026-11-28T18:00:00Z",
+   "end": "2026-11-29T16:00:00Z",
+   "round": 22,
+   "name": "GP van Qatar",
+   "provider_name": "Qatar Grand Prix",
+   "location": "Lusail, Qatar",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-11-28T18:00:00Z",
+     "videos": []
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-11-29T16:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "f1:2026:23",
+   "kind": "weekend",
+   "start": "2026-12-05T14:00:00Z",
+   "end": "2026-12-06T13:00:00Z",
+   "round": 23,
+   "name": "GP van Abu Dhabi",
+   "provider_name": "Abu Dhabi Grand Prix",
+   "location": "Abu Dhabi, Verenigde Arabische Emiraten",
+   "stage": "",
+   "status": "scheduled",
+   "sessions": [
+    {
+     "id": "qualifying",
+     "label": "Kwalificatie",
+     "start": "2026-12-05T14:00:00Z",
+     "videos": []
+    },
+    {
+     "id": "race",
+     "label": "Race",
+     "start": "2026-12-06T13:00:00Z",
+     "videos": []
+    }
+   ]
+  }
+ ]
+}
