@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-11-28T19:16:39Z",
+ "updated": "2026-11-28T20:08:21Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5343,7 +5343,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:148",
     "provider_name": "PSV Eindhoven",
@@ -5379,7 +5379,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3736",
     "provider_name": "SC Cambuur",

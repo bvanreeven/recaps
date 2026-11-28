@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-11-28T19:16:39Z",
+ "updated": "2026-11-28T20:08:21Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -4389,7 +4389,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:373",
     "provider_name": "Ipswich Town",
