@@ -8,6 +8,10 @@
 pin:
 #  abc123XYZ00: voetbal/eredivisie/2026-27/espn:401875541
   bdN4GrEzevU: voetbal/keuken-kampioen-divisie/2026-27/espn:401875902  # title omits "Jong"
+  CkxzoNMQqXg: voetbal/keuken-kampioen-divisie/2026-27/espn:401875955  # title omits "Samenvatting"
+  7CtoIEdzGHw: voetbal/keuken-kampioen-divisie/2026-27/espn:401875946  # no dash between the teams
+  VMhrG5PRQPs: voetbal/keuken-kampioen-divisie/2026-27/espn:401875943  # title omits "Samenvatting"
+  lBeOo3BFBA4: voetbal/keuken-kampioen-divisie/2026-27/espn:401875944  # title omits "Samenvatting"
 
 ignore: []
 #  - abc123XYZ00

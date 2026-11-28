@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-11-28T20:08:21Z",
+ "updated": "2026-11-28T20:27:00Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -2756,7 +2756,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-29T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "cK9LED-GTpc",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

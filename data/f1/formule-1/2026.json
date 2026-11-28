@@ -2,7 +2,7 @@
  "sport": "f1",
  "competition": "formule-1",
  "season": "2026",
- "updated": "2026-11-28T20:08:21Z",
+ "updated": "2026-11-28T20:27:00Z",
  "events": [
   {
    "id": "f1:2026:1",
@@ -1120,7 +1120,12 @@
      "id": "qualifying",
      "label": "Kwalificatie",
      "start": "2026-11-28T18:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "XgIpc_kWIwo",
+       "channel": "FORMULA 1"
+      }
+     ]
     },
     {
      "id": "race",

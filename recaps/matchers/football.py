@@ -25,7 +25,8 @@ def season_tags(season_id: str) -> list:
 
 
 def _tokens(name: str) -> list:
-    return [t for t in re.split(r"[^a-z0-9]+", normalize(name.replace(".", ""))) if t and t not in DROPPED_TOKENS]
+    tokens = [t for t in re.split(r"[^a-z0-9]+", normalize(name.replace(".", ""))) if t]
+    return [t for t in tokens if t not in DROPPED_TOKENS] or tokens
 
 
 def _token_equal(a: str, b: str) -> bool:

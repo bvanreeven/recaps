@@ -1,11 +1,8 @@
 voetbal/eredivisie/2026-27: 119 with video, 0 played without video
-voetbal/keuken-kampioen-divisie/2026-27: 158 with video, 5 played without video
-    - 2026-08-30 VVV-Venlo - FC Emmen  [espn:401875955]
-    - 2026-09-05 FC Dordrecht - Jong AZ  [espn:401875946]
-    - 2026-09-07 Jong PSV - FC Den Bosch  [espn:401875943]
-    - 2026-09-07 Jong FC Utrecht - FC Eindhoven  [espn:401875944]
+voetbal/keuken-kampioen-divisie/2026-27: 162 with video, 1 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
-voetbal/knvb-beker/2026-27: 25 with video, 53 played without video
+voetbal/knvb-beker/2026-27: 26 with video, 52 played without video
+    - 2026-09-22 RKAV Volendam - Spakenburg  [espn:401916460]
     - 2026-09-22 FC Rijnvogels - VVSB  [espn:401916461]
     - 2026-09-22 RKSV Groene Ster - AFC  [espn:401916908]
     - 2026-09-22 Eemdijk - RBC Roosendaal  [espn:401916910]
@@ -20,8 +17,7 @@ voetbal/knvb-beker/2026-27: 25 with video, 53 played without video
     - 2026-09-23 Sparta Nijkerk - UDI 19  [espn:401916909]
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
-    - 2026-10-29 ACV - AFC  [espn:401925231]
-    ... and 38 older
+    ... and 37 older
 voetbal/premier-league/2026-27: 55 with video, 57 played without video
     - 2026-10-31 Hull City - Ipswich Town  [espn:401878763]
     - 2026-10-31 Coventry City - Sunderland  [espn:401879247]
@@ -90,6 +86,6 @@ voetbal/nations-league/2026-27: 49 with video, 107 played without video
     - 2026-11-17 Polen - Zweden  [espn:401861195]
     - 2026-11-17 Bosnië-Herzegovina - Roemenië  [espn:401861196]
     ... and 92 older
-f1/formule-1/2026: 54 with video, 0 played without video
+f1/formule-1/2026: 55 with video, 0 played without video
 f1/formule-1/2027: 0 with video, 0 played without video
 Recap-like uploads that matched no event: 0
