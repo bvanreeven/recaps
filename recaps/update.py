@@ -4,6 +4,7 @@ from datetime import timedelta
 
 from . import fixtures
 from .common import DATA_DIR, format_time, load_json, load_yaml, now_utc, parse_time, save_json
+from .logos import ensure_assets
 from .matchers import MATCHERS
 from .youtube import ChannelCache, fetch_watch_metadata
 
@@ -73,6 +74,7 @@ def run(only: str | None = None, skip_fixtures: bool = False, skip_youtube: bool
         events = load_events(sport, competition, season_id, teams, skip_fixtures, log)
         season_events[(sport["id"], competition["id"], season_id)] = events
         log(f"  {sport['id']}/{competition['id']}/{season_id}: {len(events)} events")
+    ensure_assets([event for events in season_events.values() for event in events], log)
 
     caches = {}
     for _, competition, _ in seasons:

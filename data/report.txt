@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 119 with video, 0 played without video
+voetbal/eredivisie/2026-27: 120 with video, 0 played without video
 voetbal/keuken-kampioen-divisie/2026-27: 162 with video, 1 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
 voetbal/knvb-beker/2026-27: 26 with video, 52 played without video

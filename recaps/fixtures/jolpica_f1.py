@@ -38,6 +38,16 @@ COUNTRIES_NL = {
 }
 
 
+COUNTRY_CODES = {
+    "Australia": "au", "China": "cn", "Japan": "jp", "Bahrain": "bh", "Saudi Arabia": "sa", "USA": "us",
+    "United States": "us", "Italy": "it", "Monaco": "mc", "Spain": "es", "Canada": "ca", "Austria": "at",
+    "UK": "gb", "United Kingdom": "gb", "Belgium": "be", "Hungary": "hu", "Netherlands": "nl", "Azerbaijan": "az",
+    "Singapore": "sg", "Mexico": "mx", "Brazil": "br", "Qatar": "qa", "UAE": "ae", "Malaysia": "my",
+    "Portugal": "pt", "Turkey": "tr", "Türkiye": "tr", "France": "fr", "Germany": "de", "Russia": "ru",
+    "Vietnam": "vn", "South Africa": "za", "Argentina": "ar", "India": "in", "Korea": "kr", "Thailand": "th",
+}
+
+
 def _dutch_name(race_name: str) -> str:
     base, _, suffix = race_name.partition(" Grand Prix")
     for english, dutch in HOST_NL.items():
@@ -76,6 +86,7 @@ def fetch_events(fixture_config: dict, season_id: str) -> list:
             "name": _dutch_name(race["raceName"]),
             "provider_name": race["raceName"],
             "location": location["locality"] if location["locality"] == country else f"{location['locality']}, {country}",
+            "country_code": COUNTRY_CODES.get(location["country"], ""),
             "stage": "",
             "status": "scheduled",
             "sessions": sessions,

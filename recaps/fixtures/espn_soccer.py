@@ -56,6 +56,7 @@ def _team(competitor: dict) -> dict:
         "provider_name": team.get("displayName", ""),
         "names": sorted({n for n in names if n}),
         "abbreviation": team.get("abbreviation", ""),
+        "logo": team.get("logo", ""),
     }
 
 

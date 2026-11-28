@@ -250,6 +250,11 @@ h2 { font-size: 18px; margin: 28px 0 8px; }
 
 .match time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
 .match .teams { min-width: 0; }
+.match .home, .match .away { white-space: nowrap; }
+
+.crest { display: inline-block; width: 20px; height: 20px; margin-right: 6px; object-fit: contain; vertical-align: -5px; }
+.crest-none { width: 8px; height: 8px; margin: 0 9px 0 6px; border-radius: 50%; background: color-mix(in srgb, var(--muted) 35%, transparent); vertical-align: 1px; }
+.flag { display: inline-block; width: 20px; height: 15px; margin-right: 7px; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 12%, transparent); vertical-align: -2px; }
 .match .dash { color: var(--muted); padding: 0 6px; }
 .match.off .teams { color: var(--muted); text-decoration: line-through; }
 .match .tag, .match .comp {
@@ -415,17 +420,38 @@ button { font: inherit; cursor: pointer; }
   text-decoration: none;
 }
 .tile:hover { border-color: var(--accent); }
-.tile .round { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tile { overflow: hidden; isolation: isolate; }
+.tile[style*="--flag"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--flag) center / cover no-repeat;
+  opacity: 0.2;
+  -webkit-mask-image: linear-gradient(to bottom, #000 10%, rgb(0 0 0 / 0.35) 100%);
+  mask-image: linear-gradient(to bottom, #000 10%, rgb(0 0 0 / 0.35) 100%);
+}
+[data-theme="dark"] .tile[style*="--flag"]::before { opacity: 0.24; }
+.tile .round { font-size: 11px; font-weight: 600; color: color-mix(in srgb, var(--text) 65%, var(--muted)); font-variant-numeric: tabular-nums; }
 .tile .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 18px; }
-.tile .date { font-size: 12px; color: var(--muted); }
+.tile .date { font-size: 12px; font-weight: 500; color: color-mix(in srgb, var(--text) 75%, var(--muted)); }
 .tile.upcoming { opacity: 0.55; }
 .tile.available::after, .tile.watched::after {
   position: absolute;
-  top: 9px;
-  right: 10px;
-  font-size: 12px;
+  top: 7px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding-left: 1px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--text) 18%, transparent);
+  font-size: 10px;
   font-weight: 700;
 }
+.tile.watched::after { padding-left: 0; }
 .tile.available::after { content: "▶"; color: var(--accent); }
 .tile.watched::after { content: "✓"; color: var(--watched); }
 

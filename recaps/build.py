@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from .common import OUTPUT_DIR, SITE_SRC, format_time, load_json, load_yaml, now_utc, parse_time
+from .logos import FLAG_DIR, TEAM_DIR, flag_file, team_file
 from .update import season_path
 
 DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
@@ -51,7 +52,11 @@ class Builder:
         self.env.filters["local_time"] = lambda v: parse_time(v).astimezone(self.tz).strftime("%H:%M")
         self.env.filters["local_date_iso"] = lambda v: parse_time(v).astimezone(self.tz).strftime("%Y-%m-%d")
         self.env.filters["short_date"] = self.short_date
+        self.env.filters["long_date"] = self.long_date
+        self.env.filters["date_range"] = self.date_range
         self.env.filters["next_label"] = self.next_label
+        self.env.filters["crest"] = lambda team: f"static/teams/{team_file(team['id']).name}" if team_file(team["id"]).exists() else ""
+        self.env.filters["flag"] = lambda code: f"static/flags/{flag_file(code).name}" if code and flag_file(code).exists() else ""
         self.env.filters["season_label"] = season_label
         shorts = {c["name"]: c.get("short", c["name"]) for c in self.config["channels"].values()}
         self.env.filters["short_channel"] = lambda name: shorts.get(name, name)
@@ -65,6 +70,18 @@ class Builder:
         dt = parse_time(value).astimezone(self.tz)
         return f"{dt.day} {MONTHS[dt.month - 1][:3]}"
 
+    def long_date(self, value: str) -> str:
+        dt = parse_time(value).astimezone(self.tz)
+        return f"{dt.day} {MONTHS[dt.month - 1]}"
+
+    def date_range(self, start: str, end: str) -> str:
+        first, last = (parse_time(v).astimezone(self.tz) for v in (start, end))
+        if first.date() == last.date():
+            return self.long_date(end)
+        if (first.year, first.month) == (last.year, last.month):
+            return f"{first.day} – {self.long_date(end)}"
+        return f"{self.long_date(start)} – {self.long_date(end)}"
+
     def next_label(self, value: str) -> str:
         dt = parse_time(value).astimezone(self.tz)
         return f"{DAYS[dt.weekday()][:2]} {dt.day} {MONTHS[dt.month - 1][:3]} {dt.strftime('%H:%M')}"
@@ -77,6 +94,9 @@ class Builder:
         if target.exists():
             shutil.rmtree(target)
         shutil.copytree(SITE_SRC / "static", target)
+        for source, name in ((TEAM_DIR, "teams"), (FLAG_DIR, "flags")):
+            if source.exists():
+                shutil.copytree(source, target / name)
         digest = hashlib.sha1()
         for path in sorted(target.rglob("*")):
             if path.is_file():

@@ -26,13 +26,17 @@
 
 {% set LEGS = {"1st Leg": "heen", "2nd Leg": "terug"} %}
 
-{% macro match_label(event) %}{{ event.home.display }} – {{ event.away.display }}{% endmacro %}
+{% macro crest(team) %}{% set path = team|crest %}{% if path %}<img class="crest" src="{{ root }}{{ path }}" alt="" width="20" height="20" loading="lazy">{% else %}<span class="crest crest-none" aria-hidden="true"></span>{% endif %}{% endmacro %}
+
+{% macro flag(code) %}{% set path = code|flag %}{% if path %}<img class="flag" src="{{ root }}{{ path }}" alt="" width="20" height="15" loading="lazy">{% endif %}{% endmacro %}
+
+{% macro team_name(team, cls) %}<span class="{{ cls }}">{{ crest(team) }}{{ team.display }}</span>{% endmacro %}
 
 {% macro match_row(event) %}
 <div class="match{% if event.status in ['postponed', 'cancelled', 'abandoned'] %} off{% endif %}">
   <time datetime="{{ event.start }}">{{ event.start|local_time }}</time>
   <span class="teams">
-    <span class="home">{{ event.home.display }}</span><span class="dash">–</span><span class="away">{{ event.away.display }}</span>
+    {{ team_name(event.home, "home") }}<span class="dash">–</span>{{ team_name(event.away, "away") }}
     {% if event.leg %}<small class="tag">{{ LEGS.get(event.leg, event.leg) }}</small>{% endif %}
     {% if event.status == 'postponed' %}<small class="tag">uitgesteld</small>{% elif event.status in ['cancelled', 'abandoned'] %}<small class="tag">afgelast</small>{% endif %}
   </span>
@@ -43,13 +47,13 @@
 {% macro weekend_card(event, anchor=true, countdown=false) %}
 <article class="weekend"{% if anchor %} id="ronde-{{ event.round }}" data-context="{{ event.name }}"{% endif %} data-date="{{ event.end|local_date_iso }}">
   <header>
-    <h3>{{ event.name }}</h3>
-    <span class="meta">Ronde {{ event.round }} · {{ event.location }} · {{ event.start|short_date }} – {{ event.end|short_date }}</span>
+    <h3>{{ flag(event.country_code) }}{{ event.name }}</h3>
+    <span class="meta">Ronde {{ event.round }} · {{ event.location }} · {{ event.start|date_range(event.end) }}</span>
   </header>
   <div class="sessions">
     {% for session in event.sessions %}
     <div class="session">
-      <time datetime="{{ session.start }}">{{ session.start|short_date }} {{ session.start|local_time }}{% if countdown %} <span class="countdown" data-start="{{ session.start }}"></span>{% endif %}</time>
+      <time datetime="{{ session.start }}">{{ session.start|long_date }} {{ session.start|local_time }}{% if countdown %} <span class="countdown" data-start="{{ session.start }}"></span>{% endif %}</time>
       <span class="actions">{{ session_actions(session, session.label) }}</span>
     </div>
     {% endfor %}
@@ -62,7 +66,7 @@
   <time datetime="{{ event.start }}">{{ when }}</time>
   <span class="teams">
     {% if event.stage and event.stage != entry.main_stage %}<small class="comp">{{ event.stage }}</small>{% endif %}
-    {{ match_label(event) }}
+    {{ team_name(event.home, "home") }}<span class="dash">–</span>{{ team_name(event.away, "away") }}
   </span>
   <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
 </div>

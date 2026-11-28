@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-11-28T20:27:00Z",
+ "updated": "2026-11-28T20:38:10Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -20,6 +20,7 @@
      "Red Imps"
     ],
     "abbreviation": "LRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
     "display": "Lincoln Red Imps"
    },
    "away": {
@@ -29,6 +30,7 @@
      "Inter D'Escaldes"
     ],
     "abbreviation": "IDE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
     "display": "Inter D'Escaldes"
    },
    "sessions": [
@@ -56,6 +58,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -65,6 +68,7 @@
      "The New Saints"
     ],
     "abbreviation": "TNS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/576.png",
     "display": "The New Saints"
    },
    "sessions": [
@@ -91,6 +95,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "away": {
@@ -100,6 +105,7 @@
      "Drita Gjilan"
     ],
     "abbreviation": "DRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19243.png",
     "display": "Drita Gjilan"
    },
    "sessions": [
@@ -126,6 +132,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "away": {
@@ -135,6 +142,7 @@
      "Riga FC"
     ],
     "abbreviation": "RIG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
     "display": "Riga FC"
    },
    "sessions": [
@@ -161,6 +169,7 @@
      "Vardar"
     ],
     "abbreviation": "VAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/560.png",
     "display": "Vardar"
    },
    "away": {
@@ -170,6 +179,7 @@
      "KuPS Kuopio"
     ],
     "abbreviation": "KUPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
     "display": "KuPS Kuopio"
    },
    "sessions": [
@@ -197,6 +207,7 @@
      "Floriana FC"
     ],
     "abbreviation": "FLO",
+    "logo": "",
     "display": "Floriana FC"
    },
    "away": {
@@ -207,6 +218,7 @@
      "Shamrock Rovers"
     ],
     "abbreviation": "SHR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2564.png",
     "display": "Shamrock Rovers"
    },
    "sessions": [
@@ -234,6 +246,7 @@
      "Borac Banja Luka"
     ],
     "abbreviation": "BBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
     "display": "Borac Banja Luka"
    },
    "away": {
@@ -243,6 +256,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "sessions": [
@@ -269,6 +283,7 @@
      "Tre Fiori"
     ],
     "abbreviation": "TREF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8591.png",
     "display": "Tre Fiori"
    },
    "away": {
@@ -278,6 +293,7 @@
      "Larne"
     ],
     "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20039.png",
     "display": "Larne"
    },
    "sessions": [
@@ -304,6 +320,7 @@
      "KI Klaksvik"
     ],
     "abbreviation": "KLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2547.png",
     "display": "KI Klaksvik"
    },
    "away": {
@@ -314,6 +331,7 @@
      "FC Atert Bissen"
     ],
     "abbreviation": "ATB",
+    "logo": "",
     "display": "FC Atert Bissen"
    },
    "sessions": [
@@ -341,6 +359,7 @@
      "Vikingur Reykjavik"
     ],
     "abbreviation": "VIK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8249.png",
     "display": "Vikingur Reykjavik"
    },
    "away": {
@@ -351,6 +370,7 @@
      "Györi ETO FC"
     ],
     "abbreviation": "GYR",
+    "logo": "",
     "display": "Györi ETO FC"
    },
    "sessions": [
@@ -377,6 +397,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "away": {
@@ -386,6 +407,7 @@
      "FK Sutjeska"
     ],
     "abbreviation": "SUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8281.png",
     "display": "FK Sutjeska"
    },
    "sessions": [
@@ -412,6 +434,7 @@
      "Flora"
     ],
     "abbreviation": "FLO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12146.png",
     "display": "Flora"
    },
    "away": {
@@ -421,6 +444,7 @@
      "Iberia 1999"
     ],
     "abbreviation": "IBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
     "display": "Iberia 1999"
    },
    "sessions": [
@@ -447,6 +471,7 @@
      "Petrocub"
     ],
     "abbreviation": "PET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19250.png",
     "display": "Petrocub"
    },
    "away": {
@@ -456,6 +481,7 @@
      "Egnatia"
     ],
     "abbreviation": "EGN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
     "display": "Egnatia"
    },
    "sessions": [
@@ -482,6 +508,7 @@
      "ML Vitebsk"
     ],
     "abbreviation": "MLV",
+    "logo": "",
     "display": "ML Vitebsk"
    },
    "away": {
@@ -492,6 +519,7 @@
      "Universitatea Craiova"
     ],
     "abbreviation": "CRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
     "display": "Universitatea Craiova"
    },
    "sessions": [
@@ -518,6 +546,7 @@
      "KuPS Kuopio"
     ],
     "abbreviation": "KUPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
     "display": "KuPS Kuopio"
    },
    "away": {
@@ -527,6 +556,7 @@
      "Vardar"
     ],
     "abbreviation": "VAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/560.png",
     "display": "Vardar"
    },
    "sessions": [
@@ -553,6 +583,7 @@
      "Inter D'Escaldes"
     ],
     "abbreviation": "IDE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
     "display": "Inter D'Escaldes"
    },
    "away": {
@@ -563,6 +594,7 @@
      "Red Imps"
     ],
     "abbreviation": "LRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
     "display": "Lincoln Red Imps"
    },
    "sessions": [
@@ -589,6 +621,7 @@
      "Iberia 1999"
     ],
     "abbreviation": "IBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
     "display": "Iberia 1999"
    },
    "away": {
@@ -598,6 +631,7 @@
      "Flora"
     ],
     "abbreviation": "FLO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12146.png",
     "display": "Flora"
    },
    "sessions": [
@@ -625,6 +659,7 @@
      "Györi ETO FC"
     ],
     "abbreviation": "GYR",
+    "logo": "",
     "display": "Györi ETO FC"
    },
    "away": {
@@ -635,6 +670,7 @@
      "Vikingur Reykjavik"
     ],
     "abbreviation": "VIK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8249.png",
     "display": "Vikingur Reykjavik"
    },
    "sessions": [
@@ -661,6 +697,7 @@
      "Riga FC"
     ],
     "abbreviation": "RIG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
     "display": "Riga FC"
    },
    "away": {
@@ -670,6 +707,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "sessions": [
@@ -696,6 +734,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "away": {
@@ -706,6 +745,7 @@
      "Borac Banja Luka"
     ],
     "abbreviation": "BBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
     "display": "Borac Banja Luka"
    },
    "sessions": [
@@ -732,6 +772,7 @@
      "The New Saints"
     ],
     "abbreviation": "TNS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/576.png",
     "display": "The New Saints"
    },
    "away": {
@@ -742,6 +783,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -768,6 +810,7 @@
      "Drita Gjilan"
     ],
     "abbreviation": "DRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19243.png",
     "display": "Drita Gjilan"
    },
    "away": {
@@ -777,6 +820,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "sessions": [
@@ -804,6 +848,7 @@
      "Shamrock Rovers"
     ],
     "abbreviation": "SHR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2564.png",
     "display": "Shamrock Rovers"
    },
    "away": {
@@ -814,6 +859,7 @@
      "Floriana FC"
     ],
     "abbreviation": "FLO",
+    "logo": "",
     "display": "Floriana FC"
    },
    "sessions": [
@@ -840,6 +886,7 @@
      "Larne"
     ],
     "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20039.png",
     "display": "Larne"
    },
    "away": {
@@ -849,6 +896,7 @@
      "Tre Fiori"
     ],
     "abbreviation": "TREF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8591.png",
     "display": "Tre Fiori"
    },
    "sessions": [
@@ -876,6 +924,7 @@
      "Universitatea Craiova"
     ],
     "abbreviation": "CRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
     "display": "Universitatea Craiova"
    },
    "away": {
@@ -885,6 +934,7 @@
      "ML Vitebsk"
     ],
     "abbreviation": "MLV",
+    "logo": "",
     "display": "ML Vitebsk"
    },
    "sessions": [
@@ -912,6 +962,7 @@
      "FC Atert Bissen"
     ],
     "abbreviation": "ATB",
+    "logo": "",
     "display": "FC Atert Bissen"
    },
    "away": {
@@ -921,6 +972,7 @@
      "KI Klaksvik"
     ],
     "abbreviation": "KLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2547.png",
     "display": "KI Klaksvik"
    },
    "sessions": [
@@ -947,6 +999,7 @@
      "FK Sutjeska"
     ],
     "abbreviation": "SUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8281.png",
     "display": "FK Sutjeska"
    },
    "away": {
@@ -956,6 +1009,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "sessions": [
@@ -982,6 +1036,7 @@
      "Egnatia"
     ],
     "abbreviation": "EGN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
     "display": "Egnatia"
    },
    "away": {
@@ -991,6 +1046,7 @@
      "Petrocub"
     ],
     "abbreviation": "PET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19250.png",
     "display": "Petrocub"
    },
    "sessions": [
@@ -1017,6 +1073,7 @@
      "Iberia 1999"
     ],
     "abbreviation": "IBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
     "display": "Iberia 1999"
    },
    "away": {
@@ -1027,6 +1084,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -1054,6 +1112,7 @@
      "Mjällby AIF"
     ],
     "abbreviation": "MJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
     "display": "Mjällby AIF"
    },
    "away": {
@@ -1064,6 +1123,7 @@
      "Red Imps"
     ],
     "abbreviation": "LRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
     "display": "Lincoln Red Imps"
    },
    "sessions": [
@@ -1091,6 +1151,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -1100,6 +1161,7 @@
      "KuPS Kuopio"
     ],
     "abbreviation": "KUPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
     "display": "KuPS Kuopio"
    },
    "sessions": [
@@ -1126,6 +1188,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "away": {
@@ -1136,6 +1199,7 @@
      "Shamrock Rovers"
     ],
     "abbreviation": "SHR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2564.png",
     "display": "Shamrock Rovers"
    },
    "sessions": [
@@ -1162,6 +1226,7 @@
      "AGF"
     ],
     "abbreviation": "AGF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
     "display": "AGF"
    },
    "away": {
@@ -1171,6 +1236,7 @@
      "Lech Poznan"
     ],
     "abbreviation": "LECH",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
     "display": "Lech Poznan"
    },
    "sessions": [
@@ -1197,6 +1263,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -1207,6 +1274,7 @@
      "Gornik Zabrze"
     ],
     "abbreviation": "GOR",
+    "logo": "",
     "display": "Gornik Zabrze"
    },
    "sessions": [
@@ -1233,6 +1301,7 @@
      "FC Thun"
     ],
     "abbreviation": "THUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
     "display": "FC Thun"
    },
    "away": {
@@ -1242,6 +1311,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "sessions": [
@@ -1269,6 +1339,7 @@
      "Sturm Graz"
     ],
     "abbreviation": "STG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
     "display": "SK Sturm Graz"
    },
    "away": {
@@ -1279,6 +1350,7 @@
      "Hearts"
     ],
     "abbreviation": "HOM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
     "display": "Heart of Midlothian"
    },
    "sessions": [
@@ -1305,6 +1377,7 @@
      "KI Klaksvik"
     ],
     "abbreviation": "KLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2547.png",
     "display": "KI Klaksvik"
    },
    "away": {
@@ -1314,6 +1387,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "sessions": [
@@ -1341,6 +1415,7 @@
      "Vikingur Reykjavik"
     ],
     "abbreviation": "VIK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8249.png",
     "display": "Vikingur Reykjavik"
    },
    "away": {
@@ -1353,6 +1428,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "sessions": [
@@ -1379,6 +1455,7 @@
      "Larne"
     ],
     "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20039.png",
     "display": "Larne"
    },
    "away": {
@@ -1391,6 +1468,7 @@
      "Rode Ster Belgrado"
     ],
     "abbreviation": "RSB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
     "display": "Rode Ster Belgrado"
    },
    "sessions": [
@@ -1418,6 +1496,7 @@
      "Omonia Nicosia"
     ],
     "abbreviation": "OMON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
     "display": "Omonia Nicosia"
    },
    "away": {
@@ -1427,6 +1506,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "sessions": [
@@ -1453,6 +1533,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "away": {
@@ -1463,6 +1544,7 @@
      "Universitatea Craiova"
     ],
     "abbreviation": "CRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
     "display": "Universitatea Craiova"
    },
    "sessions": [
@@ -1489,6 +1571,7 @@
      "Egnatia"
     ],
     "abbreviation": "EGN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
     "display": "Egnatia"
    },
    "away": {
@@ -1498,6 +1581,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "sessions": [
@@ -1524,6 +1608,7 @@
      "KuPS Kuopio"
     ],
     "abbreviation": "KUPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
     "display": "KuPS Kuopio"
    },
    "away": {
@@ -1534,6 +1619,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -1561,6 +1647,7 @@
      "Red Imps"
     ],
     "abbreviation": "LRI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
     "display": "Lincoln Red Imps"
    },
    "away": {
@@ -1571,6 +1658,7 @@
      "Mjällby AIF"
     ],
     "abbreviation": "MJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
     "display": "Mjällby AIF"
    },
    "sessions": [
@@ -1597,6 +1685,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "away": {
@@ -1606,6 +1695,7 @@
      "FC Thun"
     ],
     "abbreviation": "THUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
     "display": "FC Thun"
    },
    "sessions": [
@@ -1632,6 +1722,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "away": {
@@ -1641,6 +1732,7 @@
      "Egnatia"
     ],
     "abbreviation": "EGN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
     "display": "Egnatia"
    },
    "sessions": [
@@ -1668,6 +1760,7 @@
      "Hearts"
     ],
     "abbreviation": "HOM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
     "display": "Heart of Midlothian"
    },
    "away": {
@@ -1678,6 +1771,7 @@
      "Sturm Graz"
     ],
     "abbreviation": "STG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
     "display": "SK Sturm Graz"
    },
    "sessions": [
@@ -1705,6 +1799,7 @@
      "Shamrock Rovers"
     ],
     "abbreviation": "SHR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2564.png",
     "display": "Shamrock Rovers"
    },
    "away": {
@@ -1714,6 +1809,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "sessions": [
@@ -1740,6 +1836,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "away": {
@@ -1750,6 +1847,7 @@
      "Omonia Nicosia"
     ],
     "abbreviation": "OMON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
     "display": "Omonia Nicosia"
    },
    "sessions": [
@@ -1776,6 +1874,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "away": {
@@ -1785,6 +1884,7 @@
      "KI Klaksvik"
     ],
     "abbreviation": "KLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2547.png",
     "display": "KI Klaksvik"
    },
    "sessions": [
@@ -1811,6 +1911,7 @@
      "Lech Poznan"
     ],
     "abbreviation": "LECH",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
     "display": "Lech Poznan"
    },
    "away": {
@@ -1820,6 +1921,7 @@
      "AGF"
     ],
     "abbreviation": "AGF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
     "display": "AGF"
    },
    "sessions": [
@@ -1849,6 +1951,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "away": {
@@ -1859,6 +1962,7 @@
      "Vikingur Reykjavik"
     ],
     "abbreviation": "VIK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8249.png",
     "display": "Vikingur Reykjavik"
    },
    "sessions": [
@@ -1886,6 +1990,7 @@
      "Universitatea Craiova"
     ],
     "abbreviation": "CRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
     "display": "Universitatea Craiova"
    },
    "away": {
@@ -1895,6 +2000,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "sessions": [
@@ -1922,6 +2028,7 @@
      "Gornik Zabrze"
     ],
     "abbreviation": "GOR",
+    "logo": "",
     "display": "Gornik Zabrze"
    },
    "away": {
@@ -1931,6 +2038,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -1960,6 +2068,7 @@
      "Rode Ster Belgrado"
     ],
     "abbreviation": "RSB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
     "display": "Rode Ster Belgrado"
    },
    "away": {
@@ -1969,6 +2078,7 @@
      "Larne"
     ],
     "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20039.png",
     "display": "Larne"
    },
    "sessions": [
@@ -1996,6 +2106,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -2005,6 +2116,7 @@
      "Iberia 1999"
     ],
     "abbreviation": "IBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
     "display": "Iberia 1999"
    },
    "sessions": [
@@ -2031,6 +2143,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "away": {
@@ -2040,6 +2153,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "sessions": [
@@ -2067,6 +2181,7 @@
      "Mjällby AIF"
     ],
     "abbreviation": "MJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
     "display": "Mjällby AIF"
    },
    "away": {
@@ -2077,6 +2192,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -2103,6 +2219,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "away": {
@@ -2112,6 +2229,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "sessions": [
@@ -2141,6 +2259,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "away": {
@@ -2153,6 +2272,7 @@
      "Rode Ster Belgrado"
     ],
     "abbreviation": "RSB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
     "display": "Rode Ster Belgrado"
    },
    "sessions": [
@@ -2180,6 +2300,7 @@
      "Olympiakos"
     ],
     "abbreviation": "OLY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
     "display": "Olympiakos"
    },
    "away": {
@@ -2190,6 +2311,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -2222,6 +2344,7 @@
      "Sparta Prague"
     ],
     "abbreviation": "SPP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
     "display": "Sparta Prague"
    },
    "away": {
@@ -2231,6 +2354,7 @@
      "Lyon"
     ],
     "abbreviation": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
     "display": "Lyon"
    },
    "sessions": [
@@ -2260,6 +2384,7 @@
      "Union St.-Gilloise"
     ],
     "abbreviation": "USG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
     "display": "Union Sint-Gillis"
    },
    "away": {
@@ -2270,6 +2395,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -2296,6 +2422,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "away": {
@@ -2305,6 +2432,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "sessions": [
@@ -2331,6 +2459,7 @@
      "AGF"
     ],
     "abbreviation": "AGF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
     "display": "AGF"
    },
    "away": {
@@ -2341,6 +2470,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -2367,6 +2497,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -2377,6 +2508,7 @@
      "Sturm Graz"
     ],
     "abbreviation": "STG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
     "display": "SK Sturm Graz"
    },
    "sessions": [
@@ -2403,6 +2535,7 @@
      "Kairat Almaty"
     ],
     "abbreviation": "KAI",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
     "display": "Kairat Almaty"
    },
    "away": {
@@ -2412,6 +2545,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "sessions": [
@@ -2439,6 +2573,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -2451,6 +2586,7 @@
      "Union St.-Gilloise"
     ],
     "abbreviation": "USG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
     "display": "Union Sint-Gillis"
    },
    "sessions": [
@@ -2478,6 +2614,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -2487,6 +2624,7 @@
      "AGF"
     ],
     "abbreviation": "AGF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
     "display": "AGF"
    },
    "sessions": [
@@ -2513,6 +2651,7 @@
      "Kauno Zalgiris"
     ],
     "abbreviation": "ZAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
     "display": "Kauno Zalgiris"
    },
    "away": {
@@ -2522,6 +2661,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "sessions": [
@@ -2549,6 +2689,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -2559,6 +2700,7 @@
      "Olympiakos"
     ],
     "abbreviation": "OLY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
     "display": "Olympiakos"
    },
    "sessions": [
@@ -2593,6 +2735,7 @@
      "Rode Ster Belgrado"
     ],
     "abbreviation": "RSB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
     "display": "Rode Ster Belgrado"
    },
    "away": {
@@ -2605,6 +2748,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "sessions": [
@@ -2631,6 +2775,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "away": {
@@ -2640,6 +2785,7 @@
      "Ararat-Armenia"
     ],
     "abbreviation": "ARA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
     "display": "Ararat-Armenia"
    },
    "sessions": [
@@ -2667,6 +2813,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -2677,6 +2824,7 @@
      "Mjällby AIF"
     ],
     "abbreviation": "MJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
     "display": "Mjällby AIF"
    },
    "sessions": [
@@ -2704,6 +2852,7 @@
      "Sturm Graz"
     ],
     "abbreviation": "STG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
     "display": "SK Sturm Graz"
    },
    "away": {
@@ -2713,6 +2862,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -2739,6 +2889,7 @@
      "Lyon"
     ],
     "abbreviation": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
     "display": "Lyon"
    },
    "away": {
@@ -2749,6 +2900,7 @@
      "Sparta Prague"
     ],
     "abbreviation": "SPP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
     "display": "Sparta Prague"
    },
    "sessions": [
@@ -2775,6 +2927,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "away": {
@@ -2785,6 +2938,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "sessions": [
@@ -2816,6 +2970,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "away": {
@@ -2825,6 +2980,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "sessions": [
@@ -2856,6 +3012,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -2865,6 +3022,7 @@
      "Lyon"
     ],
     "abbreviation": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
     "display": "Lyon"
    },
    "sessions": [
@@ -2896,6 +3054,7 @@
      "Celtic"
     ],
     "abbreviation": "CEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
     "display": "Celtic"
    },
    "away": {
@@ -2905,6 +3064,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "sessions": [
@@ -2939,6 +3099,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "away": {
@@ -2949,6 +3110,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -2981,6 +3143,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -2990,6 +3153,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "sessions": [
@@ -3022,6 +3186,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -3032,6 +3197,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -3064,6 +3230,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -3076,6 +3243,7 @@
      "Hapoel Beer Sheva"
     ],
     "abbreviation": "HBE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
     "display": "Hapoel Beer Sheva"
    },
    "sessions": [
@@ -3107,6 +3275,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "away": {
@@ -3116,6 +3285,7 @@
      "Celtic"
     ],
     "abbreviation": "CEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
     "display": "Celtic"
    },
    "sessions": [
@@ -3148,6 +3318,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -3158,6 +3329,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -3189,6 +3361,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "away": {
@@ -3198,6 +3371,7 @@
      "Dinamo Zagreb"
     ],
     "abbreviation": "DZG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "display": "Dinamo Zagreb"
    },
    "sessions": [
@@ -3230,6 +3404,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "away": {
@@ -3239,6 +3414,7 @@
      "Levski Sofia"
     ],
     "abbreviation": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
     "display": "Levski Sofia"
    },
    "sessions": [
@@ -3270,6 +3446,7 @@
      "NK Celje"
     ],
     "abbreviation": "NKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
     "display": "NK Celje"
    },
    "away": {
@@ -3280,6 +3457,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -3311,6 +3489,7 @@
      "Lyon"
     ],
     "abbreviation": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
     "display": "Lyon"
    },
    "away": {
@@ -3320,6 +3499,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -3351,6 +3531,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "away": {
@@ -3360,6 +3541,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -3392,6 +3574,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "away": {
@@ -3401,6 +3584,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "sessions": [
@@ -3432,6 +3616,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "away": {
@@ -3442,6 +3627,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -3474,6 +3660,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "away": {
@@ -3483,6 +3670,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "sessions": [
@@ -3514,6 +3702,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "away": {
@@ -3524,6 +3713,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "sessions": [
@@ -3555,6 +3745,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "away": {
@@ -3566,6 +3757,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "sessions": [
@@ -3598,6 +3790,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "away": {
@@ -3608,6 +3801,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -3640,6 +3834,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "away": {
@@ -3649,6 +3844,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "sessions": [
@@ -3680,6 +3876,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "away": {
@@ -3689,6 +3886,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -3723,6 +3921,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "away": {
@@ -3733,6 +3932,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -3764,6 +3964,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -3774,6 +3975,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "sessions": [
@@ -3807,6 +4009,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "away": {
@@ -3816,6 +4019,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "sessions": [
@@ -3848,6 +4052,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -3859,6 +4064,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "sessions": [
@@ -3890,6 +4096,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -3899,6 +4106,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "sessions": [
@@ -3931,6 +4139,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "away": {
@@ -3940,6 +4149,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "sessions": [
@@ -3971,6 +4181,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "away": {
@@ -3980,6 +4191,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "sessions": [
@@ -4013,6 +4225,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -4023,6 +4236,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -4056,6 +4270,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "away": {
@@ -4066,6 +4281,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -4097,6 +4313,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "away": {
@@ -4108,6 +4325,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "sessions": [
@@ -4140,6 +4358,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -4150,6 +4369,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "sessions": [
@@ -4181,6 +4401,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "away": {
@@ -4190,6 +4411,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "sessions": [
@@ -4216,6 +4438,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "away": {
@@ -4227,6 +4450,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "sessions": [
@@ -4259,6 +4483,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "away": {
@@ -4270,6 +4495,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -4303,6 +4529,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "away": {
@@ -4312,6 +4539,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "sessions": [
@@ -4343,6 +4571,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -4352,6 +4581,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "sessions": [
@@ -4383,6 +4613,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "away": {
@@ -4393,6 +4624,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -4424,6 +4656,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "away": {
@@ -4434,6 +4667,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "sessions": [
@@ -4465,6 +4699,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "away": {
@@ -4474,6 +4709,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -4506,6 +4742,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -4515,6 +4752,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "sessions": [
@@ -4547,6 +4785,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -4557,6 +4796,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "sessions": [
@@ -4589,6 +4829,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -4599,6 +4840,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "sessions": [
@@ -4627,6 +4869,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "away": {
@@ -4637,6 +4880,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "sessions": [
@@ -4664,6 +4908,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -4676,6 +4921,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "sessions": [
@@ -4708,6 +4954,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "away": {
@@ -4717,6 +4964,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "sessions": [
@@ -4748,6 +4996,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -4757,6 +5006,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -4788,6 +5038,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "away": {
@@ -4797,6 +5048,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "sessions": [
@@ -4828,6 +5080,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -4838,6 +5091,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "sessions": [
@@ -4870,6 +5124,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -4880,6 +5135,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "sessions": [
@@ -4912,6 +5168,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "away": {
@@ -4922,6 +5179,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "sessions": [
@@ -4948,6 +5206,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -4957,6 +5216,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "sessions": [
@@ -4988,6 +5248,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "away": {
@@ -4998,6 +5259,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -5032,6 +5294,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "away": {
@@ -5042,6 +5305,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "sessions": [
@@ -5073,6 +5337,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "away": {
@@ -5083,6 +5348,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -5110,6 +5376,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -5120,6 +5387,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "sessions": [
@@ -5151,6 +5419,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "away": {
@@ -5161,6 +5430,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -5192,6 +5462,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "away": {
@@ -5203,6 +5474,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -5234,6 +5506,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "away": {
@@ -5243,6 +5516,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "sessions": [
@@ -5276,6 +5550,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "away": {
@@ -5285,6 +5560,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -5316,6 +5592,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "away": {
@@ -5325,6 +5602,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "sessions": [
@@ -5356,6 +5634,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "away": {
@@ -5365,6 +5644,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "sessions": [
@@ -5392,6 +5672,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "away": {
@@ -5402,6 +5683,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -5435,6 +5717,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "away": {
@@ -5446,6 +5729,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "sessions": [
@@ -5479,6 +5763,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "away": {
@@ -5488,6 +5773,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "sessions": [
@@ -5514,6 +5800,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -5523,6 +5810,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "sessions": [
@@ -5556,6 +5844,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "away": {
@@ -5567,6 +5856,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "sessions": [
@@ -5598,6 +5888,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "away": {
@@ -5608,6 +5899,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "sessions": [
@@ -5640,6 +5932,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -5651,6 +5944,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "sessions": [
@@ -5684,6 +5978,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -5693,6 +5988,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "sessions": [
@@ -5724,6 +6020,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "away": {
@@ -5736,6 +6033,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "sessions": [
@@ -5768,6 +6066,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -5777,6 +6076,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "sessions": [
@@ -5803,6 +6103,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "away": {
@@ -5813,6 +6114,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -5840,6 +6142,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "away": {
@@ -5851,6 +6154,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "sessions": [
@@ -5883,6 +6187,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "away": {
@@ -5892,6 +6197,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -5923,6 +6229,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -5932,6 +6239,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -5964,6 +6272,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "away": {
@@ -5973,6 +6282,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "sessions": [
@@ -6004,6 +6314,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "away": {
@@ -6013,6 +6324,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "sessions": [
@@ -6044,6 +6356,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "away": {
@@ -6054,6 +6367,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -6081,6 +6395,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -6090,6 +6405,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "sessions": [
@@ -6122,6 +6438,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "away": {
@@ -6132,6 +6449,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "sessions": [
@@ -6163,6 +6481,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "away": {
@@ -6172,6 +6491,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "sessions": [
@@ -6203,6 +6523,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "away": {
@@ -6213,6 +6534,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -6245,6 +6567,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "away": {
@@ -6254,6 +6577,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -6285,6 +6609,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "away": {
@@ -6294,6 +6619,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -6326,6 +6652,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -6335,6 +6662,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "sessions": [
@@ -6367,6 +6695,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -6376,6 +6705,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "sessions": [
@@ -6407,6 +6737,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -6417,6 +6748,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "sessions": [
@@ -6448,6 +6780,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "away": {
@@ -6458,6 +6791,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "sessions": [
@@ -6490,6 +6824,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -6500,6 +6835,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "sessions": [
@@ -6526,6 +6862,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "away": {
@@ -6536,6 +6873,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -6567,6 +6905,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "away": {
@@ -6576,6 +6915,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "sessions": [
@@ -6603,6 +6943,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -6612,6 +6953,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "sessions": [
@@ -6644,6 +6986,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "away": {
@@ -6653,6 +6996,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "sessions": [
@@ -6685,6 +7029,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -6695,6 +7040,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "sessions": [
@@ -6727,6 +7073,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "away": {
@@ -6736,6 +7083,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "sessions": [
@@ -6767,6 +7115,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "away": {
@@ -6776,6 +7125,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -6809,6 +7159,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "away": {
@@ -6820,6 +7171,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -6854,6 +7206,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "away": {
@@ -6863,6 +7216,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "sessions": [
@@ -6896,6 +7250,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "away": {
@@ -6905,6 +7260,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -6933,6 +7289,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "away": {
@@ -6943,6 +7300,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "sessions": [
@@ -6969,6 +7327,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "away": {
@@ -6980,6 +7339,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "sessions": [
@@ -7011,6 +7371,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "away": {
@@ -7021,6 +7382,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -7047,6 +7409,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "away": {
@@ -7057,6 +7420,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -7085,6 +7449,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "away": {
@@ -7095,6 +7460,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "sessions": [
@@ -7122,6 +7488,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "away": {
@@ -7132,6 +7499,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -7158,6 +7526,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -7170,6 +7539,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "sessions": [
@@ -7196,6 +7566,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "away": {
@@ -7205,6 +7576,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "sessions": [
@@ -7231,6 +7603,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "away": {
@@ -7242,6 +7615,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "sessions": [
@@ -7269,6 +7643,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "away": {
@@ -7278,6 +7653,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "sessions": [
@@ -7306,6 +7682,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -7315,6 +7692,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "sessions": [
@@ -7342,6 +7720,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -7353,6 +7732,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "sessions": [
@@ -7380,6 +7760,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "away": {
@@ -7389,6 +7770,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "sessions": [
@@ -7415,6 +7797,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "away": {
@@ -7424,6 +7807,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -7451,6 +7835,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "away": {
@@ -7460,6 +7845,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "sessions": [
@@ -7487,6 +7873,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -7497,6 +7884,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "sessions": [
@@ -7523,6 +7911,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -7532,6 +7921,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "sessions": [
@@ -7559,6 +7949,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "away": {
@@ -7570,6 +7961,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "sessions": [
@@ -7596,6 +7988,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -7605,6 +7998,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "sessions": [
@@ -7631,6 +8025,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "away": {
@@ -7641,6 +8036,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -7667,6 +8063,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "away": {
@@ -7677,6 +8074,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -7704,6 +8102,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "away": {
@@ -7714,6 +8113,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "sessions": [
@@ -7740,6 +8140,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "away": {
@@ -7750,6 +8151,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "sessions": [
@@ -7776,6 +8178,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -7786,6 +8189,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "sessions": [
@@ -7812,6 +8216,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "away": {
@@ -7821,6 +8226,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "sessions": [
@@ -7848,6 +8254,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "away": {
@@ -7857,6 +8264,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "sessions": [
@@ -7885,6 +8293,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "away": {
@@ -7894,6 +8303,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -7920,6 +8330,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "away": {
@@ -7930,6 +8341,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "sessions": [
@@ -7957,6 +8369,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "away": {
@@ -7966,6 +8379,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "sessions": [
@@ -7992,6 +8406,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "away": {
@@ -8001,6 +8416,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "sessions": [
@@ -8028,6 +8444,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "away": {
@@ -8037,6 +8454,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "sessions": [
@@ -8063,6 +8481,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "away": {
@@ -8073,6 +8492,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -8099,6 +8519,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "away": {
@@ -8111,6 +8532,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "sessions": [
@@ -8137,6 +8559,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "away": {
@@ -8147,6 +8570,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -8174,6 +8598,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "away": {
@@ -8183,6 +8608,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -8209,6 +8635,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "away": {
@@ -8220,6 +8647,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "sessions": [
@@ -8248,6 +8676,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "away": {
@@ -8258,6 +8687,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "sessions": [
@@ -8286,6 +8716,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -8297,6 +8728,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "sessions": [
@@ -8324,6 +8756,7 @@
      "Barça"
     ],
     "abbreviation": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "display": "Barcelona"
    },
    "away": {
@@ -8333,6 +8766,7 @@
      "Como"
     ],
     "abbreviation": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
     "display": "Como"
    },
    "sessions": [
@@ -8360,6 +8794,7 @@
      "Dortmund"
     ],
     "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "display": "Borussia Dortmund"
    },
    "away": {
@@ -8370,6 +8805,7 @@
      "AEK Athens"
     ],
     "abbreviation": "AEK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
     "display": "AEK Athene"
    },
    "sessions": [
@@ -8396,6 +8832,7 @@
      "Club Brugge"
     ],
     "abbreviation": "BRU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
     "display": "Club Brugge"
    },
    "away": {
@@ -8406,6 +8843,7 @@
      "Bodø/Glimt"
     ],
     "abbreviation": "BODO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
     "display": "Bodø/Glimt"
    },
    "sessions": [
@@ -8435,6 +8873,7 @@
      "Paris Saint-Germain"
     ],
     "abbreviation": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
     "display": "PSG"
    },
    "away": {
@@ -8444,6 +8883,7 @@
      "Galatasaray"
     ],
     "abbreviation": "GAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
     "display": "Galatasaray"
    },
    "sessions": [
@@ -8470,6 +8910,7 @@
      "Napoli"
     ],
     "abbreviation": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "display": "Napoli"
    },
    "away": {
@@ -8479,6 +8920,7 @@
      "Viking FK"
     ],
     "abbreviation": "VFK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "display": "Viking FK"
    },
    "sessions": [
@@ -8506,6 +8948,7 @@
      "Slovan Bratislava"
     ],
     "abbreviation": "SLB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
     "display": "Slovan Bratislava"
    },
    "away": {
@@ -8517,6 +8960,7 @@
      "Internazionale"
     ],
     "abbreviation": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "display": "Inter"
    },
    "sessions": [
@@ -8545,6 +8989,7 @@
      "Sjachtar Donetsk"
     ],
     "abbreviation": "SHK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
     "display": "Sjachtar Donetsk"
    },
    "away": {
@@ -8554,6 +8999,7 @@
      "Real Madrid"
     ],
     "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "display": "Real Madrid"
    },
    "sessions": [
@@ -8581,6 +9027,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -8590,6 +9037,7 @@
      "RB Leipzig"
     ],
     "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "display": "RB Leipzig"
    },
    "sessions": [
@@ -8616,6 +9064,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -8626,6 +9075,7 @@
      "Sabah FK"
     ],
     "abbreviation": "SAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
     "display": "Sabah FK"
    },
    "sessions": [
@@ -8653,6 +9103,7 @@
      "Atlético Madrid"
     ],
     "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "display": "Atlético Madrid"
    },
    "away": {
@@ -8662,6 +9113,7 @@
      "Fenerbahce"
     ],
     "abbreviation": "FEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
     "display": "Fenerbahce"
    },
    "sessions": [
@@ -8690,6 +9142,7 @@
      "Bayern München"
     ],
     "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
     "display": "Bayern München"
    },
    "away": {
@@ -8700,6 +9153,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "sessions": [
@@ -8726,6 +9180,7 @@
      "Villarreal"
     ],
     "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "display": "Villarreal"
    },
    "away": {
@@ -8737,6 +9192,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -8764,6 +9220,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -8774,6 +9231,7 @@
      "VfB Stuttgart"
     ],
     "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
     "display": "VfB Stuttgart"
    },
    "sessions": [
@@ -8801,6 +9259,7 @@
      "Slavia Prague"
     ],
     "abbreviation": "SLP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
     "display": "Slavia Praag"
    },
    "away": {
@@ -8810,6 +9269,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -8837,6 +9297,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -8848,6 +9309,7 @@
      "Sporting Portugal"
     ],
     "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
     "display": "Sporting Portugal"
    },
    "sessions": [
@@ -8874,6 +9336,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -8883,6 +9346,7 @@
      "Lens"
     ],
     "abbreviation": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
    },
    "sessions": [
@@ -8909,6 +9373,7 @@
      "AS Roma"
     ],
     "abbreviation": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
     "display": "AS Roma"
    },
    "away": {
@@ -8918,6 +9383,7 @@
      "Lille"
     ],
     "abbreviation": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
     "display": "Lille"
    },
    "sessions": [
@@ -8944,6 +9410,7 @@
      "LASK Linz"
     ],
     "abbreviation": "LAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
     "display": "LASK Linz"
    },
    "away": {
@@ -8953,6 +9420,7 @@
      "FC Porto"
     ],
     "abbreviation": "FCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "display": "FC Porto"
    },
    "sessions": [

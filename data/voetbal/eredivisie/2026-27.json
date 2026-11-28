@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-11-28T20:27:00Z",
+ "updated": "2026-11-28T20:38:10Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -20,6 +20,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -29,6 +30,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -65,6 +67,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -74,6 +77,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -109,6 +113,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -118,6 +123,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -154,6 +160,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -164,6 +171,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -200,6 +208,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -209,6 +218,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -245,6 +255,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -255,6 +266,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -290,6 +302,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -300,6 +313,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -335,6 +349,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -344,6 +359,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -379,6 +395,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -388,6 +405,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -423,6 +441,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -433,6 +452,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -468,6 +488,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -478,6 +499,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -513,6 +535,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -523,6 +546,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -558,6 +582,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -568,6 +593,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -604,6 +630,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -614,6 +641,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -649,6 +677,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -658,6 +687,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -693,6 +723,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -702,6 +733,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -738,6 +770,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -747,6 +780,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -783,6 +817,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -792,6 +827,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -828,6 +864,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -838,6 +875,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -874,6 +912,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -883,6 +922,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -918,6 +958,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -927,6 +968,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -962,6 +1004,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -971,6 +1014,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -1007,6 +1051,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -1016,6 +1061,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -1052,6 +1098,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -1062,6 +1109,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -1097,6 +1145,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -1107,6 +1156,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -1142,6 +1192,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -1152,6 +1203,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -1188,6 +1240,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -1197,6 +1250,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -1232,6 +1286,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -1242,6 +1297,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -1277,6 +1333,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -1287,6 +1344,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -1323,6 +1381,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -1332,6 +1391,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -1367,6 +1427,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -1376,6 +1437,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -1411,6 +1473,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -1421,6 +1484,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -1457,6 +1521,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -1466,6 +1531,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -1502,6 +1568,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -1511,6 +1578,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -1547,6 +1615,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -1557,6 +1626,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -1593,6 +1663,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -1603,6 +1674,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -1638,6 +1710,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -1647,6 +1720,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -1682,6 +1756,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -1691,6 +1766,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -1726,6 +1802,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -1736,6 +1813,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -1771,6 +1849,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -1781,6 +1860,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -1816,6 +1896,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -1826,6 +1907,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -1861,6 +1943,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -1870,6 +1953,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -1906,6 +1990,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -1915,6 +2000,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -1950,6 +2036,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -1959,6 +2046,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -1995,6 +2083,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -2004,6 +2093,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -2039,6 +2129,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -2048,6 +2139,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -2083,6 +2175,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -2092,6 +2185,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -2128,6 +2222,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -2138,6 +2233,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -2174,6 +2270,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -2184,6 +2281,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -2219,6 +2317,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -2228,6 +2327,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -2263,6 +2363,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -2272,6 +2373,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -2307,6 +2409,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -2317,6 +2420,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -2353,6 +2457,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -2363,6 +2468,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -2399,6 +2505,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -2408,6 +2515,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -2443,6 +2551,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -2452,6 +2561,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -2487,6 +2597,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -2497,6 +2608,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -2533,6 +2645,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -2542,6 +2655,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -2578,6 +2692,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -2587,6 +2702,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -2622,6 +2738,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -2632,6 +2749,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -2668,6 +2786,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -2677,6 +2796,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -2712,6 +2832,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -2722,6 +2843,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -2758,6 +2880,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -2767,6 +2890,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -2803,6 +2927,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -2812,6 +2937,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -2848,6 +2974,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -2857,6 +2984,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -2892,6 +3020,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -2902,6 +3031,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -2938,6 +3068,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -2948,6 +3079,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -2984,6 +3116,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -2993,6 +3126,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -3029,6 +3163,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -3039,6 +3174,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -3074,6 +3210,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -3083,6 +3220,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -3118,6 +3256,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -3127,6 +3266,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -3162,6 +3302,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -3172,6 +3313,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -3207,6 +3349,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -3216,6 +3359,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -3251,6 +3395,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -3260,6 +3405,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -3295,6 +3441,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -3305,6 +3452,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -3340,6 +3488,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -3350,6 +3499,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -3386,6 +3536,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -3395,6 +3546,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -3430,6 +3582,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -3439,6 +3592,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -3475,6 +3629,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -3485,6 +3640,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -3520,6 +3676,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -3530,6 +3687,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -3565,6 +3723,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -3574,6 +3733,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -3610,6 +3770,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -3620,6 +3781,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -3655,6 +3817,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -3664,6 +3827,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -3699,6 +3863,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -3708,6 +3873,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -3743,6 +3909,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -3753,6 +3920,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -3788,6 +3956,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -3797,6 +3966,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -3833,6 +4003,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -3842,6 +4013,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -3878,6 +4050,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -3888,6 +4061,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -3924,6 +4098,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -3933,6 +4108,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -3969,6 +4145,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -3979,6 +4156,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -4015,6 +4193,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -4024,6 +4203,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -4060,6 +4240,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -4070,6 +4251,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -4105,6 +4287,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -4115,6 +4298,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -4151,6 +4335,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -4160,6 +4345,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -4196,6 +4382,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -4205,6 +4392,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -4241,6 +4429,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -4251,6 +4440,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -4286,6 +4476,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -4295,6 +4486,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -4330,6 +4522,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -4339,6 +4532,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -4374,6 +4568,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -4383,6 +4578,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -4418,6 +4614,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -4428,6 +4625,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -4463,6 +4661,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -4472,6 +4671,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -4508,6 +4708,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -4517,6 +4718,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -4552,6 +4754,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -4562,6 +4765,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -4597,6 +4801,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -4606,6 +4811,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -4641,6 +4847,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -4651,6 +4858,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -4686,6 +4894,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -4696,6 +4905,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -4732,6 +4942,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -4741,6 +4952,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -4777,6 +4989,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -4787,6 +5000,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -4818,6 +5032,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -4828,6 +5043,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -4864,6 +5080,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -4874,6 +5091,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -4910,6 +5128,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -4919,6 +5138,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -4954,6 +5174,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -4964,6 +5185,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -4999,6 +5221,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -5008,6 +5231,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -5043,6 +5267,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -5052,6 +5277,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -5087,6 +5313,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -5096,6 +5323,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -5132,6 +5360,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -5142,6 +5371,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -5178,6 +5408,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -5187,6 +5418,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -5222,6 +5454,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -5232,6 +5465,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -5267,6 +5501,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -5276,6 +5511,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -5311,6 +5547,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -5320,6 +5557,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -5352,6 +5590,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -5361,6 +5600,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -5368,7 +5608,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-28T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "0OxnyMdZGXA",
+       "channel": "NOS Sport"
+      }
+     ]
     }
    ]
   },
@@ -5388,6 +5633,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -5398,6 +5644,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -5424,6 +5671,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -5433,6 +5681,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -5460,6 +5709,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -5469,6 +5719,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -5496,6 +5747,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -5506,6 +5758,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -5532,6 +5785,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -5542,6 +5796,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -5569,6 +5824,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -5578,6 +5834,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -5604,6 +5861,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -5613,6 +5871,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -5639,6 +5898,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -5649,6 +5909,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -5676,6 +5937,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -5686,6 +5948,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -5713,6 +5976,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -5723,6 +5987,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -5750,6 +6015,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -5759,6 +6025,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -5785,6 +6052,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -5795,6 +6063,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -5821,6 +6090,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -5830,6 +6100,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -5857,6 +6128,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -5866,6 +6138,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -5892,6 +6165,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -5901,6 +6175,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -5927,6 +6202,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -5937,6 +6213,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -5963,6 +6240,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -5972,6 +6250,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -5998,6 +6277,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -6007,6 +6287,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -6034,6 +6315,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -6043,6 +6325,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -6069,6 +6352,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -6078,6 +6362,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -6104,6 +6389,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -6114,6 +6400,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -6141,6 +6428,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -6151,6 +6439,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -6178,6 +6467,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -6188,6 +6478,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -6214,6 +6505,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -6223,6 +6515,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -6249,6 +6542,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -6259,6 +6553,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -6286,6 +6581,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -6296,6 +6592,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -6322,6 +6619,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -6331,6 +6629,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -6358,6 +6657,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -6367,6 +6667,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -6394,6 +6695,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -6403,6 +6705,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -6430,6 +6733,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -6439,6 +6743,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -6465,6 +6770,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -6475,6 +6781,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -6502,6 +6809,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -6511,6 +6819,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -6537,6 +6846,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -6547,6 +6857,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -6574,6 +6885,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -6583,6 +6895,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -6609,6 +6922,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -6618,6 +6932,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -6644,6 +6959,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -6654,6 +6970,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -6681,6 +6998,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -6690,6 +7008,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -6717,6 +7036,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -6727,6 +7047,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -6754,6 +7075,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -6764,6 +7086,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -6790,6 +7113,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -6799,6 +7123,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -6825,6 +7150,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -6834,6 +7160,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -6860,6 +7187,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -6870,6 +7198,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -6896,6 +7225,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -6906,6 +7236,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -6932,6 +7263,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -6942,6 +7274,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -6968,6 +7301,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -6977,6 +7311,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -7004,6 +7339,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -7014,6 +7350,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -7040,6 +7377,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -7049,6 +7387,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -7075,6 +7414,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -7085,6 +7425,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -7112,6 +7453,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -7121,6 +7463,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -7148,6 +7491,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -7157,6 +7501,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -7183,6 +7528,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -7193,6 +7539,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -7220,6 +7567,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -7229,6 +7577,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -7256,6 +7605,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -7265,6 +7615,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -7291,6 +7642,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -7300,6 +7652,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -7327,6 +7680,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -7336,6 +7690,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -7362,6 +7717,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -7372,6 +7728,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -7399,6 +7756,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -7408,6 +7766,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -7435,6 +7794,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -7444,6 +7804,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -7471,6 +7832,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -7480,6 +7842,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -7506,6 +7869,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -7515,6 +7879,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -7542,6 +7907,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -7551,6 +7917,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -7577,6 +7944,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -7586,6 +7954,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -7612,6 +7981,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -7622,6 +7992,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -7648,6 +8019,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -7658,6 +8030,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -7684,6 +8057,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -7694,6 +8068,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -7720,6 +8095,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -7730,6 +8106,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -7757,6 +8134,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -7767,6 +8145,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -7793,6 +8172,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -7803,6 +8183,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -7829,6 +8210,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -7839,6 +8221,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -7865,6 +8248,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -7875,6 +8259,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -7901,6 +8286,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -7911,6 +8297,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -7937,6 +8324,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -7947,6 +8335,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -7973,6 +8362,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -7982,6 +8372,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -8009,6 +8400,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -8018,6 +8410,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -8045,6 +8438,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -8054,6 +8448,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -8080,6 +8475,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -8089,6 +8485,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -8116,6 +8513,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -8125,6 +8523,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -8152,6 +8551,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -8162,6 +8562,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -8188,6 +8589,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -8197,6 +8599,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -8224,6 +8627,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -8234,6 +8638,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -8260,6 +8665,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -8269,6 +8675,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -8296,6 +8703,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -8306,6 +8714,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -8333,6 +8742,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -8342,6 +8752,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -8368,6 +8779,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -8377,6 +8789,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -8403,6 +8816,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -8412,6 +8826,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -8439,6 +8854,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -8449,6 +8865,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -8476,6 +8893,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -8485,6 +8903,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -8511,6 +8930,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -8520,6 +8940,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -8546,6 +8967,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -8555,6 +8977,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -8582,6 +9005,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -8592,6 +9016,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -8619,6 +9044,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -8628,6 +9054,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -8655,6 +9082,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -8665,6 +9093,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -8692,6 +9121,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -8701,6 +9131,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -8727,6 +9158,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -8736,6 +9168,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -8763,6 +9196,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -8773,6 +9207,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -8799,6 +9234,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -8808,6 +9244,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -8835,6 +9272,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -8844,6 +9282,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -8870,6 +9309,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -8879,6 +9319,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -8905,6 +9346,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -8914,6 +9356,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -8941,6 +9384,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -8951,6 +9395,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -8978,6 +9423,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -8987,6 +9433,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -9013,6 +9460,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -9023,6 +9471,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -9049,6 +9498,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -9058,6 +9508,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -9084,6 +9535,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -9094,6 +9546,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -9121,6 +9574,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -9131,6 +9585,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -9158,6 +9613,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -9167,6 +9623,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -9194,6 +9651,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -9204,6 +9662,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -9230,6 +9689,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -9240,6 +9700,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -9266,6 +9727,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -9275,6 +9737,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -9301,6 +9764,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -9311,6 +9775,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -9338,6 +9803,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -9347,6 +9813,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -9373,6 +9840,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -9383,6 +9851,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -9409,6 +9878,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -9419,6 +9889,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -9445,6 +9916,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -9454,6 +9926,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -9480,6 +9953,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -9489,6 +9963,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -9516,6 +9991,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -9525,6 +10001,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -9551,6 +10028,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -9561,6 +10039,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -9587,6 +10066,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -9596,6 +10076,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -9622,6 +10103,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -9632,6 +10114,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -9659,6 +10142,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -9669,6 +10153,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -9696,6 +10181,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -9706,6 +10192,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -9732,6 +10219,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -9741,6 +10229,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -9767,6 +10256,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -9777,6 +10267,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -9804,6 +10295,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -9813,6 +10305,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -9839,6 +10332,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -9848,6 +10342,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -9875,6 +10370,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -9885,6 +10381,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -9911,6 +10408,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -9921,6 +10419,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -9948,6 +10447,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -9958,6 +10458,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -9985,6 +10486,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -9994,6 +10496,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -10020,6 +10523,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -10029,6 +10533,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -10056,6 +10561,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -10065,6 +10571,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -10091,6 +10598,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -10100,6 +10608,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -10126,6 +10635,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -10136,6 +10646,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -10162,6 +10673,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -10171,6 +10683,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -10197,6 +10710,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -10207,6 +10721,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -10234,6 +10749,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -10243,6 +10759,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -10269,6 +10786,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -10279,6 +10797,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -10306,6 +10825,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -10316,6 +10836,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -10343,6 +10864,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -10352,6 +10874,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -10378,6 +10901,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -10388,6 +10912,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -10414,6 +10939,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -10423,6 +10949,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -10450,6 +10977,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -10460,6 +10988,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -10486,6 +11015,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -10495,6 +11025,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -10521,6 +11052,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -10531,6 +11063,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -10558,6 +11091,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -10568,6 +11102,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -10595,6 +11130,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -10604,6 +11140,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -10630,6 +11167,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -10639,6 +11177,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -10665,6 +11204,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -10674,6 +11214,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -10701,6 +11242,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -10711,6 +11253,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -10737,6 +11280,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -10746,6 +11290,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -10773,6 +11318,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -10783,6 +11329,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -10809,6 +11356,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -10819,6 +11367,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -10845,6 +11394,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -10854,6 +11404,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -10881,6 +11432,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -10890,6 +11442,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -10916,6 +11469,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -10926,6 +11480,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -10953,6 +11508,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -10962,6 +11518,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -10988,6 +11545,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -10997,6 +11555,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -11024,6 +11583,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -11033,6 +11593,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -11059,6 +11620,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -11069,6 +11631,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -11095,6 +11658,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -11105,6 +11669,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -11132,6 +11697,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -11142,6 +11708,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -11168,6 +11735,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -11177,6 +11745,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -11203,6 +11772,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -11213,6 +11783,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -11240,6 +11811,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -11249,6 +11821,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [
@@ -11275,6 +11848,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -11285,6 +11859,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -11312,6 +11887,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -11321,6 +11897,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -11348,6 +11925,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -11357,6 +11935,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -11383,6 +11962,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -11392,6 +11972,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -11419,6 +12000,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "away": {
@@ -11429,6 +12011,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "sessions": [
@@ -11456,6 +12039,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "away": {
@@ -11465,6 +12049,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "sessions": [
@@ -11491,6 +12076,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "away": {
@@ -11500,6 +12086,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "sessions": [
@@ -11526,6 +12113,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "away": {
@@ -11536,6 +12124,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "sessions": [
@@ -11562,6 +12151,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "away": {
@@ -11572,6 +12162,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "sessions": [
@@ -11598,6 +12189,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "away": {
@@ -11607,6 +12199,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "sessions": [
@@ -11634,6 +12227,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "away": {
@@ -11643,6 +12237,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "sessions": [
@@ -11669,6 +12264,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "away": {
@@ -11678,6 +12274,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "sessions": [
@@ -11705,6 +12302,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "away": {
@@ -11715,6 +12313,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "sessions": [
@@ -11741,6 +12340,7 @@
      "ADO Den Haag"
     ],
     "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
    "away": {
@@ -11751,6 +12351,7 @@
      "AZ Alkmaar"
     ],
     "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
    "sessions": [
@@ -11778,6 +12379,7 @@
      "Feyenoord Rotterdam"
     ],
     "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
     "display": "Feyenoord"
    },
    "away": {
@@ -11787,6 +12389,7 @@
      "FC Groningen"
     ],
     "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
     "display": "FC Groningen"
    },
    "sessions": [
@@ -11814,6 +12417,7 @@
      "NEC Nijmegen"
     ],
     "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "display": "NEC Nijmegen"
    },
    "away": {
@@ -11823,6 +12427,7 @@
      "FC Utrecht"
     ],
     "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
     "display": "FC Utrecht"
    },
    "sessions": [
@@ -11849,6 +12454,7 @@
      "PEC Zwolle"
     ],
     "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
     "display": "PEC Zwolle"
    },
    "away": {
@@ -11858,6 +12464,7 @@
      "FC Twente"
     ],
     "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
    "sessions": [
@@ -11885,6 +12492,7 @@
      "SC Cambuur"
     ],
     "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
     "display": "SC Cambuur"
    },
    "away": {
@@ -11895,6 +12503,7 @@
      "Ajax Amsterdam"
     ],
     "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
     "display": "Ajax"
    },
    "sessions": [
@@ -11921,6 +12530,7 @@
      "Heerenveen"
     ],
     "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
     "display": "Heerenveen"
    },
    "away": {
@@ -11931,6 +12541,7 @@
      "PSV Eindhoven"
     ],
     "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
     "display": "PSV"
    },
    "sessions": [
@@ -11958,6 +12569,7 @@
      "Sparta Rotterdam"
     ],
     "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
     "display": "Sparta Rotterdam"
    },
    "away": {
@@ -11968,6 +12580,7 @@
      "Fortuna Sittard"
     ],
     "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
     "display": "Fortuna Sittard"
    },
    "sessions": [
@@ -11994,6 +12607,7 @@
      "Telstar"
     ],
     "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
     "display": "Telstar"
    },
    "away": {
@@ -12003,6 +12617,7 @@
      "Excelsior"
     ],
     "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
    "sessions": [
@@ -12029,6 +12644,7 @@
      "Willem II"
     ],
     "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
    },
    "away": {
@@ -12038,6 +12654,7 @@
      "Go Ahead Eagles"
     ],
     "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
     "display": "Go Ahead Eagles"
    },
    "sessions": [

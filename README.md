@@ -57,6 +57,7 @@ Useful flags for `update`:
 | YouTube channel listing (yt-dlp) and watch-page metadata, cached in `data/youtube/` | `recaps/youtube.py` |
 | Title matchers per sport | `recaps/matchers/` |
 | Generated schedules with matched videos | `data/<sport>/<competition>/<season>.json` |
+| Club logos and national flags (ESPN), F1 country flags (flagcdn.com), downloaded once by `update` | `data/logos/` |
 | Templates, CSS, JS | `site_src/` |
 
 The YouTube titles are only kept in `data/youtube/`. The published site (`docs/`) contains just the

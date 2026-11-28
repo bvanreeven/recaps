@@ -44,6 +44,10 @@ def save_json(path: Path, data) -> None:
 
 
 def http_get(url: str, headers: dict | None = None, retries: int = 3, timeout: int = 30) -> str:
+    return http_get_bytes(url, headers, retries, timeout).decode("utf-8")
+
+
+def http_get_bytes(url: str, headers: dict | None = None, retries: int = 3, timeout: int = 30) -> bytes:
     request_headers = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"}
     request_headers.update(headers or {})
     last_error = None
@@ -54,7 +58,7 @@ def http_get(url: str, headers: dict | None = None, retries: int = 3, timeout: i
                 body = resp.read()
                 if resp.headers.get("Content-Encoding") == "gzip":
                     body = gzip.decompress(body)
-                return body.decode("utf-8")
+                return body
         except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError) as e:
             last_error = e
             if isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429:

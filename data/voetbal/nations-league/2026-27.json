@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "nations-league",
  "season": "2026-27",
- "updated": "2026-11-28T20:27:00Z",
+ "updated": "2026-11-28T20:38:10Z",
  "events": [
   {
    "id": "espn:401861047",
@@ -19,6 +19,7 @@
      "Andorra"
     ],
     "abbreviation": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/and.png",
     "display": "Andorra"
    },
    "away": {
@@ -28,6 +29,7 @@
      "Malta"
     ],
     "abbreviation": "MLT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
     "display": "Malta"
    },
    "sessions": [
@@ -56,6 +58,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "away": {
@@ -66,6 +69,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "sessions": [
@@ -102,6 +106,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "away": {
@@ -112,6 +117,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "sessions": [
@@ -138,6 +144,7 @@
      "Liechtenstein"
     ],
     "abbreviation": "LIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lie.png",
     "display": "Liechtenstein"
    },
    "away": {
@@ -148,6 +155,7 @@
      "Litouwen"
     ],
     "abbreviation": "LTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png",
     "display": "Litouwen"
    },
    "sessions": [
@@ -174,6 +182,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "away": {
@@ -183,6 +192,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "sessions": [
@@ -214,6 +224,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "away": {
@@ -225,6 +236,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "sessions": [
@@ -252,6 +264,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "away": {
@@ -262,6 +275,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "sessions": [
@@ -289,6 +303,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "away": {
@@ -299,6 +314,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "sessions": [
@@ -326,6 +342,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "away": {
@@ -337,6 +354,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "sessions": [
@@ -369,6 +387,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "away": {
@@ -379,6 +398,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "sessions": [
@@ -406,6 +426,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "away": {
@@ -416,6 +437,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "sessions": [
@@ -443,6 +465,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "away": {
@@ -453,6 +476,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "sessions": [
@@ -486,6 +510,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "away": {
@@ -496,6 +521,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "sessions": [
@@ -528,6 +554,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "away": {
@@ -538,6 +565,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "sessions": [
@@ -565,6 +593,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "away": {
@@ -577,6 +606,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "sessions": [
@@ -603,6 +633,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "away": {
@@ -612,6 +643,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "sessions": [
@@ -639,6 +671,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "away": {
@@ -649,6 +682,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "sessions": [
@@ -681,6 +715,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "away": {
@@ -691,6 +726,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "sessions": [
@@ -722,6 +758,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "away": {
@@ -731,6 +768,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "sessions": [
@@ -759,6 +797,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "away": {
@@ -769,6 +808,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "sessions": [
@@ -796,6 +836,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "away": {
@@ -806,6 +847,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "sessions": [
@@ -833,6 +875,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "away": {
@@ -843,6 +886,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "sessions": [
@@ -870,6 +914,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "away": {
@@ -880,6 +925,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "sessions": [
@@ -912,6 +958,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "away": {
@@ -922,6 +969,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "sessions": [
@@ -949,6 +997,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "away": {
@@ -959,6 +1008,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "sessions": [
@@ -986,6 +1036,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "away": {
@@ -996,6 +1047,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "sessions": [
@@ -1028,6 +1080,7 @@
      "Litouwen"
     ],
     "abbreviation": "LTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png",
     "display": "Litouwen"
    },
    "away": {
@@ -1038,6 +1091,7 @@
      "Azerbeidzjan"
     ],
     "abbreviation": "AZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
     "display": "Azerbeidzjan"
    },
    "sessions": [
@@ -1065,6 +1119,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "away": {
@@ -1076,6 +1131,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "sessions": [
@@ -1111,6 +1167,7 @@
      "Gibraltar"
     ],
     "abbreviation": "GIB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gib.png",
     "display": "Gibraltar"
    },
    "away": {
@@ -1120,6 +1177,7 @@
      "Andorra"
     ],
     "abbreviation": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/and.png",
     "display": "Andorra"
    },
    "sessions": [
@@ -1147,6 +1205,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "away": {
@@ -1156,6 +1215,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "sessions": [
@@ -1188,6 +1248,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "away": {
@@ -1197,6 +1258,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "sessions": [
@@ -1224,6 +1286,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "away": {
@@ -1235,6 +1298,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "sessions": [
@@ -1262,6 +1326,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "away": {
@@ -1271,6 +1336,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "sessions": [
@@ -1303,6 +1369,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "away": {
@@ -1313,6 +1380,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "sessions": [
@@ -1345,6 +1413,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "away": {
@@ -1355,6 +1424,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "sessions": [
@@ -1387,6 +1457,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "away": {
@@ -1396,6 +1467,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "sessions": [
@@ -1423,6 +1495,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "away": {
@@ -1432,6 +1505,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "sessions": [
@@ -1460,6 +1534,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "away": {
@@ -1470,6 +1545,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "sessions": [
@@ -1502,6 +1578,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "away": {
@@ -1514,6 +1591,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "sessions": [
@@ -1542,6 +1620,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "away": {
@@ -1552,6 +1631,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "sessions": [
@@ -1579,6 +1659,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "away": {
@@ -1589,6 +1670,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "sessions": [
@@ -1616,6 +1698,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "away": {
@@ -1626,6 +1709,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "sessions": [
@@ -1657,6 +1741,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "away": {
@@ -1667,6 +1752,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "sessions": [
@@ -1694,6 +1780,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "away": {
@@ -1705,6 +1792,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "sessions": [
@@ -1732,6 +1820,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "away": {
@@ -1742,6 +1831,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "sessions": [
@@ -1769,6 +1859,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "away": {
@@ -1779,6 +1870,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "sessions": [
@@ -1811,6 +1903,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "away": {
@@ -1821,6 +1914,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "sessions": [
@@ -1848,6 +1942,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "away": {
@@ -1858,6 +1953,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "sessions": [
@@ -1885,6 +1981,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "away": {
@@ -1895,6 +1992,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "sessions": [
@@ -1921,6 +2019,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "away": {
@@ -1931,6 +2030,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "sessions": [
@@ -1958,6 +2058,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "away": {
@@ -1968,6 +2069,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "sessions": [
@@ -1995,6 +2097,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "away": {
@@ -2005,6 +2108,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "sessions": [
@@ -2037,6 +2141,7 @@
      "Azerbeidzjan"
     ],
     "abbreviation": "AZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
     "display": "Azerbeidzjan"
    },
    "away": {
@@ -2046,6 +2151,7 @@
      "Liechtenstein"
     ],
     "abbreviation": "LIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lie.png",
     "display": "Liechtenstein"
    },
    "sessions": [
@@ -2074,6 +2180,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "away": {
@@ -2084,6 +2191,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "sessions": [
@@ -2116,6 +2224,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "away": {
@@ -2125,6 +2234,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "sessions": [
@@ -2152,6 +2262,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "away": {
@@ -2161,6 +2272,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "sessions": [
@@ -2193,6 +2305,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "away": {
@@ -2203,6 +2316,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "sessions": [
@@ -2235,6 +2349,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "away": {
@@ -2246,6 +2361,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "sessions": [
@@ -2281,6 +2397,7 @@
      "Malta"
     ],
     "abbreviation": "MLT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
     "display": "Malta"
    },
    "away": {
@@ -2290,6 +2407,7 @@
      "Gibraltar"
     ],
     "abbreviation": "GIB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gib.png",
     "display": "Gibraltar"
    },
    "sessions": [
@@ -2316,6 +2434,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "away": {
@@ -2326,6 +2445,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "sessions": [
@@ -2353,6 +2473,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "away": {
@@ -2363,6 +2484,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "sessions": [
@@ -2389,6 +2511,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "away": {
@@ -2399,6 +2522,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "sessions": [
@@ -2426,6 +2550,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "away": {
@@ -2435,6 +2560,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "sessions": [
@@ -2462,6 +2588,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "away": {
@@ -2472,6 +2599,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "sessions": [
@@ -2499,6 +2627,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "away": {
@@ -2509,6 +2638,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "sessions": [
@@ -2541,6 +2671,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "away": {
@@ -2552,6 +2683,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "sessions": [
@@ -2581,6 +2713,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "away": {
@@ -2591,6 +2724,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "sessions": [
@@ -2618,6 +2752,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "away": {
@@ -2628,6 +2763,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "sessions": [
@@ -2655,6 +2791,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "away": {
@@ -2666,6 +2803,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "sessions": [
@@ -2699,6 +2837,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "away": {
@@ -2709,6 +2848,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "sessions": [
@@ -2735,6 +2875,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "away": {
@@ -2745,6 +2886,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "sessions": [
@@ -2772,6 +2914,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "away": {
@@ -2782,6 +2925,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "sessions": [
@@ -2809,6 +2953,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "away": {
@@ -2819,6 +2964,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "sessions": [
@@ -2851,6 +2997,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "away": {
@@ -2860,6 +3007,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "sessions": [
@@ -2887,6 +3035,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "away": {
@@ -2897,6 +3046,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "sessions": [
@@ -2924,6 +3074,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "away": {
@@ -2934,6 +3085,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "sessions": [
@@ -2961,6 +3113,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "away": {
@@ -2971,6 +3124,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "sessions": [
@@ -2998,6 +3152,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "away": {
@@ -3008,6 +3163,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "sessions": [
@@ -3040,6 +3196,7 @@
      "Azerbeidzjan"
     ],
     "abbreviation": "AZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
     "display": "Azerbeidzjan"
    },
    "away": {
@@ -3050,6 +3207,7 @@
      "Litouwen"
     ],
     "abbreviation": "LTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png",
     "display": "Litouwen"
    },
    "sessions": [
@@ -3076,6 +3234,7 @@
      "Malta"
     ],
     "abbreviation": "MLT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
     "display": "Malta"
    },
    "away": {
@@ -3085,6 +3244,7 @@
      "Andorra"
     ],
     "abbreviation": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/and.png",
     "display": "Andorra"
    },
    "sessions": [
@@ -3111,6 +3271,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "away": {
@@ -3121,6 +3282,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "sessions": [
@@ -3149,6 +3311,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "away": {
@@ -3159,6 +3322,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "sessions": [
@@ -3195,6 +3359,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "away": {
@@ -3205,6 +3370,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "sessions": [
@@ -3238,6 +3404,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "away": {
@@ -3248,6 +3415,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "sessions": [
@@ -3274,6 +3442,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "away": {
@@ -3284,6 +3453,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "sessions": [
@@ -3310,6 +3480,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "away": {
@@ -3320,6 +3491,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "sessions": [
@@ -3351,6 +3523,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "away": {
@@ -3361,6 +3534,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "sessions": [
@@ -3388,6 +3562,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "away": {
@@ -3398,6 +3573,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "sessions": [
@@ -3425,6 +3601,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "away": {
@@ -3435,6 +3612,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "sessions": [
@@ -3466,6 +3644,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "away": {
@@ -3476,6 +3655,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "sessions": [
@@ -3503,6 +3683,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "away": {
@@ -3514,6 +3695,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "sessions": [
@@ -3547,6 +3729,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "away": {
@@ -3557,6 +3740,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "sessions": [
@@ -3586,6 +3770,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "away": {
@@ -3596,6 +3781,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "sessions": [
@@ -3623,6 +3809,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "away": {
@@ -3633,6 +3820,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "sessions": [
@@ -3660,6 +3848,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "away": {
@@ -3671,6 +3860,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "sessions": [
@@ -3698,6 +3888,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "away": {
@@ -3708,6 +3899,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "sessions": [
@@ -3735,6 +3927,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "away": {
@@ -3745,6 +3938,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "sessions": [
@@ -3777,6 +3971,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "away": {
@@ -3786,6 +3981,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "sessions": [
@@ -3813,6 +4009,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "away": {
@@ -3823,6 +4020,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "sessions": [
@@ -3850,6 +4048,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "away": {
@@ -3859,6 +4058,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "sessions": [
@@ -3886,6 +4086,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "away": {
@@ -3896,6 +4097,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "sessions": [
@@ -3923,6 +4125,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "away": {
@@ -3933,6 +4136,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "sessions": [
@@ -3965,6 +4169,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "away": {
@@ -3975,6 +4180,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "sessions": [
@@ -4002,6 +4208,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "away": {
@@ -4012,6 +4219,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "sessions": [
@@ -4040,6 +4248,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "away": {
@@ -4050,6 +4259,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "sessions": [
@@ -4082,6 +4292,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "away": {
@@ -4091,6 +4302,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "sessions": [
@@ -4118,6 +4330,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "away": {
@@ -4127,6 +4340,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "sessions": [
@@ -4154,6 +4368,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "away": {
@@ -4164,6 +4379,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "sessions": [
@@ -4195,6 +4411,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "away": {
@@ -4205,6 +4422,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "sessions": [
@@ -4232,6 +4450,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "away": {
@@ -4242,6 +4461,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "sessions": [
@@ -4274,6 +4494,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "away": {
@@ -4284,6 +4505,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "sessions": [
@@ -4315,6 +4537,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "away": {
@@ -4325,6 +4548,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "sessions": [
@@ -4352,6 +4576,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "away": {
@@ -4362,6 +4587,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "sessions": [
@@ -4388,6 +4614,7 @@
      "Liechtenstein"
     ],
     "abbreviation": "LIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lie.png",
     "display": "Liechtenstein"
    },
    "away": {
@@ -4398,6 +4625,7 @@
      "Azerbeidzjan"
     ],
     "abbreviation": "AZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
     "display": "Azerbeidzjan"
    },
    "sessions": [
@@ -4425,6 +4653,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "away": {
@@ -4435,6 +4664,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "sessions": [
@@ -4461,6 +4691,7 @@
      "Andorra"
     ],
     "abbreviation": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/and.png",
     "display": "Andorra"
    },
    "away": {
@@ -4470,6 +4701,7 @@
      "Gibraltar"
     ],
     "abbreviation": "GIB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gib.png",
     "display": "Gibraltar"
    },
    "sessions": [
@@ -4497,6 +4729,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "away": {
@@ -4507,6 +4740,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "sessions": [
@@ -4534,6 +4768,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "away": {
@@ -4544,6 +4779,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "sessions": [
@@ -4571,6 +4807,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "away": {
@@ -4581,6 +4818,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "sessions": [
@@ -4614,6 +4852,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "away": {
@@ -4624,6 +4863,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "sessions": [
@@ -4660,6 +4900,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "away": {
@@ -4671,6 +4912,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "sessions": [
@@ -4698,6 +4940,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "away": {
@@ -4708,6 +4951,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "sessions": [
@@ -4734,6 +4978,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "away": {
@@ -4744,6 +4989,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "sessions": [
@@ -4771,6 +5017,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "away": {
@@ -4781,6 +5028,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "sessions": [
@@ -4808,6 +5056,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "away": {
@@ -4817,6 +5066,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "sessions": [
@@ -4849,6 +5099,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "away": {
@@ -4861,6 +5112,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "sessions": [
@@ -4887,6 +5139,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "away": {
@@ -4897,6 +5150,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "sessions": [
@@ -4929,6 +5183,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "away": {
@@ -4939,6 +5194,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "sessions": [
@@ -4967,6 +5223,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "away": {
@@ -4977,6 +5234,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "sessions": [
@@ -5004,6 +5262,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "away": {
@@ -5015,6 +5274,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "sessions": [
@@ -5047,6 +5307,7 @@
      "Letland"
     ],
     "abbreviation": "LVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png",
     "display": "Letland"
    },
    "away": {
@@ -5057,6 +5318,7 @@
      "Armenië"
     ],
     "abbreviation": "ARM",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png",
     "display": "Armenië"
    },
    "sessions": [
@@ -5083,6 +5345,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "away": {
@@ -5092,6 +5355,7 @@
      "Montenegro"
     ],
     "abbreviation": "MNE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png",
     "display": "Montenegro"
    },
    "sessions": [
@@ -5119,6 +5383,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "away": {
@@ -5129,6 +5394,7 @@
      "Albanië"
     ],
     "abbreviation": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png",
     "display": "Albanië"
    },
    "sessions": [
@@ -5155,6 +5421,7 @@
      "Finland"
     ],
     "abbreviation": "FIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
     "display": "Finland"
    },
    "away": {
@@ -5164,6 +5431,7 @@
      "San Marino"
     ],
     "abbreviation": "SMR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png",
     "display": "San Marino"
    },
    "sessions": [
@@ -5191,6 +5459,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "away": {
@@ -5201,6 +5470,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "sessions": [
@@ -5233,6 +5503,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "away": {
@@ -5243,6 +5514,7 @@
      "Italy"
     ],
     "abbreviation": "ITA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
     "display": "Italië"
    },
    "sessions": [
@@ -5275,6 +5547,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "away": {
@@ -5286,6 +5559,7 @@
      "Türkiye"
     ],
     "abbreviation": "TUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
     "display": "Turkije"
    },
    "sessions": [
@@ -5318,6 +5592,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "away": {
@@ -5328,6 +5603,7 @@
      "Tsjechië"
     ],
     "abbreviation": "CZE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
     "display": "Tsjechië"
    },
    "sessions": [
@@ -5356,6 +5632,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "away": {
@@ -5366,6 +5643,7 @@
      "Moldova"
     ],
     "abbreviation": "MDA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
     "display": "Moldavië"
    },
    "sessions": [
@@ -5393,6 +5671,7 @@
      "Kazakhstan"
     ],
     "abbreviation": "KAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png",
     "display": "Kazachstan"
    },
    "away": {
@@ -5403,6 +5682,7 @@
      "Slowakije"
     ],
     "abbreviation": "SVK",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png",
     "display": "Slowakije"
    },
    "sessions": [
@@ -5430,6 +5710,7 @@
      "Iceland"
     ],
     "abbreviation": "ISL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png",
     "display": "IJsland"
    },
    "away": {
@@ -5440,6 +5721,7 @@
      "Luxemburg"
     ],
     "abbreviation": "LUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
     "display": "Luxemburg"
    },
    "sessions": [
@@ -5467,6 +5749,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "away": {
@@ -5477,6 +5760,7 @@
      "Bulgarije"
     ],
     "abbreviation": "BUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png",
     "display": "Bulgarije"
    },
    "sessions": [
@@ -5504,6 +5788,7 @@
      "Litouwen"
     ],
     "abbreviation": "LTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png",
     "display": "Litouwen"
    },
    "away": {
@@ -5513,6 +5798,7 @@
      "Liechtenstein"
     ],
     "abbreviation": "LIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lie.png",
     "display": "Liechtenstein"
    },
    "sessions": [
@@ -5539,6 +5825,7 @@
      "Gibraltar"
     ],
     "abbreviation": "GIB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gib.png",
     "display": "Gibraltar"
    },
    "away": {
@@ -5548,6 +5835,7 @@
      "Malta"
     ],
     "abbreviation": "MLT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
     "display": "Malta"
    },
    "sessions": [
@@ -5575,6 +5863,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "away": {
@@ -5586,6 +5875,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "sessions": [
@@ -5622,6 +5912,7 @@
      "Zwitserland"
     ],
     "abbreviation": "SUI",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
     "display": "Zwitserland"
    },
    "away": {
@@ -5632,6 +5923,7 @@
      "Scotland"
     ],
     "abbreviation": "SCO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
     "display": "Schotland"
    },
    "sessions": [
@@ -5659,6 +5951,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "away": {
@@ -5669,6 +5962,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "sessions": [
@@ -5696,6 +5990,7 @@
      "Griekenland"
     ],
     "abbreviation": "GRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
     "display": "Griekenland"
    },
    "away": {
@@ -5706,6 +6001,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "sessions": [
@@ -5737,6 +6033,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "away": {
@@ -5746,6 +6043,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "sessions": [
@@ -5778,6 +6076,7 @@
      "Ukraine"
     ],
     "abbreviation": "UKR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
     "display": "Oekraïne"
    },
    "away": {
@@ -5788,6 +6087,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "sessions": [
@@ -5815,6 +6115,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "away": {
@@ -5826,6 +6127,7 @@
      "Northern Ireland"
     ],
     "abbreviation": "NIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
     "display": "Noord-Ierland"
    },
    "sessions": [
@@ -5854,6 +6156,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "away": {
@@ -5863,6 +6166,7 @@
      "Kosovo"
     ],
     "abbreviation": "KOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kosovo.png",
     "display": "Kosovo"
    },
    "sessions": [
@@ -5890,6 +6194,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "away": {
@@ -5900,6 +6205,7 @@
      "Oostenrijk"
     ],
     "abbreviation": "AUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
     "display": "Oostenrijk"
    },
    "sessions": [
@@ -5927,6 +6233,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "away": {
@@ -5937,6 +6244,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "sessions": [
@@ -5969,6 +6277,7 @@
      "Polen"
     ],
     "abbreviation": "POL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
     "display": "Polen"
    },
    "away": {
@@ -5979,6 +6288,7 @@
      "Zweden"
     ],
     "abbreviation": "SWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
     "display": "Zweden"
    },
    "sessions": [
@@ -6008,6 +6318,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "away": {
@@ -6018,6 +6329,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "sessions": [
@@ -6044,6 +6356,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "away": {
@@ -6054,6 +6367,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "sessions": [
@@ -6083,6 +6397,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "away": {
@@ -6093,6 +6408,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "sessions": [
@@ -6120,6 +6436,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "away": {
@@ -6130,6 +6447,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "sessions": [
@@ -6157,6 +6475,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "away": {
@@ -6167,6 +6486,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "sessions": [
@@ -6194,6 +6514,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "away": {
@@ -6204,6 +6525,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "sessions": [
@@ -6231,6 +6553,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "away": {
@@ -6241,6 +6564,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "sessions": [
@@ -6269,6 +6593,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "away": {
@@ -6279,6 +6604,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "sessions": [
@@ -6306,6 +6632,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "away": {
@@ -6316,6 +6643,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "sessions": [
@@ -6343,6 +6671,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "away": {
@@ -6353,6 +6682,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "sessions": [
@@ -6380,6 +6710,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "away": {
@@ -6389,6 +6720,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "sessions": [
@@ -6417,6 +6749,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "away": {
@@ -6427,6 +6760,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "sessions": [
@@ -6455,6 +6789,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "away": {
@@ -6464,6 +6799,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "sessions": [
@@ -6491,6 +6827,7 @@
      "North Macedonia"
     ],
     "abbreviation": "MKD",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png",
     "display": "Noord-Macedonië"
    },
    "away": {
@@ -6500,6 +6837,7 @@
      "Cyprus"
     ],
     "abbreviation": "CYP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
     "display": "Cyprus"
    },
    "sessions": [
@@ -6527,6 +6865,7 @@
      "Servië"
     ],
     "abbreviation": "SRB",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png",
     "display": "Servië"
    },
    "away": {
@@ -6537,6 +6876,7 @@
      "Hungary"
     ],
     "abbreviation": "HUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
     "display": "Hongarije"
    },
    "sessions": [
@@ -6564,6 +6904,7 @@
      "Israël"
     ],
     "abbreviation": "ISR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
     "display": "Israël"
    },
    "away": {
@@ -6574,6 +6915,7 @@
      "Wit-Rusland"
     ],
     "abbreviation": "BLR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png",
     "display": "Wit-Rusland"
    },
    "sessions": [
@@ -6601,6 +6943,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "away": {
@@ -6611,6 +6954,7 @@
      "België"
     ],
     "abbreviation": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "sessions": [
@@ -6638,6 +6982,7 @@
      "Denmark"
     ],
     "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
     "display": "Denemarken"
    },
    "away": {
@@ -6650,6 +6995,7 @@
      "Bosnië-Herzegovina"
     ],
     "abbreviation": "BIH",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
     "display": "Bosnië-Herzegovina"
    },
    "sessions": [
@@ -6677,6 +7023,7 @@
      "Frankrijk"
     ],
     "abbreviation": "FRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
     "display": "Frankrijk"
    },
    "away": {
@@ -6687,6 +7034,7 @@
      "Spanje"
     ],
     "abbreviation": "ESP",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
     "display": "Spanje"
    },
    "sessions": [
@@ -6714,6 +7062,7 @@
      "Georgië"
     ],
     "abbreviation": "GEO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
     "display": "Georgië"
    },
    "away": {
@@ -6725,6 +7074,7 @@
      "Faroe Islands"
     ],
     "abbreviation": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png",
     "display": "Faeröer"
    },
    "sessions": [
@@ -6751,6 +7101,7 @@
      "Wales"
     ],
     "abbreviation": "WAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
     "display": "Wales"
    },
    "away": {
@@ -6761,6 +7112,7 @@
      "Slovenië"
     ],
     "abbreviation": "SVN",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png",
     "display": "Slovenië"
    },
    "sessions": [
@@ -6788,6 +7140,7 @@
      "Kroatië"
     ],
     "abbreviation": "CRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
     "display": "Kroatië"
    },
    "away": {
@@ -6799,6 +7152,7 @@
      "Republic of Ireland"
     ],
     "abbreviation": "IRL",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
     "display": "Ierland"
    },
    "sessions": [
@@ -6826,6 +7180,7 @@
      "England"
     ],
     "abbreviation": "ENG",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
     "display": "Engeland"
    },
    "away": {
@@ -6836,6 +7191,7 @@
      "Norway"
     ],
     "abbreviation": "NOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
     "display": "Noorwegen"
    },
    "sessions": [
@@ -6863,6 +7219,7 @@
      "Romania"
     ],
     "abbreviation": "ROU",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png",
     "display": "Roemenië"
    },
    "away": {
@@ -6873,6 +7230,7 @@
      "Estonia"
     ],
     "abbreviation": "EST",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png",
     "display": "Estland"
    },
    "sessions": [
@@ -6899,6 +7257,7 @@
      "Portugal"
     ],
     "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
     "display": "Portugal"
    },
    "away": {
@@ -6910,6 +7269,7 @@
      "Oranje"
     ],
     "abbreviation": "NED",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
     "display": "Nederland"
    },
    "sessions": [

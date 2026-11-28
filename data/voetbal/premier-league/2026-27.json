@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-11-28T20:27:00Z",
+ "updated": "2026-11-28T20:38:10Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -19,6 +19,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -29,6 +30,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -61,6 +63,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -72,6 +75,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -99,6 +103,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -109,6 +114,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -136,6 +142,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -145,6 +152,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -171,6 +179,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -181,6 +190,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -207,6 +217,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -217,6 +228,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -249,6 +261,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -258,6 +271,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -285,6 +299,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -295,6 +310,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -327,6 +343,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -336,6 +353,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -367,6 +385,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -376,6 +395,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -408,6 +428,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -418,6 +439,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -449,6 +471,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -459,6 +482,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -486,6 +510,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -495,6 +520,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -522,6 +548,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -532,6 +559,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -559,6 +587,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -569,6 +598,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -600,6 +630,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -609,6 +640,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -636,6 +668,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -645,6 +678,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -671,6 +705,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -681,6 +716,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -714,6 +750,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -724,6 +761,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -755,6 +793,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -764,6 +803,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -796,6 +836,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -805,6 +846,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -837,6 +879,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -847,6 +890,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -874,6 +918,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -884,6 +929,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -916,6 +962,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -926,6 +973,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -957,6 +1005,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -967,6 +1016,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -994,6 +1044,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -1004,6 +1055,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -1030,6 +1082,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -1039,6 +1092,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -1066,6 +1120,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -1075,6 +1130,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -1101,6 +1157,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -1112,6 +1169,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -1143,6 +1201,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -1152,6 +1211,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -1183,6 +1243,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -1192,6 +1253,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -1224,6 +1286,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -1234,6 +1297,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -1260,6 +1324,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -1270,6 +1335,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -1301,6 +1367,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -1311,6 +1378,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -1338,6 +1406,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -1347,6 +1416,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -1374,6 +1444,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -1383,6 +1454,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -1414,6 +1486,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -1423,6 +1496,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -1450,6 +1524,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -1460,6 +1535,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -1488,6 +1564,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -1498,6 +1575,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -1530,6 +1608,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -1540,6 +1619,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -1571,6 +1651,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -1580,6 +1661,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -1612,6 +1694,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -1621,6 +1704,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -1647,6 +1731,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -1657,6 +1742,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -1684,6 +1770,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -1694,6 +1781,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -1721,6 +1809,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -1730,6 +1819,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -1762,6 +1852,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -1772,6 +1863,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -1799,6 +1891,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -1808,6 +1901,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -1840,6 +1934,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -1850,6 +1945,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -1877,6 +1973,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -1886,6 +1983,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -1917,6 +2015,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -1928,6 +2027,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -1959,6 +2059,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -1969,6 +2070,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -1995,6 +2097,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -2005,6 +2108,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -2031,6 +2135,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -2041,6 +2146,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -2072,6 +2178,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -2081,6 +2188,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -2113,6 +2221,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -2122,6 +2231,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -2150,6 +2260,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -2160,6 +2271,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -2192,6 +2304,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -2201,6 +2314,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -2228,6 +2342,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -2238,6 +2353,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -2264,6 +2380,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -2274,6 +2391,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -2306,6 +2424,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -2316,6 +2435,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -2347,6 +2467,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -2356,6 +2477,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -2382,6 +2504,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -2392,6 +2515,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -2419,6 +2543,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -2429,6 +2554,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -2460,6 +2586,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -2469,6 +2596,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -2501,6 +2629,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -2510,6 +2639,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -2537,6 +2667,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -2548,6 +2679,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -2580,6 +2712,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -2590,6 +2723,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -2617,6 +2751,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -2626,6 +2761,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -2653,6 +2789,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -2662,6 +2799,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -2694,6 +2832,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -2704,6 +2843,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -2736,6 +2876,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -2746,6 +2887,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -2772,6 +2914,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -2782,6 +2925,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -2808,6 +2952,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -2817,6 +2962,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -2849,6 +2995,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -2858,6 +3005,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -2884,6 +3032,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -2894,6 +3043,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -2925,6 +3075,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -2935,6 +3086,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -2967,6 +3119,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -2976,6 +3129,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -3004,6 +3158,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -3014,6 +3169,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -3046,6 +3202,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -3056,6 +3213,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -3082,6 +3240,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -3092,6 +3251,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -3118,6 +3278,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -3129,6 +3290,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -3156,6 +3318,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -3166,6 +3329,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -3193,6 +3357,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -3203,6 +3368,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -3235,6 +3401,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -3244,6 +3411,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -3270,6 +3438,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -3280,6 +3449,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -3307,6 +3477,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -3317,6 +3488,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -3344,6 +3516,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -3354,6 +3527,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -3385,6 +3559,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -3394,6 +3569,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -3425,6 +3601,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -3434,6 +3611,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -3466,6 +3644,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -3475,6 +3654,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -3506,6 +3686,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -3516,6 +3697,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -3543,6 +3725,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -3553,6 +3736,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -3579,6 +3763,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -3589,6 +3774,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -3620,6 +3806,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -3630,6 +3817,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -3657,6 +3845,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -3667,6 +3856,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -3699,6 +3889,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -3709,6 +3900,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -3735,6 +3927,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -3744,6 +3937,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -3776,6 +3970,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -3785,6 +3980,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -3817,6 +4013,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -3826,6 +4023,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -3854,6 +4052,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -3863,6 +4062,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -3895,6 +4095,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -3904,6 +4105,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -3931,6 +4133,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -3941,6 +4144,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -3972,6 +4176,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -3981,6 +4186,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -4008,6 +4214,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -4018,6 +4225,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -4044,6 +4252,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -4054,6 +4263,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -4086,6 +4296,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -4096,6 +4307,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -4123,6 +4335,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -4132,6 +4345,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -4164,6 +4378,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -4174,6 +4389,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -4200,6 +4416,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -4211,6 +4428,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -4242,6 +4460,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -4251,6 +4470,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -4278,6 +4498,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -4287,6 +4508,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -4320,6 +4542,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -4329,6 +4552,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -4361,6 +4585,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -4371,6 +4596,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -4398,6 +4624,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -4407,6 +4634,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -4433,6 +4661,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -4442,6 +4671,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -4468,6 +4698,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -4478,6 +4709,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -4504,6 +4736,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -4514,6 +4747,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -4541,6 +4775,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -4551,6 +4786,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -4578,6 +4814,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -4588,6 +4825,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -4614,6 +4852,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -4624,6 +4863,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -4651,6 +4891,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -4661,6 +4902,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -4688,6 +4930,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -4698,6 +4941,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -4724,6 +4968,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -4733,6 +4978,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -4760,6 +5006,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -4770,6 +5017,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -4796,6 +5044,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -4806,6 +5055,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -4832,6 +5082,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -4841,6 +5092,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -4867,6 +5119,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -4876,6 +5129,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -4903,6 +5157,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -4914,6 +5169,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -4941,6 +5197,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -4951,6 +5208,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -4978,6 +5236,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -4987,6 +5246,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -5013,6 +5273,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -5022,6 +5283,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -5050,6 +5312,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -5060,6 +5323,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -5087,6 +5351,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -5097,6 +5362,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -5123,6 +5389,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -5133,6 +5400,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -5160,6 +5428,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -5170,6 +5439,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -5197,6 +5467,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -5207,6 +5478,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -5233,6 +5505,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -5243,6 +5516,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -5270,6 +5544,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -5279,6 +5554,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -5305,6 +5581,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -5314,6 +5591,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -5341,6 +5619,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -5350,6 +5629,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -5376,6 +5656,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -5386,6 +5667,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -5413,6 +5695,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -5423,6 +5706,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -5449,6 +5733,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -5458,6 +5743,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -5485,6 +5771,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -5494,6 +5781,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -5520,6 +5808,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -5530,6 +5819,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -5557,6 +5847,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -5566,6 +5857,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -5592,6 +5884,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -5602,6 +5895,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -5629,6 +5923,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -5638,6 +5933,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -5665,6 +5961,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -5676,6 +5973,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -5703,6 +6001,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -5713,6 +6012,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -5739,6 +6039,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -5749,6 +6050,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -5776,6 +6078,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -5786,6 +6089,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -5813,6 +6117,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -5823,6 +6128,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -5850,6 +6156,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -5859,6 +6166,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -5885,6 +6193,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -5895,6 +6204,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -5921,6 +6231,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -5931,6 +6242,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -5958,6 +6270,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -5968,6 +6281,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -5995,6 +6309,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -6004,6 +6319,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -6030,6 +6346,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -6041,6 +6358,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -6067,6 +6385,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -6076,6 +6395,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -6102,6 +6422,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -6112,6 +6433,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -6139,6 +6461,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -6149,6 +6472,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -6175,6 +6499,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -6185,6 +6510,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -6212,6 +6538,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -6221,6 +6548,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -6247,6 +6575,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -6256,6 +6585,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -6283,6 +6613,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -6292,6 +6623,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -6319,6 +6651,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -6329,6 +6662,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -6356,6 +6690,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -6365,6 +6700,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -6393,6 +6729,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -6403,6 +6740,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -6430,6 +6768,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -6439,6 +6778,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -6466,6 +6806,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -6476,6 +6817,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -6503,6 +6845,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -6513,6 +6856,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -6539,6 +6883,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -6549,6 +6894,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -6576,6 +6922,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -6585,6 +6932,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -6612,6 +6960,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -6622,6 +6971,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -6650,6 +7000,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -6659,6 +7010,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -6685,6 +7037,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -6694,6 +7047,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -6721,6 +7075,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -6731,6 +7086,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -6758,6 +7114,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -6767,6 +7124,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -6793,6 +7151,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -6802,6 +7161,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -6829,6 +7189,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -6838,6 +7199,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -6865,6 +7227,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -6876,6 +7239,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -6902,6 +7266,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -6912,6 +7277,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -6939,6 +7305,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -6948,6 +7315,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -6974,6 +7342,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -6984,6 +7353,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -7010,6 +7380,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -7020,6 +7391,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -7046,6 +7418,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -7056,6 +7429,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -7083,6 +7457,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -7092,6 +7467,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -7118,6 +7494,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -7128,6 +7505,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -7155,6 +7533,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -7165,6 +7544,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -7192,6 +7572,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -7202,6 +7583,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -7228,6 +7610,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -7237,6 +7620,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -7264,6 +7648,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -7274,6 +7659,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -7300,6 +7686,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -7309,6 +7696,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -7335,6 +7723,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -7344,6 +7733,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -7371,6 +7761,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -7381,6 +7772,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -7407,6 +7799,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -7417,6 +7810,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -7444,6 +7838,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -7453,6 +7848,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -7480,6 +7876,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -7490,6 +7887,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -7518,6 +7916,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -7528,6 +7927,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -7555,6 +7955,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -7564,6 +7965,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -7591,6 +7993,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -7600,6 +8003,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -7627,6 +8031,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -7637,6 +8042,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -7664,6 +8070,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -7673,6 +8080,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -7699,6 +8107,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -7709,6 +8118,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -7735,6 +8145,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -7744,6 +8155,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -7770,6 +8182,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -7781,6 +8194,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -7808,6 +8222,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -7818,6 +8233,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -7845,6 +8261,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -7855,6 +8272,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -7881,6 +8299,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -7891,6 +8310,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -7917,6 +8337,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -7926,6 +8347,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -7953,6 +8375,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -7963,6 +8386,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -7989,6 +8413,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -7999,6 +8424,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -8026,6 +8452,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -8036,6 +8463,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -8063,6 +8491,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -8073,6 +8502,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -8099,6 +8529,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -8109,6 +8540,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -8135,6 +8567,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -8144,6 +8577,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -8171,6 +8605,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -8181,6 +8616,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -8209,6 +8645,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -8218,6 +8655,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -8245,6 +8683,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -8254,6 +8693,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -8280,6 +8720,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -8289,6 +8730,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -8316,6 +8758,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -8326,6 +8769,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -8352,6 +8796,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -8362,6 +8807,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -8388,6 +8834,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -8398,6 +8845,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -8425,6 +8873,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -8434,6 +8883,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -8461,6 +8911,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -8471,6 +8922,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -8498,6 +8950,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -8508,6 +8961,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -8535,6 +8989,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -8544,6 +8999,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -8571,6 +9027,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -8580,6 +9037,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -8606,6 +9064,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -8617,6 +9076,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -8643,6 +9103,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -8652,6 +9113,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -8679,6 +9141,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -8689,6 +9152,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -8716,6 +9180,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -8726,6 +9191,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -8752,6 +9218,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -8761,6 +9228,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -8788,6 +9256,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -8797,6 +9266,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -8825,6 +9295,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -8834,6 +9305,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -8861,6 +9333,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -8871,6 +9344,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -8897,6 +9371,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -8907,6 +9382,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -8933,6 +9409,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -8943,6 +9420,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -8970,6 +9448,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -8980,6 +9459,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -9007,6 +9487,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -9016,6 +9497,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -9042,6 +9524,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -9052,6 +9535,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -9079,6 +9563,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -9088,6 +9573,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -9115,6 +9601,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -9125,6 +9612,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -9152,6 +9640,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -9161,6 +9650,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -9189,6 +9679,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -9199,6 +9690,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -9226,6 +9718,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -9235,6 +9728,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -9261,6 +9755,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -9271,6 +9766,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -9298,6 +9794,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -9307,6 +9804,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -9333,6 +9831,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -9343,6 +9842,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -9369,6 +9869,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -9378,6 +9879,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -9404,6 +9906,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -9414,6 +9917,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -9440,6 +9944,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -9450,6 +9955,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -9476,6 +9982,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -9485,6 +9992,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -9512,6 +10020,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -9523,6 +10032,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -9550,6 +10060,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -9560,6 +10071,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -9587,6 +10099,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -9596,6 +10109,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -9623,6 +10137,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -9633,6 +10148,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -9659,6 +10175,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -9669,6 +10186,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -9696,6 +10214,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -9706,6 +10225,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -9734,6 +10254,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -9743,6 +10264,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -9770,6 +10292,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -9780,6 +10303,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -9806,6 +10330,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -9816,6 +10341,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -9842,6 +10368,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -9852,6 +10379,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -9879,6 +10407,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -9888,6 +10417,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -9915,6 +10445,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -9924,6 +10455,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -9951,6 +10483,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -9960,6 +10493,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -9987,6 +10521,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -9997,6 +10532,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -10024,6 +10560,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -10034,6 +10571,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -10060,6 +10598,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -10069,6 +10608,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -10096,6 +10636,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -10106,6 +10647,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -10133,6 +10675,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -10142,6 +10685,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -10168,6 +10712,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -10178,6 +10723,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -10204,6 +10750,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -10215,6 +10762,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -10242,6 +10790,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -10252,6 +10801,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -10279,6 +10829,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -10288,6 +10839,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -10314,6 +10866,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -10323,6 +10876,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -10349,6 +10903,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -10359,6 +10914,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -10385,6 +10941,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -10395,6 +10952,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -10422,6 +10980,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -10432,6 +10991,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -10458,6 +11018,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -10468,6 +11029,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -10495,6 +11057,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -10504,6 +11067,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -10531,6 +11095,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -10541,6 +11106,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -10567,6 +11133,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -10576,6 +11143,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -10603,6 +11171,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -10613,6 +11182,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -10639,6 +11209,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -10648,6 +11219,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -10676,6 +11248,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -10685,6 +11258,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -10712,6 +11286,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -10722,6 +11297,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -10748,6 +11324,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -10758,6 +11335,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -10785,6 +11363,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -10795,6 +11374,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -10822,6 +11402,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -10831,6 +11412,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -10858,6 +11440,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -10868,6 +11451,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -10895,6 +11479,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -10906,6 +11491,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -10933,6 +11519,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -10943,6 +11530,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -10970,6 +11558,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -10979,6 +11568,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -11005,6 +11595,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -11014,6 +11605,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -11040,6 +11632,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -11050,6 +11643,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -11077,6 +11671,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -11087,6 +11682,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -11113,6 +11709,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -11123,6 +11720,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -11149,6 +11747,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -11158,6 +11757,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -11184,6 +11784,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -11194,6 +11795,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -11221,6 +11823,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -11231,6 +11834,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -11258,6 +11862,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -11267,6 +11872,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -11295,6 +11901,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -11305,6 +11912,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -11331,6 +11939,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -11341,6 +11950,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -11368,6 +11978,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -11377,6 +11988,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -11404,6 +12016,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -11413,6 +12026,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -11439,6 +12053,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -11448,6 +12063,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -11474,6 +12090,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -11484,6 +12101,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -11511,6 +12129,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -11521,6 +12140,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -11548,6 +12168,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -11557,6 +12178,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -11584,6 +12206,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -11594,6 +12217,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -11621,6 +12245,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -11631,6 +12256,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -11657,6 +12283,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -11667,6 +12294,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -11694,6 +12322,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -11703,6 +12332,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -11729,6 +12359,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -11738,6 +12369,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -11765,6 +12397,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -11775,6 +12408,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -11802,6 +12436,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -11813,6 +12448,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -11839,6 +12475,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -11848,6 +12485,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -11874,6 +12512,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -11884,6 +12523,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -11911,6 +12551,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -11921,6 +12562,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -11947,6 +12589,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -11956,6 +12599,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -11982,6 +12626,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -11992,6 +12637,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -12019,6 +12665,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -12028,6 +12675,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -12055,6 +12703,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -12064,6 +12713,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -12091,6 +12741,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -12101,6 +12752,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -12129,6 +12781,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -12139,6 +12792,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -12166,6 +12820,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -12175,6 +12830,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -12201,6 +12857,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -12211,6 +12868,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -12237,6 +12895,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -12247,6 +12906,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -12273,6 +12933,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -12283,6 +12944,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -12309,6 +12971,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -12318,6 +12981,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -12345,6 +13009,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -12356,6 +13021,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -12382,6 +13048,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -12392,6 +13059,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -12419,6 +13087,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -12428,6 +13097,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -12455,6 +13125,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -12465,6 +13136,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -12492,6 +13164,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -12502,6 +13175,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -12528,6 +13202,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -12537,6 +13212,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -12564,6 +13240,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -12573,6 +13250,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -12600,6 +13278,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -12610,6 +13289,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -12637,6 +13317,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -12646,6 +13327,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -12673,6 +13355,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -12683,6 +13366,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -12710,6 +13394,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -12719,6 +13404,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -12745,6 +13431,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -12755,6 +13442,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -12781,6 +13469,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -12791,6 +13480,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -12818,6 +13508,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -12827,6 +13518,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -12854,6 +13546,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -12865,6 +13558,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -12892,6 +13586,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -12902,6 +13597,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -12929,6 +13625,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -12938,6 +13635,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -12964,6 +13662,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -12973,6 +13672,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -12999,6 +13699,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -13008,6 +13709,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -13035,6 +13737,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -13045,6 +13748,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -13071,6 +13775,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -13081,6 +13786,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -13107,6 +13813,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -13117,6 +13824,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -13145,6 +13853,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -13155,6 +13864,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -13182,6 +13892,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -13192,6 +13903,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -13219,6 +13931,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -13228,6 +13941,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -13255,6 +13969,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -13265,6 +13980,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [
@@ -13291,6 +14007,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -13300,6 +14017,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -13326,6 +14044,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -13336,6 +14055,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -13363,6 +14083,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "away": {
@@ -13373,6 +14094,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "sessions": [
@@ -13400,6 +14122,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "away": {
@@ -13409,6 +14132,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "sessions": [
@@ -13436,6 +14160,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "away": {
@@ -13447,6 +14172,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "sessions": [
@@ -13474,6 +14200,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "away": {
@@ -13484,6 +14211,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "sessions": [
@@ -13511,6 +14239,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "away": {
@@ -13520,6 +14249,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "sessions": [
@@ -13547,6 +14277,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "away": {
@@ -13556,6 +14287,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "sessions": [
@@ -13582,6 +14314,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "away": {
@@ -13592,6 +14325,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "sessions": [
@@ -13618,6 +14352,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "away": {
@@ -13627,6 +14362,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "sessions": [
@@ -13653,6 +14389,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "away": {
@@ -13663,6 +14400,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "sessions": [
@@ -13690,6 +14428,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "away": {
@@ -13699,6 +14438,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "sessions": [
@@ -13725,6 +14465,7 @@
      "Sunderland"
     ],
     "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
    },
    "away": {
@@ -13735,6 +14476,7 @@
      "Manchester City"
     ],
     "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "display": "Manchester City"
    },
    "sessions": [
@@ -13762,6 +14504,7 @@
      "Coventry City"
     ],
     "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
     "display": "Coventry City"
    },
    "away": {
@@ -13772,6 +14515,7 @@
      "Nottm Forest"
     ],
     "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "display": "Nottingham Forest"
    },
    "sessions": [
@@ -13798,6 +14542,7 @@
      "Arsenal"
     ],
     "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "display": "Arsenal"
    },
    "away": {
@@ -13808,6 +14553,7 @@
      "Brighton & Hove Albion"
     ],
     "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
     "display": "Brighton"
    },
    "sessions": [
@@ -13836,6 +14582,7 @@
      "Manchester United"
     ],
     "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
    "away": {
@@ -13845,6 +14592,7 @@
      "Fulham"
     ],
     "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "display": "Fulham"
    },
    "sessions": [
@@ -13871,6 +14619,7 @@
      "Liverpool"
     ],
     "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "display": "Liverpool"
    },
    "away": {
@@ -13881,6 +14630,7 @@
      "Bournemouth"
     ],
     "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "display": "AFC Bournemouth"
    },
    "sessions": [
@@ -13908,6 +14658,7 @@
      "Ipswich Town"
     ],
     "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
     "display": "Ipswich Town"
    },
    "away": {
@@ -13917,6 +14668,7 @@
      "Everton"
     ],
     "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
    },
    "sessions": [
@@ -13944,6 +14696,7 @@
      "Hull City"
     ],
     "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
     "display": "Hull City"
    },
    "away": {
@@ -13954,6 +14707,7 @@
      "Newcastle United"
     ],
     "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "display": "Newcastle United"
    },
    "sessions": [
@@ -13981,6 +14735,7 @@
      "Crystal Palace"
     ],
     "abbreviation": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "display": "Crystal Palace"
    },
    "away": {
@@ -13991,6 +14746,7 @@
      "Leeds United"
     ],
     "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "display": "Leeds United"
    },
    "sessions": [
@@ -14017,6 +14773,7 @@
      "Chelsea"
     ],
     "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "display": "Chelsea"
    },
    "away": {
@@ -14026,6 +14783,7 @@
      "Brentford"
     ],
     "abbreviation": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
    },
    "sessions": [
@@ -14052,6 +14810,7 @@
      "Aston Villa"
     ],
     "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
    },
    "away": {
@@ -14062,6 +14821,7 @@
      "Tottenham Hotspur"
     ],
     "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "display": "Tottenham Hotspur"
    },
    "sessions": [

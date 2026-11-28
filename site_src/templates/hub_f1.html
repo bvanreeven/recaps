@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import weekend_card %}
+{% from "macros.html" import weekend_card with context %}
 {% macro season_links(entry) %}
 {% if entry.seasons|length > 1 %}
 <nav class="seasons">
@@ -34,10 +34,11 @@
   <div class="tiles">
     {% for event in entry.events %}
     {% set race = event.sessions|selectattr("id", "equalto", "race")|first %}
-    <a class="tile{% if race and race.videos %} available{% endif %}" href="{{ root }}{{ entry.url }}#ronde-{{ event.round }}" data-end="{{ event.end }}" data-race-videos="{{ race.videos|map(attribute='id')|join(' ') if race else '' }}">
-      <span class="round">{{ event.round }}</span>
+    {% set flag_path = event.country_code|flag %}
+    <a class="tile{% if race and race.videos %} available{% endif %}"{% if flag_path %} style="--flag: url('{{ root }}{{ flag_path }}')"{% endif %} href="{{ root }}{{ entry.url }}#ronde-{{ event.round }}" data-end="{{ event.end }}" data-race-videos="{{ race.videos|map(attribute='id')|join(' ') if race else '' }}">
+      <span class="round">Ronde {{ event.round }}</span>
       <span class="name">{{ event.name|replace("GP van ", "") }}</span>
-      <span class="date">{{ event.start|short_date }} – {{ event.end|short_date }}</span>
+      <span class="date">{{ event.start|date_range(event.end) }}</span>
     </a>
     {% endfor %}
   </div>
