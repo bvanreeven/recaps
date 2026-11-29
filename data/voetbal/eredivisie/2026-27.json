@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-11-28T20:38:10Z",
+ "updated": "2026-11-29T02:04:36Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5624,7 +5624,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:3736",
     "provider_name": "SC Cambuur",
