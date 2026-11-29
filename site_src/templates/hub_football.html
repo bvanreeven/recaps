@@ -24,7 +24,7 @@
     </dl>
     {% if tile.size == "large" and latest %}
     <div class="league-rows" data-limit="4">
-      {% for event in latest|reverse %}{{ hub_row(tile, event, event.start|short_date) }}{% endfor %}
+      {% for event in latest|reverse %}{{ hub_row(tile, event) }}{% endfor %}
     </div>
     {% endif %}
   </article>

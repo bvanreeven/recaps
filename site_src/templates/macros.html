@@ -61,9 +61,9 @@
 </article>
 {% endmacro %}
 
-{% macro hub_row(entry, event, when) %}
+{% macro hub_row(entry, event) %}
 <div class="match hub-row">
-  <time datetime="{{ event.start }}">{{ when }}</time>
+  <time datetime="{{ event.start }}"><span class="hub-date">{{ event.start|short_date }}</span> <span class="hub-time">{{ event.start|local_time }}</span></time>
   <span class="teams">
     {% if event.stage and event.stage != entry.main_stage %}<small class="comp">{{ event.stage }}</small>{% endif %}
     {{ team_name(event.home, "home") }}<span class="dash">–</span>{{ team_name(event.away, "away") }}

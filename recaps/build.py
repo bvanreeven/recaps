@@ -6,6 +6,7 @@ from datetime import timedelta
 from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 
 from .common import OUTPUT_DIR, SITE_SRC, format_time, load_json, load_yaml, now_utc, parse_time
 from .logos import FLAG_DIR, TEAM_DIR, flag_file, team_file
@@ -13,6 +14,7 @@ from .update import season_path
 
 DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
 MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"]
+SHORT_MONTHS = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"]
 SEASON_LEAD_DAYS = 60
 ROUND_SPAN_DAYS = 4
 NEXT_STARTS = 40
@@ -68,23 +70,23 @@ class Builder:
 
     def short_date(self, value: str) -> str:
         dt = parse_time(value).astimezone(self.tz)
-        return f"{dt.day} {MONTHS[dt.month - 1][:3]}"
+        return f"{dt.day} {SHORT_MONTHS[dt.month - 1]}"
 
-    def long_date(self, value: str) -> str:
+    def long_date(self, value: str) -> Markup:
         dt = parse_time(value).astimezone(self.tz)
-        return f"{dt.day} {MONTHS[dt.month - 1]}"
+        return Markup(f'{dt.day} <span class="month-long">{MONTHS[dt.month - 1]}</span><span class="month-short">{SHORT_MONTHS[dt.month - 1]}</span>')
 
-    def date_range(self, start: str, end: str) -> str:
+    def date_range(self, start: str, end: str) -> Markup:
         first, last = (parse_time(v).astimezone(self.tz) for v in (start, end))
         if first.date() == last.date():
             return self.long_date(end)
         if (first.year, first.month) == (last.year, last.month):
-            return f"{first.day} – {self.long_date(end)}"
-        return f"{self.long_date(start)} – {self.long_date(end)}"
+            return Markup(f"{first.day} – {self.long_date(end)}")
+        return Markup(f"{self.long_date(start)} – {self.long_date(end)}")
 
     def next_label(self, value: str) -> str:
         dt = parse_time(value).astimezone(self.tz)
-        return f"{DAYS[dt.weekday()][:2]} {dt.day} {MONTHS[dt.month - 1][:3]} {dt.strftime('%H:%M')}"
+        return f"{DAYS[dt.weekday()][:2]} {dt.day} {SHORT_MONTHS[dt.month - 1]} {dt.strftime('%H:%M')}"
 
     def has_logo(self, competition) -> bool:
         return (SITE_SRC / "static" / "logos" / f"{competition['id']}.png").exists()
