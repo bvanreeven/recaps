@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-11-29T17:55:27Z",
+ "updated": "2026-11-29T18:42:18Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -4844,7 +4844,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-11-29T17:55:27Z",
+ "updated": "2026-11-29T18:42:18Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5757,6 +5757,10 @@
       {
        "id": "eLvXkufAYLw",
        "channel": "NOS Sport"
+      },
+      {
+       "id": "nXFjGbWlSmI",
+       "channel": "ESPN NL"
       }
      ]
     }
