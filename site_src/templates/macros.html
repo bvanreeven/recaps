@@ -30,7 +30,52 @@
 
 {% macro flag(code) %}{% set path = code|flag %}{% if path %}<img class="flag" src="{{ root }}{{ path }}" alt="" width="20" height="15" loading="lazy">{% endif %}{% endmacro %}
 
-{% macro team_name(team, cls) %}<span class="{{ cls }}">{{ crest(team) }}{{ team.display }}</span>{% endmacro %}
+{% macro team_name(team, cls, current=None) %}{% set url = team|club_url %}{% if url and team.id != current %}<a class="{{ cls }} club-link" href="{{ root }}{{ url }}">{{ crest(team) }}{{ team.display }}</a>{% else %}<span class="{{ cls }}{% if team.id == current %} current{% endif %}">{{ crest(team) }}{{ team.display }}</span>{% endif %}{% endmacro %}
+
+{% macro club_badge(team, size) %}{% set path = team|crest %}{% if path %}<img class="club-crest" src="{{ root }}{{ path }}" alt="" width="{{ size }}" height="{{ size }}">{% else %}<span class="club-crest club-initials" aria-hidden="true">{{ team.display|initials }}</span>{% endif %}{% endmacro %}
+
+{% macro club_row(match, current) %}
+{% set event = match.event %}
+<div class="match hub-row club-row{% if event.status in ['postponed', 'cancelled', 'abandoned'] %} off{% endif %}">
+  <time datetime="{{ event.start }}"><span class="hub-date">{{ event.start|short_date }}</span> <span class="hub-time">{{ event.start|local_time }}</span></time>
+  <span class="teams">
+    <a class="comp" href="{{ root }}{{ match.url }}"><span class="comp-logo">{{ logo(root, match.competition.id) }}</span>{{ match.competition.get("short", match.competition.name) }}{% if event.stage %} · {{ event.stage }}{% endif %}</a>
+    {{ team_name(event.home, "home", current) }}<span class="dash">–</span>{{ team_name(event.away, "away", current) }}
+    {% if event.leg %}<small class="tag">{{ LEGS.get(event.leg, event.leg) }}</small>{% endif %}
+    {% if event.status == 'postponed' %}<small class="tag">uitgesteld</small>{% elif event.status in ['cancelled', 'abandoned'] %}<small class="tag">afgelast</small>{% endif %}
+  </span>
+  <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
+</div>
+{% endmacro %}
+
+{% macro fixture_card(match, current, kicker, cls="") %}
+{% set event = match.event %}
+<div class="feature {{ cls }}" data-start="{{ event.start }}"{% if cls %} hidden{% endif %}>
+  <p class="kicker">{{ kicker }}</p>
+  <article class="fixture">
+    <a class="fixture-comp" href="{{ root }}{{ match.url }}"><span class="comp-logo">{{ logo(root, match.competition.id) }}</span>{{ match.competition.name }}{% if event.stage %} · {{ event.stage }}{% endif %}</a>
+    <div class="fixture-teams">
+      {% for team in [event.home, event.away] %}
+      {% set url = team|club_url %}
+      {% if loop.index == 2 %}<span class="fixture-vs">–</span>{% endif %}
+      {% if url and team.id != current %}<a class="fixture-team" href="{{ root }}{{ url }}">{% else %}<span class="fixture-team current">{% endif %}
+        {{ club_badge(team, 48) }}<span class="fixture-name">{{ team.display }}</span>
+      {% if url and team.id != current %}</a>{% else %}</span>{% endif %}
+      {% endfor %}
+    </div>
+    <div class="fixture-foot">
+      <time datetime="{{ event.start }}">{{ event.start|next_label }}{% if cls %} <span class="countdown" data-start="{{ event.start }}"></span>{% endif %}</time>
+      <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
+    </div>
+  </article>
+</div>
+{% endmacro %}
+
+{% macro nav_icon(key) %}
+{% if key == "clubs" %}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.5 2.7v5.8c0 4.6-3.1 8.4-7.5 9.9-4.4-1.5-7.5-5.3-7.5-9.9V5.5z"/><path d="M12 7.5v9M8 11.5h8"/></svg>
+{% endif %}
+{% endmacro %}
 
 {% macro match_row(event) %}
 <div class="match{% if event.status in ['postponed', 'cancelled', 'abandoned'] %} off{% endif %}">

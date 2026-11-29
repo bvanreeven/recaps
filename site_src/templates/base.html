@@ -1,4 +1,4 @@
-{% from "macros.html" import sport_icon %}
+{% from "macros.html" import sport_icon, nav_icon, logo %}
 <!doctype html>
 <html lang="nl">
 <head>
@@ -49,6 +49,15 @@
   </button>
   </div>
 </header>
+{% if nav %}
+<nav class="subnav" aria-label="{{ current_sport.name }}">
+  <div class="subnav-inner">
+    {% for item in nav %}
+    <a href="{{ root }}{{ item.url }}"{% if item.key == nav_current %} aria-current="page"{% endif %}>{% if item.logo %}<span class="subnav-logo">{{ logo(root, item.key) }}</span>{% else %}{{ nav_icon(item.key) }}{% endif %}<span>{{ item.label }}</span></a>
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}
 {% block page_head %}{% endblock %}
 <main>
 {% block content %}{% endblock %}

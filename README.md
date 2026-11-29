@@ -83,8 +83,10 @@ main button links to the first video from a channel with `neutral_titles`, then 
 ### Start pages
 
 - **Voetbal**: shows a tile for each competition with its logo, the latest round, the number of
-  unwatched recaps and the next match. The order and size of the tiles are set in the sport's `home`
-  list in `config/competitions.yaml`. Large tiles also list the recaps of the latest round. Logos are
+  unwatched recaps and the next match. The tiles follow the order of the sport's `competitions`
+  list in `config/competitions.yaml`, which sets the order of the competitions everywhere on the
+  site. Their size is set in the sport's `home` map (small by default). Large tiles also list the
+  recaps of the latest round. Logos are
   `site_src/static/logos/<competition id>.png`, with a `-dark.png` variant for dark mode.
 - **Formule 1**: shows two cards: the last weekend with its recaps, and the next weekend with session
   times and countdowns. Below them are a season progress line and a calendar grid that marks each GP
@@ -92,6 +94,15 @@ main button links to the first video from a channel with `neutral_titles`, then 
 
 Everything that depends on the current time is computed in the browser, so the pages stay correct
 between updates.
+
+### Clubs and navigation
+
+Football pages have a second navigation bar with every competition (linking to its current season)
+and **Clubs**. Every team name links to its club page, `voetbal/clubs/<name>.html`, which lists all
+its matches across competitions and seasons by month, with cards for the last recap and the next
+match. `voetbal/clubs/index.html` lists all clubs with a search box, grouped under the first
+competition they play most matches in. A competition's optional `short` name is
+used in the navigation bar and on club pages.
 
 ### Watched recaps
 
@@ -106,8 +117,9 @@ browser's localStorage.
   - title `keywords`,
   - `sources`.
 
-  Then run `update --full-rescan` if it reuses an already cached channel. Add it to the sport's
-  `home` list, and add its logo: the scoreboard API's `leagues[0].logos` lists a light and a dark
+  Its place in the list is its place everywhere on the site. Then run `update --full-rescan` if it
+  reuses an already cached channel. Give it a tile size in the sport's `home` map if it should not
+  be small, and add its logo: the scoreboard API's `leagues[0].logos` lists a light and a dark
   version.
 - **New channel**: add it under `channels`, with a `short` name for the play buttons. The YouTube id is the `UC...` id of the channel page.
 - **New sport**: add a fixture provider in `recaps/fixtures/`, a matcher in

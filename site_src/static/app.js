@@ -143,7 +143,7 @@
   }
 
   function updateFeatures(now) {
-    var features = Array.prototype.slice.call(document.querySelectorAll(".feature"));
+    var features = Array.prototype.slice.call(document.querySelectorAll(".feature[data-end]"));
     if (!features.length) return;
     var next = null, last = null;
     features.forEach(function (feature) {
@@ -176,6 +176,18 @@
     }
   }
 
+  function updateClubNext(now) {
+    var shown = false;
+    document.querySelectorAll(".club-next").forEach(function (card) {
+      var start = Date.parse(card.dataset.start);
+      var show = !shown && start + 2 * HOUR > now;
+      card.hidden = !show;
+      if (!show) return;
+      shown = true;
+      card.querySelector(".kicker").textContent = start <= now ? "Nu bezig" : "Volgende wedstrijd";
+    });
+  }
+
   function updateTimeBased() {
     var now = Date.now();
     markPending();
@@ -183,6 +195,39 @@
     updateNext(now);
     updateFeatures(now);
     updateTiles(now);
+    updateClubNext(now);
+  }
+
+  function fold(text) {
+    return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+
+  var clubSearch = document.querySelector("[data-club-search]");
+
+  function filterClubs() {
+    var query = fold(clubSearch.value.trim());
+    var found = false;
+    document.querySelectorAll(".club-section").forEach(function (section) {
+      var visible = 0;
+      section.querySelectorAll(".club-tile").forEach(function (tile) {
+        var match = !query || fold(tile.dataset.name).indexOf(query) !== -1;
+        tile.hidden = !match;
+        if (match) visible++;
+      });
+      section.hidden = !visible;
+      section.querySelector(".count").textContent = visible;
+      if (visible) found = true;
+    });
+    document.querySelector(".club-empty").hidden = found;
+    queueContext();
+  }
+
+  if (clubSearch) clubSearch.addEventListener("input", filterClubs);
+
+  var activeNav = document.querySelector(".subnav [aria-current]");
+  if (activeNav) {
+    var bar = activeNav.parentElement;
+    bar.scrollLeft = activeNav.offsetLeft - (bar.clientWidth - activeNav.offsetWidth) / 2;
   }
 
   function measurePageHead() {

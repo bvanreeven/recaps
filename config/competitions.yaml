@@ -34,17 +34,15 @@ sports:
     name: Voetbal
     description: Samenvattingen van de Eredivisie, Champions League, Premier League en meer, zonder spoilers.
     matcher: football
-    # Tiles on the start page, in this order. Size: large (with the latest recaps), medium or small.
-    # Competitions left out are added at the end as small tiles.
+    # Size of each competition's tile on the start page: large (with the latest recaps), medium or
+    # small (the default).
     home:
-      - eredivisie: large
-      - champions-league: large
-      - premier-league: medium
-      - conference-league: medium
-      - knvb-beker: small
-      - keuken-kampioen-divisie: small
-      - nations-league: small
+      eredivisie: large
+      champions-league: large
+      premier-league: medium
+      conference-league: medium
     competitions:
+    # The order of this list is the order of the competitions everywhere on the site.
       - id: eredivisie
         name: Eredivisie
         fixtures: {provider: espn_soccer, league: ned.1}
@@ -55,13 +53,28 @@ sports:
             require_keywords: false
         seasons: ["2026-27"]
 
-      - id: keuken-kampioen-divisie
-        name: Keuken Kampioen Divisie
-        fixtures: {provider: espn_soccer, league: ned.2}
-        keywords: [keuken kampioen divisie, kkd]
+      - id: champions-league
+        name: Champions League
+        fixtures: {provider: espn_soccer, leagues: [uefa.champions_qual, uefa.champions]}
+        keywords: [champions league]
         sources:
-          - channel: espn_nl
-            require_keywords: false
+          - channel: ziggo_sport
+        seasons: ["2026-27"]
+
+      - id: premier-league
+        name: Premier League
+        fixtures: {provider: espn_soccer, league: eng.1}
+        keywords: [premier league]
+        sources:
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
+      - id: conference-league
+        name: Conference League
+        fixtures: {provider: espn_soccer, leagues: [uefa.europa.conf_qual, uefa.europa.conf]}
+        keywords: [conference league]
+        sources:
+          - channel: ziggo_sport
         seasons: ["2026-27"]
 
       - id: knvb-beker
@@ -76,28 +89,14 @@ sports:
             require_keywords: false
         seasons: ["2026-27"]
 
-      - id: premier-league
-        name: Premier League
-        fixtures: {provider: espn_soccer, league: eng.1}
-        keywords: [premier league]
+      - id: keuken-kampioen-divisie
+        name: Keuken Kampioen Divisie
+        short: KKD
+        fixtures: {provider: espn_soccer, league: ned.2}
+        keywords: [keuken kampioen divisie, kkd]
         sources:
-          - channel: viaplay_nl
-        seasons: ["2026-27"]
-
-      - id: champions-league
-        name: Champions League
-        fixtures: {provider: espn_soccer, leagues: [uefa.champions_qual, uefa.champions]}
-        keywords: [champions league]
-        sources:
-          - channel: ziggo_sport
-        seasons: ["2026-27"]
-
-      - id: conference-league
-        name: Conference League
-        fixtures: {provider: espn_soccer, leagues: [uefa.europa.conf_qual, uefa.europa.conf]}
-        keywords: [conference league]
-        sources:
-          - channel: ziggo_sport
+          - channel: espn_nl
+            require_keywords: false
         seasons: ["2026-27"]
 
       - id: nations-league

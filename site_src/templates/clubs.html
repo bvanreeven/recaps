@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% from "macros.html" import club_badge, logo with context %}
+{% block page_head %}
+<header class="page-head">
+  <div class="page-head-inner">
+  <div class="page-title">
+    <h1>Clubs</h1>
+    <span class="page-context" data-default="{{ club_count }} clubs en landen">{{ club_count }} clubs en landen</span>
+  </div>
+  <label class="club-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    <input type="search" placeholder="Zoek een club" aria-label="Zoek een club" autocomplete="off" data-club-search>
+  </label>
+  </div>
+</header>
+{% endblock %}
+{% block content %}
+{% for section in sections %}
+<section class="club-section" data-context="{{ section.competition.name }}">
+  <h2>
+    {% if section.has_logo %}<span class="section-logo">{{ logo(root, section.competition.id) }}</span>{% endif %}
+    {{ section.competition.name }}
+    <span class="count">{{ section.clubs|length }}</span>
+  </h2>
+  <div class="club-grid">
+    {% for club in section.clubs %}
+    <a class="club-tile" href="{{ root }}{{ club.url }}" data-name="{{ club.team.display }}">
+      {{ club_badge(club.team, 32) }}
+      <span class="club-tile-text">
+        <span class="club-tile-name">{{ club.team.display }}</span>
+        {% set others = club.competitions|rejectattr("competition", "sameas", section.competition)|list %}
+        {% if others %}<span class="club-tile-comps">{% for item in others %}<span class="comp-logo" title="{{ item.competition.name }}">{{ logo(root, item.competition.id) }}</span>{% endfor %}</span>{% endif %}
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<p class="empty club-empty" hidden>Geen club gevonden.</p>
+{% endblock %}

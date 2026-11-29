@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "macros.html" import club_row, club_badge, fixture_card, logo with context %}
+{% block page_head %}
+<header class="page-head club-head">
+  <div class="page-head-inner">
+  <span class="page-logo">{{ club_badge(club.team, 44) }}</span>
+  <div class="page-title">
+    <h1>{{ club.team.display }}</h1>
+    {% set summary = club.matches|length ~ " wedstrijden · " ~ recap_count ~ (" samenvatting" if recap_count == 1 else " samenvattingen") %}
+    <span class="page-context" data-default="{{ summary }}">{{ summary }}</span>
+  </div>
+  <nav class="club-comps" aria-label="Competities">
+    {% for item in club.competitions %}<a href="{{ root }}{{ item.url }}" title="{{ item.competition.name }}">{{ logo(root, item.competition.id) }}</a>{% endfor %}
+  </nav>
+  </div>
+</header>
+{% endblock %}
+{% block content %}
+{% if upcoming or last_recap %}
+<section class="features club-features">
+  {% if last_recap %}{{ fixture_card(last_recap, club.team.id, "Laatste samenvatting") }}{% endif %}
+  {% for match in upcoming %}{{ fixture_card(match, club.team.id, "Volgende wedstrijd", "club-next") }}{% endfor %}
+</section>
+{% endif %}
+<section class="stage">
+  {% for month in months %}
+  <div class="day" data-date="{{ month.date }}" data-context="{{ month.label }}">
+    <h3>{{ month.label }}</h3>
+    {% for match in month.matches %}{{ club_row(match, club.team.id) }}{% endfor %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}
