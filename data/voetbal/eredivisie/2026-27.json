@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-11-29T09:09:52Z",
+ "updated": "2026-11-29T17:55:27Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5680,7 +5680,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2726",
     "provider_name": "ADO Den Haag",
@@ -5706,7 +5706,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-29T11:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Ro9s-VGWmag",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "kfIKRuh2zBg",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -5717,7 +5726,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:143",
     "provider_name": "Fortuna Sittard",
@@ -5744,7 +5753,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-29T13:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "eLvXkufAYLw",
+       "channel": "NOS Sport"
+      }
+     ]
     }
    ]
   },
@@ -5755,7 +5769,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:142",
     "provider_name": "Feyenoord Rotterdam",
@@ -5783,7 +5797,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-29T13:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "2necm8wDF38",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "Gjmu0Xrg1xY",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -5794,7 +5817,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2565",
     "provider_name": "PEC Zwolle",

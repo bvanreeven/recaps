@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-11-29T09:09:52Z",
+ "updated": "2026-11-29T17:55:27Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7209,7 +7209,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:149",
     "provider_name": "Roda JC Kerkrade",

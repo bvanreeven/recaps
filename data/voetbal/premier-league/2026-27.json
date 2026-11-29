@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-11-29T09:09:52Z",
+ "updated": "2026-11-29T17:55:27Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -4653,7 +4653,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:368",
     "provider_name": "Everton",
@@ -4690,7 +4690,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:366",
     "provider_name": "Sunderland",
@@ -4728,7 +4728,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:370",
     "provider_name": "Fulham",
@@ -4766,7 +4766,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:384",
     "provider_name": "Crystal Palace",
@@ -4805,7 +4805,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:331",
     "provider_name": "Brighton & Hove Albion",
@@ -4844,7 +4844,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
