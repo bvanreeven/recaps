@@ -25,6 +25,8 @@ jobs:
           cache: pip
 
       - name: Update and build
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: make update 2>&1 | tee "$RUNNER_TEMP/update.log"
 
       - name: Report

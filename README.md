@@ -11,7 +11,9 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
 
-No API keys are needed.
+A YouTube Data API v3 key is needed in the `YOUTUBE_API_KEY` environment variable. It is free:
+create a Google Cloud project, enable the YouTube Data API v3 and create an API key restricted to
+that API. The default quota of 10,000 units a day is far more than an update uses.
 
 ## Updating the site
 
@@ -54,7 +56,7 @@ Useful flags for `update`:
 | Competitions, seasons, channels, source priority | `config/competitions.yaml` |
 | Dutch team names and title aliases | `config/teams.yaml` |
 | Fixture providers: ESPN public JSON (football), Jolpica (F1) | `recaps/fixtures/` |
-| YouTube channel listing (yt-dlp) and watch-page metadata, cached in `data/youtube/` | `recaps/youtube.py` |
+| YouTube channel listing and video metadata (YouTube Data API), cached in `data/youtube/` | `recaps/youtube.py` |
 | Title matchers per sport | `recaps/matchers/` |
 | Generated schedules with matched videos | `data/<sport>/<competition>/<season>.json` |
 | Club logos and national flags (ESPN), F1 country flags (flagcdn.com), downloaded once by `update` | `data/logos/` |
@@ -122,8 +124,8 @@ make run   # then open http://localhost:8000
 UTC) and pushes any changes to `data/` and `docs/`, which republishes the site. Start a run by hand
 under Actions → Update → Run workflow. The update report is shown on the run's summary page.
 
-YouTube sometimes blocks requests from GitHub's servers. If channel listing or the watch-page
-metadata starts failing there, run `make update` locally instead.
+The API key comes from the repository secret `YOUTUBE_API_KEY`. The API also returns videos that
+are only viewable in the Netherlands, which YouTube's own pages hide from GitHub's servers.
 
 ## Hosting on GitHub Pages
 
@@ -132,6 +134,6 @@ the `/docs` folder.
 
 ## Notes
 
-- yt-dlp no longer supports Python 3.9. `make venv` recreates `.venv` with `python3` and the latest
-  packages; use `make venv PYTHON=python3.12` to pick a specific interpreter.
+- `make venv` recreates `.venv` with `python3` and the latest packages; use
+  `make venv PYTHON=python3.12` to pick a specific interpreter.
 - ESPN's JSON API is public but unofficial.

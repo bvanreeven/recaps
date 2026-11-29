@@ -6,7 +6,7 @@ from . import fixtures
 from .common import DATA_DIR, format_time, load_json, load_yaml, now_utc, parse_time, save_json
 from .logos import ensure_assets
 from .matchers import MATCHERS
-from .youtube import ChannelCache, fetch_watch_metadata
+from .youtube import ChannelCache, fetch_metadata
 
 BACKFILL_ITEMS = 3000
 INCREMENTAL_ITEMS = 600
@@ -200,7 +200,7 @@ def find_cached(caches, video_id):
         if video_id in cache.videos:
             return key, cache.ensure_metadata(video_id)
     try:
-        return None, fetch_watch_metadata(video_id)
+        return None, fetch_metadata(video_id)
     except Exception:
         return None, {}
 
