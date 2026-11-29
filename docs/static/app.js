@@ -256,6 +256,25 @@
     requestAnimationFrame(updateContext);
   }
 
+  var updatedUrl = new URL("../updated.json", document.currentScript.src);
+  var updatedFormat = new Intl.DateTimeFormat("nl-NL", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Amsterdam" });
+
+  function showUpdated() {
+    fetch(updatedUrl, { cache: "no-cache" })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (data) {
+        if (!data || !data.updated) return;
+        var parts = {};
+        updatedFormat.formatToParts(new Date(data.updated)).forEach(function (part) { parts[part.type] = part.value; });
+        var footer = document.querySelector("footer");
+        var time = footer.querySelector("time");
+        time.dateTime = data.updated;
+        time.textContent = parts.day + "-" + parts.month + "-" + parts.year + " " + parts.hour + ":" + parts.minute;
+        footer.hidden = false;
+      })
+      .catch(function () {});
+  }
+
   measurePageHead();
   window.addEventListener("resize", function () { measurePageHead(); queueContext(); });
   window.addEventListener("scroll", queueContext, { passive: true });
@@ -264,5 +283,6 @@
   updateTimeBased();
   scrollToToday();
   updateContext();
+  showUpdated();
   setInterval(updateTimeBased, MINUTE);
 })();

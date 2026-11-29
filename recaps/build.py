@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
-from .common import OUTPUT_DIR, SITE_SRC, format_time, load_json, load_yaml, now_utc, parse_time, strip_accents
+from .common import OUTPUT_DIR, SITE_SRC, format_time, load_json, load_yaml, now_utc, parse_time, save_json, strip_accents
 from .logos import FLAG_DIR, TEAM_DIR, flag_file, team_file
 from .og import OG_DIR, card_path, club_card_key, ensure_cards, initials
 from .update import season_path
@@ -128,7 +128,6 @@ class Builder:
             default_sport=self.default_sport,
             sport_dir=sport_dir,
             asset_version=self.asset_version,
-            built=self.now.astimezone(self.tz).strftime("%d-%m-%Y %H:%M"),
         )
         out = OUTPUT_DIR / path
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -352,6 +351,7 @@ class Builder:
             )
             if clubs:
                 self.render_clubs(sport, clubs, nav)
+        save_json(OUTPUT_DIR / "updated.json", {"updated": format_time(self.now)})
         print(f"Built site into {OUTPUT_DIR} at {format_time(self.now)}")
 
 

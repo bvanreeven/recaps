@@ -150,7 +150,9 @@ make run   # then open http://localhost:8000
 
 `.github/workflows/update.yml` runs `make update` every hour at 17 minutes past and pushes the changes
 to `data/` and `docs/`, which republishes the site. Runs that only change timestamps are not
-committed, so the "Bijgewerkt" time on the site is the time of the last real change. Start a run by hand
+committed, so the "Bijgewerkt" time on the site is the time of the last real change. That time is
+kept in `docs/updated.json` and filled into every page's footer by `app.js`, so an update only
+changes the pages whose content changed. Start a run by hand
 under Actions → Update → Run workflow. The update report is shown on the run's summary page.
 
 The API key comes from the repository secret `YOUTUBE_API_KEY`. The API also returns videos that
