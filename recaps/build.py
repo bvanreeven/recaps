@@ -106,9 +106,13 @@ class Builder:
         self.asset_version = digest.hexdigest()[:10]
         (OUTPUT_DIR / ".nojekyll").write_text("")
 
+    def og_image(self, *ids: str) -> str:
+        return next(f"static/og/{i}.jpg" for i in ids if (SITE_SRC / "static" / "og" / f"{i}.jpg").exists())
+
     def render(self, template: str, path: str, **context) -> None:
         depth = path.count("/")
         context.update(
+            page_url=self.site["url"] + path.removesuffix("index.html"),
             root="../" * depth,
             site=self.site,
             sports=self.sports,
@@ -219,6 +223,8 @@ class Builder:
                         "season.html",
                         season_url(sport, competition, season_id),
                         page_title=f"{competition['name']} {season_label(season_id)}",
+                        description=f"Alle samenvattingen van de {competition['name']} {season_label(season_id)}, zonder spoilers.",
+                        og_image=self.og_image(competition["id"], sport["id"]),
                         current_sport=sport,
                         competition=competition,
                         has_logo=self.has_logo(competition),
@@ -232,6 +238,8 @@ class Builder:
                 "hub_f1.html" if sport["matcher"] == "f1" else "hub_football.html",
                 hub_path,
                 page_title=sport["name"],
+                description=sport["description"],
+                og_image=self.og_image(sport["id"]),
                 current_sport=sport,
                 entries=entries,
                 tiles=self.home_tiles(sport, entries),

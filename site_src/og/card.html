@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<style>
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body {
+  position: relative;
+  color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(ellipse 70% 95% at 22% 50%, color-mix(in srgb, var(--glow) 42%, transparent), transparent 72%),
+    linear-gradient(135deg, var(--deep), #0c0e11 78%);
+}
+.voetbal { --accent: #237a37; --glow: #3fae55; --deep: #0b2a15; --art: url("static/bg/pitch.svg"); }
+.f1 { --accent: #e10600; --glow: #ff2a1f; --deep: #2c0604; --art: url("static/bg/circuit.svg"); }
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--glow);
+  -webkit-mask: var(--art) center / cover no-repeat;
+  mask: var(--art) center / cover no-repeat;
+  opacity: 0.2;
+}
+body::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: linear-gradient(90deg, transparent, var(--accent) 25%, var(--accent) 75%, transparent);
+}
+.card { position: relative; display: flex; align-items: center; gap: 68px; height: 100%; padding: 0 90px; box-sizing: border-box; }
+.logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 310px;
+  height: 310px;
+  border-radius: 56px;
+  background: rgb(255 255 255 / 0.07);
+  border: 2px solid rgb(255 255 255 / 0.14);
+  box-shadow: 0 30px 80px rgb(0 0 0 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.12);
+}
+.logo img { width: 220px; height: 220px; object-fit: contain; }
+.logo svg { width: 190px; height: 190px; }
+.brand { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 800; letter-spacing: -0.01em; }
+.mark {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 75%, white), var(--accent) 55%, color-mix(in srgb, var(--accent) 80%, black));
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 50%, transparent), inset 0 1px 0 rgb(255 255 255 / 0.25);
+}
+.mark svg { width: 30px; height: 30px; margin-left: 3px; }
+h1 { margin: 26px 0 20px; font-size: 88px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; }
+p { margin: 0; font-size: 36px; color: rgb(255 255 255 / 0.72); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo"></div>
+  <div>
+    <div class="brand"><span class="mark"><svg viewBox="0 0 24 24"><path d="M9 6.5l9 5.5-9 5.5z" fill="#fff"/></svg></span>Recaps</div>
+    <h1></h1>
+    <p>Samenvattingen zonder spoilers</p>
+  </div>
+</div>
+<script>
+var ICONS = {
+  voetbal: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.2l4.6 3.3-1.8 5.4H9.2l-1.8-5.4z"/><path d="M12 2.5v4.7M16.6 10.5l4.4-1.6M14.8 15.9l2.8 3.8M9.2 15.9l-2.8 3.8M7.4 10.5L3 8.9"/></svg>',
+  f1: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"><path d="M5 21V3.5"/><path d="M5 4h14v10H5z"/><path d="M5 4h3.5v3.3H5zM12 4h3.5v3.3H12zM8.5 7.3H12v3.4H8.5zM15.5 7.3H19v3.4h-3.5zM5 10.7h3.5V14H5zM12 10.7h3.5V14H12z" fill="#fff" stroke="none"/></svg>'
+};
+var params = new URLSearchParams(location.search);
+var sport = params.get("sport");
+var logo = params.get("logo");
+document.body.className = sport;
+document.querySelector("h1").textContent = params.get("name");
+document.querySelector(".logo").innerHTML = logo ? '<img src="static/logos/' + logo + '-dark.png" alt="">' : ICONS[sport];
+</script>
+</body>
+</html>

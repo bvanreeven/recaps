@@ -1,6 +1,7 @@
 site:
   title: Recaps
   tagline: Samenvattingen zonder spoilers
+  url: https://bvanreeven.github.io/recaps/
   timezone: Europe/Amsterdam
 
 # Per channel: short is the name shown on play buttons. neutral_titles: true when titles never contain results; those videos are preferred.
@@ -31,6 +32,7 @@ channels:
 sports:
   - id: voetbal
     name: Voetbal
+    description: Samenvattingen van de Eredivisie, Champions League, Premier League en meer, zonder spoilers.
     matcher: football
     # Tiles on the start page, in this order. Size: large (with the latest recaps), medium or small.
     # Competitions left out are added at the end as small tiles.
@@ -109,6 +111,7 @@ sports:
 
   - id: f1
     name: Formule 1
+    description: Samenvattingen van alle kwalificaties en races, zonder spoilers.
     matcher: f1
     competitions:
       - id: formule-1

@@ -61,6 +61,7 @@ Useful flags for `update`:
 | Generated schedules with matched videos | `data/<sport>/<competition>/<season>.json` |
 | Club logos and national flags (ESPN), F1 country flags (flagcdn.com), downloaded once by `update` | `data/logos/` |
 | Templates, CSS, JS | `site_src/` |
+| Link preview images (Open Graph), one per competition and sport | `site_src/static/og/`, made from `site_src/og/card.html` |
 
 The YouTube titles are only kept in `data/youtube/`. The published site (`docs/`) contains just the
 video ids.
@@ -111,6 +112,15 @@ browser's localStorage.
 - **New channel**: add it under `channels`, with a `short` name for the play buttons. The YouTube id is the `UC...` id of the channel page.
 - **New sport**: add a fixture provider in `recaps/fixtures/`, a matcher in
   `recaps/matchers/`, and a `sports` entry.
+
+### Link previews
+
+Every page has Open Graph tags, so WhatsApp, Signal and Slack show a title, a description and an
+image. The image is `site_src/static/og/<competition id>.jpg`, falling back to `<sport id>.jpg`. To
+make one for a new competition, copy `site_src/og/card.html` to `docs/_og.html`, run `make run` and
+open `http://localhost:8000/_og.html?sport=voetbal&logo=<competition id>&name=<name>` in a 1200×630
+window. Save a screenshot as JPEG of at most 300 KB (WhatsApp skips larger images), then delete
+`docs/_og.html`. The absolute image URLs use `site.url` from `config/competitions.yaml`.
 
 ## Previewing locally
 
