@@ -120,8 +120,9 @@ make run   # then open http://localhost:8000
 
 ## Updating on GitHub Actions
 
-`.github/workflows/update.yml` runs `make update` four times a day (05:17, 11:17, 17:17 and 21:17
-UTC) and pushes any changes to `data/` and `docs/`, which republishes the site. Start a run by hand
+`.github/workflows/update.yml` runs `make update` every hour at 17 minutes past and pushes the changes
+to `data/` and `docs/`, which republishes the site. Runs that only change timestamps are not
+committed, so the "Bijgewerkt" time on the site is the time of the last real change. Start a run by hand
 under Actions → Update → Run workflow. The update report is shown on the run's summary page.
 
 The API key comes from the repository secret `YOUTUBE_API_KEY`. The API also returns videos that
