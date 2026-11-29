@@ -59,9 +59,9 @@ Useful flags for `update`:
 | YouTube channel listing and video metadata (YouTube Data API), cached in `data/youtube/` | `recaps/youtube.py` |
 | Title matchers per sport | `recaps/matchers/` |
 | Generated schedules with matched videos | `data/<sport>/<competition>/<season>.json` |
-| Club logos and national flags (ESPN), F1 country flags (flagcdn.com), downloaded once by `update` | `data/logos/` |
+| Club logos and national flags (ESPN, 64 px and a 256 px dark-mode variant), F1 country flags (flagcdn.com), downloaded once by `update` | `data/logos/` |
 | Templates, CSS, JS | `site_src/` |
-| Link preview images (Open Graph), one per competition and sport | `site_src/static/og/`, made from `site_src/og/card.html` |
+| Link preview images (Open Graph) for every club, competition and sport, made by `build` | `data/og/`, generator `recaps/og.py`, design in `site_src/og/` |
 
 The YouTube titles are only kept in `data/youtube/`. The published site (`docs/`) contains just the
 video ids.
@@ -128,11 +128,17 @@ browser's localStorage.
 ### Link previews
 
 Every page has Open Graph tags, so WhatsApp, Signal and Slack show a title, a description and an
-image. The image is `site_src/static/og/<competition id>.jpg`, falling back to `<sport id>.jpg`. To
-make one for a new competition, copy `site_src/og/card.html` to `docs/_og.html`, run `make run` and
-open `http://localhost:8000/_og.html?sport=voetbal&logo=<competition id>&name=<name>` in a 1200×630
-window. Save a screenshot as JPEG of at most 300 KB (WhatsApp skips larger images), then delete
-`docs/_og.html`. The absolute image URLs use `site.url` from `config/competitions.yaml`.
+image. `build` makes a 1200×630 JPEG card for every club, competition and sport that has none yet in
+`data/og/` (`clubs/<team id>.jpg`, `<competition id>.jpg`, `<sport id>.jpg`), so new clubs get one on
+the next update. A card shows the club logo (or the club's initials), competition logo or sport icon
+next to the name. Cards stay under 60 KB; WhatsApp skips images over about 300 KB. The absolute
+image URLs use `site.url` from `config/competitions.yaml`.
+
+The generator (`recaps/og.py`, using Pillow) draws on fixed design parts in `site_src/og/`: the
+background with the glass panel, the brand mark and the sport icons in `assets/`, and the Inter font
+(SIL Open Font License) in `fonts/`. The parts in `assets/` were rendered from `site_src/og/card.html`
+in a browser at 1200×630. After changing the design, delete `data/og/` and run `make build` to
+remake all cards.
 
 ## Previewing locally
 

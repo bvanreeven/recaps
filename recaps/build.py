@@ -11,6 +11,7 @@ from markupsafe import Markup
 
 from .common import OUTPUT_DIR, SITE_SRC, format_time, load_json, load_yaml, now_utc, parse_time, strip_accents
 from .logos import FLAG_DIR, TEAM_DIR, flag_file, team_file
+from .og import OG_DIR, card_path, club_card_key, ensure_cards, initials
 from .update import season_path
 
 DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
@@ -70,7 +71,7 @@ class Builder:
         self.asset_version = ""
         self.club_urls = {}
         self.env.filters["club_url"] = lambda team: self.club_urls.get(team.get("id"), "")
-        self.env.filters["initials"] = lambda name: "".join(w[0] for w in re.findall(r"[A-Za-zÀ-ÿ]+", name)[:2]).upper()
+        self.env.filters["initials"] = initials
 
     def local_day(self, value: str) -> str:
         dt = parse_time(value).astimezone(self.tz)
@@ -104,9 +105,9 @@ class Builder:
         if target.exists():
             shutil.rmtree(target)
         shutil.copytree(SITE_SRC / "static", target)
-        for source, name in ((TEAM_DIR, "teams"), (FLAG_DIR, "flags")):
+        for source, name in ((TEAM_DIR, "teams"), (FLAG_DIR, "flags"), (OG_DIR, "og")):
             if source.exists():
-                shutil.copytree(source, target / name)
+                shutil.copytree(source, target / name, dirs_exist_ok=True)
         digest = hashlib.sha1()
         for path in sorted(target.rglob("*")):
             if path.is_file():
@@ -114,8 +115,8 @@ class Builder:
         self.asset_version = digest.hexdigest()[:10]
         (OUTPUT_DIR / ".nojekyll").write_text("")
 
-    def og_image(self, *ids: str) -> str:
-        return next(f"static/og/{i}.jpg" for i in ids if (SITE_SRC / "static" / "og" / f"{i}.jpg").exists())
+    def og_image(self, *keys: str) -> str:
+        return next(f"static/og/{key}.jpg" for key in keys if card_path(key).exists())
 
     def render(self, template: str, path: str, **context) -> None:
         depth = path.count("/")
@@ -295,7 +296,7 @@ class Builder:
                 club["url"],
                 page_title=club["team"]["display"],
                 description=f"Alle wedstrijden en samenvattingen van {club['team']['display']}, zonder spoilers.",
-                og_image=self.og_image(sport["id"]),
+                og_image=self.og_image(club_card_key(club["team"]), sport["id"]),
                 current_sport=sport,
                 nav=nav,
                 nav_current="clubs",
@@ -308,10 +309,12 @@ class Builder:
 
     def run(self) -> None:
         OUTPUT_DIR.mkdir(exist_ok=True)
+        clubs_by_sport = {sport["id"]: self.collect_clubs(sport) if sport["matcher"] == "football" else [] for sport in self.sports}
+        ensure_cards(self.sports, clubs_by_sport, print)
         self.copy_static()
         for sport in self.sports:
             hub_path = sport_dir(sport, self.default_sport) + "index.html"
-            clubs = self.collect_clubs(sport) if sport["matcher"] == "football" else []
+            clubs = clubs_by_sport[sport["id"]]
             entries = self.hub_competitions(sport)
             nav = self.nav(sport, entries, bool(clubs))
             for competition in sport["competitions"]:
