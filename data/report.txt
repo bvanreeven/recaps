@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 124 with video, 0 played without video
+voetbal/eredivisie/2026-27: 126 with video, 0 played without video
 voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-08-11 Lyon - Sparta Prague  [espn:401898000]
     - 2026-10-13 Villarreal - Napoli  [espn:401915410]
@@ -16,9 +16,7 @@ voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-11-25 Sjachtar Donetsk - Fenerbahce  [espn:401915375]
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
     ... and 73 older
-voetbal/premier-league/2026-27: 55 with video, 57 played without video
-    - 2026-10-31 Hull City - Ipswich Town  [espn:401878763]
-    - 2026-10-31 Coventry City - Sunderland  [espn:401879247]
+voetbal/premier-league/2026-27: 56 with video, 59 played without video
     - 2026-10-31 Brentford - Nottingham Forest  [espn:401879249]
     - 2026-10-31 AFC Bournemouth - Leeds United  [espn:401879251]
     - 2026-11-06 Everton - Coventry City  [espn:401879242]
@@ -32,7 +30,9 @@ voetbal/premier-league/2026-27: 55 with video, 57 played without video
     - 2026-11-21 AFC Bournemouth - Nottingham Forest  [espn:401879238]
     - 2026-11-22 Hull City - Brighton  [espn:401879234]
     - 2026-11-23 Brentford - Everton  [espn:401879237]
-    ... and 42 older
+    - 2026-11-28 Leeds United - Coventry City  [espn:401879227]
+    - 2026-11-28 Ipswich Town - Aston Villa  [espn:401878752]
+    ... and 44 older
 voetbal/conference-league/2026-27: 18 with video, 312 played without video
     - 2026-11-05 AS Monaco - FC Nordsjælland  [espn:401915824]
     - 2026-11-26 Kauno Zalgiris - Riga FC  [espn:401915739]
@@ -67,7 +67,7 @@ voetbal/knvb-beker/2026-27: 26 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/keuken-kampioen-divisie/2026-27: 162 with video, 1 played without video
+voetbal/keuken-kampioen-divisie/2026-27: 163 with video, 1 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
 voetbal/nations-league/2026-27: 49 with video, 107 played without video
     - 2026-11-15 Kroatië - Tsjechië  [espn:401861178]
