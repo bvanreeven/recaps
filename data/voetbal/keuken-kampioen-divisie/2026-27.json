@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-11-30T11:35:44Z",
+ "updated": "2026-12-01T02:03:11Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -6933,81 +6933,6 @@
    ]
   },
   {
-   "id": "espn:401875831",
-   "kind": "match",
-   "start": "2026-11-27T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:18278",
-    "provider_name": "Jong FC Utrecht",
-    "names": [
-     "Jong FC Utrecht",
-     "Jong Utrecht"
-    ],
-    "abbreviation": "JUT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18278.png",
-    "display": "Jong FC Utrecht"
-   },
-   "away": {
-    "id": "espn:5291",
-    "provider_name": "Almere City",
-    "names": [
-     "Almere City"
-    ],
-    "abbreviation": "ALM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
-    "display": "Almere City"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-27T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875832",
-   "kind": "match",
-   "start": "2026-11-27T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:18748",
-    "provider_name": "Jong AZ",
-    "names": [
-     "Jong AZ"
-    ],
-    "abbreviation": "JAZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18748.png",
-    "display": "Jong AZ"
-   },
-   "away": {
-    "id": "espn:3728",
-    "provider_name": "TOP Oss",
-    "names": [
-     "TOP Oss"
-    ],
-    "abbreviation": "TOP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3728.png",
-    "display": "TOP Oss"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-27T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875833",
    "kind": "match",
    "start": "2026-11-27T19:00:00Z",
@@ -7047,82 +6972,6 @@
        "channel": "ESPN NL"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "espn:401875834",
-   "kind": "match",
-   "start": "2026-11-27T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:4426",
-    "provider_name": "FC Dordrecht",
-    "names": [
-     "Dordrecht",
-     "FC Dordrecht"
-    ],
-    "abbreviation": "DOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4426.png",
-    "display": "FC Dordrecht"
-   },
-   "away": {
-    "id": "espn:154",
-    "provider_name": "Vitesse",
-    "names": [
-     "Vitesse"
-    ],
-    "abbreviation": "VIT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
-    "display": "Vitesse"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-27T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401876061",
-   "kind": "match",
-   "start": "2026-11-27T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:3731",
-    "provider_name": "VVV-Venlo",
-    "names": [
-     "VVV Venlo",
-     "VVV-Venlo"
-    ],
-    "abbreviation": "VVV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3731.png",
-    "display": "VVV-Venlo"
-   },
-   "away": {
-    "id": "espn:155",
-    "provider_name": "RKC Waalwijk",
-    "names": [
-     "RKC Waalwijk"
-    ],
-    "abbreviation": "RKC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/155.png",
-    "display": "RKC Waalwijk"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-27T19:00:00Z",
-     "videos": []
     }
    ]
   },
@@ -7587,6 +7436,119 @@
    ]
   },
   {
+   "id": "espn:401875831",
+   "kind": "match",
+   "start": "2026-12-07T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:18278",
+    "provider_name": "Jong FC Utrecht",
+    "names": [
+     "Jong FC Utrecht",
+     "Jong Utrecht"
+    ],
+    "abbreviation": "JUT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18278.png",
+    "display": "Jong FC Utrecht"
+   },
+   "away": {
+    "id": "espn:5291",
+    "provider_name": "Almere City",
+    "names": [
+     "Almere City"
+    ],
+    "abbreviation": "ALM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
+    "display": "Almere City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-07T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875832",
+   "kind": "match",
+   "start": "2026-12-07T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:18748",
+    "provider_name": "Jong AZ",
+    "names": [
+     "Jong AZ"
+    ],
+    "abbreviation": "JAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18748.png",
+    "display": "Jong AZ"
+   },
+   "away": {
+    "id": "espn:3728",
+    "provider_name": "TOP Oss",
+    "names": [
+     "TOP Oss"
+    ],
+    "abbreviation": "TOP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3728.png",
+    "display": "TOP Oss"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-07T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875834",
+   "kind": "match",
+   "start": "2026-12-07T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:4426",
+    "provider_name": "FC Dordrecht",
+    "names": [
+     "Dordrecht",
+     "FC Dordrecht"
+    ],
+    "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4426.png",
+    "display": "FC Dordrecht"
+   },
+   "away": {
+    "id": "espn:154",
+    "provider_name": "Vitesse",
+    "names": [
+     "Vitesse"
+    ],
+    "abbreviation": "VIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+    "display": "Vitesse"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-07T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401876068",
    "kind": "match",
    "start": "2026-12-07T19:00:00Z",
@@ -7619,6 +7581,44 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401876061",
+   "kind": "match",
+   "start": "2026-12-08T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3731",
+    "provider_name": "VVV-Venlo",
+    "names": [
+     "VVV Venlo",
+     "VVV-Venlo"
+    ],
+    "abbreviation": "VVV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3731.png",
+    "display": "VVV-Venlo"
+   },
+   "away": {
+    "id": "espn:155",
+    "provider_name": "RKC Waalwijk",
+    "names": [
+     "RKC Waalwijk"
+    ],
+    "abbreviation": "RKC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/155.png",
+    "display": "RKC Waalwijk"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-08T17:45:00Z",
      "videos": []
     }
    ]

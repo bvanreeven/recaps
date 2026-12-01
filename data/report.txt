@@ -16,12 +16,7 @@ voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-11-25 Sjachtar Donetsk - Fenerbahce  [espn:401915375]
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
     ... and 73 older
-voetbal/premier-league/2026-27: 56 with video, 59 played without video
-    - 2026-10-31 Brentford - Nottingham Forest  [espn:401879249]
-    - 2026-10-31 AFC Bournemouth - Leeds United  [espn:401879251]
-    - 2026-11-06 Everton - Coventry City  [espn:401879242]
-    - 2026-11-07 Leeds United - Tottenham Hotspur  [espn:401878758]
-    - 2026-11-07 Fulham - Newcastle United  [espn:401879241]
+voetbal/premier-league/2026-27: 56 with video, 64 played without video
     - 2026-11-08 Ipswich Town - AFC Bournemouth  [espn:401878759]
     - 2026-11-08 Brighton - Brentford  [espn:401879244]
     - 2026-11-21 Manchester City - Fulham  [espn:401879233]
@@ -32,7 +27,12 @@ voetbal/premier-league/2026-27: 56 with video, 59 played without video
     - 2026-11-23 Brentford - Everton  [espn:401879237]
     - 2026-11-28 Leeds United - Coventry City  [espn:401879227]
     - 2026-11-28 Ipswich Town - Aston Villa  [espn:401878752]
-    ... and 44 older
+    - 2026-11-29 Everton - Liverpool  [espn:401879229]
+    - 2026-11-29 Sunderland - Tottenham Hotspur  [espn:401879224]
+    - 2026-11-29 Fulham - AFC Bournemouth  [espn:401879228]
+    - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]
+    - 2026-11-29 Brighton - Newcastle United  [espn:401879231]
+    ... and 49 older
 voetbal/conference-league/2026-27: 18 with video, 312 played without video
     - 2026-11-05 AS Monaco - FC Nordsjælland  [espn:401915824]
     - 2026-11-26 Kauno Zalgiris - Riga FC  [espn:401915739]
