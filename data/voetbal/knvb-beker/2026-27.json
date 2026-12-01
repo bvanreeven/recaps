@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-01T02:03:11Z",
+ "updated": "2026-12-01T19:16:48Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -3091,7 +3091,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:155",
     "provider_name": "RKC Waalwijk",
