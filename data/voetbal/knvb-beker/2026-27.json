@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-01T19:16:48Z",
+ "updated": "2026-12-02T15:41:24Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -293,7 +293,7 @@
     "names": [
      "VV Almkerk"
     ],
-    "abbreviation": "ALMK",
+    "abbreviation": "ALM",
     "logo": "",
     "display": "VV Almkerk"
    },
@@ -359,7 +359,7 @@
      "NSVV Numansdorp",
      "Numansdorp"
     ],
-    "abbreviation": "NUMN",
+    "abbreviation": "NUM",
     "logo": "",
     "display": "NSVV Numansdorp"
    },
@@ -814,7 +814,7 @@
      "Mierlo-Hout",
      "RKSV Mierlo-Hout"
     ],
-    "abbreviation": "MIER",
+    "abbreviation": "RMH",
     "logo": "",
     "display": "RKSV Mierlo-Hout"
    },
@@ -824,7 +824,7 @@
     "names": [
      "Germania"
     ],
-    "abbreviation": "GERM",
+    "abbreviation": "GER",
     "logo": "",
     "display": "Germania"
    },
@@ -851,7 +851,7 @@
     "names": [
      "Purmersteijn"
     ],
-    "abbreviation": "PURM",
+    "abbreviation": "PUR",
     "logo": "",
     "display": "Purmersteijn"
    },
@@ -938,7 +938,7 @@
     "names": [
      "Zwaluwen '30"
     ],
-    "abbreviation": "ZWAL",
+    "abbreviation": "ZWA",
     "logo": "",
     "display": "Zwaluwen '30"
    },
@@ -1052,7 +1052,7 @@
      "RBC Roosendaal",
      "Roosendaal"
     ],
-    "abbreviation": "ROOS",
+    "abbreviation": "ROO",
     "logo": "",
     "display": "RBC Roosendaal"
    },
@@ -1544,7 +1544,7 @@
      "RBC Roosendaal",
      "Roosendaal"
     ],
-    "abbreviation": "ROOS",
+    "abbreviation": "ROO",
     "logo": "",
     "display": "RBC Roosendaal"
    },
@@ -1913,7 +1913,7 @@
     "names": [
      "Zwaluwen '30"
     ],
-    "abbreviation": "ZWAL",
+    "abbreviation": "ZWA",
     "logo": "",
     "display": "Zwaluwen '30"
    },
@@ -1923,7 +1923,7 @@
     "names": [
      "Purmersteijn"
     ],
-    "abbreviation": "PURM",
+    "abbreviation": "PUR",
     "logo": "",
     "display": "Purmersteijn"
    },
@@ -1950,7 +1950,7 @@
     "names": [
      "Germania"
     ],
-    "abbreviation": "GERM",
+    "abbreviation": "GER",
     "logo": "",
     "display": "Germania"
    },
@@ -2800,7 +2800,7 @@
     "names": [
      "Purmersteijn"
     ],
-    "abbreviation": "PURM",
+    "abbreviation": "PUR",
     "logo": "",
     "display": "Purmersteijn"
    },
@@ -3091,7 +3091,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:155",
     "provider_name": "RKC Waalwijk",
@@ -3118,7 +3118,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ZtyXvEMsVjg",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3129,7 +3134,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:8491",
     "provider_name": "AFC",
@@ -3146,7 +3151,7 @@
     "names": [
      "Purmersteijn"
     ],
-    "abbreviation": "PURM",
+    "abbreviation": "PUR",
     "logo": "",
     "display": "Purmersteijn"
    },
@@ -3155,7 +3160,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "wxHugrOyuq0",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3166,7 +3176,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:141",
     "provider_name": "NAC Breda",
@@ -3193,7 +3203,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "tOpnF3CKDT8",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3204,7 +3219,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:156",
     "provider_name": "Willem II",
@@ -3230,7 +3245,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "j-f5Hc3p47o",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3241,7 +3261,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:5291",
     "provider_name": "Almere City",
@@ -3267,7 +3287,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "bhOIrQvuSjI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3278,7 +3303,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3706",
     "provider_name": "Go Ahead Eagles",
@@ -3304,7 +3329,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-01T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "-ZzMwrnZ9QM",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

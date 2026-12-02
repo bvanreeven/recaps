@@ -50,7 +50,7 @@ voetbal/conference-league/2026-27: 18 with video, 312 played without video
     - 2026-11-26 Borac Banja Luka - Atalanta  [espn:401915806]
     - 2026-11-26 FC Nordsjælland - Panathinaikos  [espn:401915807]
     ... and 297 older
-voetbal/knvb-beker/2026-27: 26 with video, 52 played without video
+voetbal/knvb-beker/2026-27: 32 with video, 52 played without video
     - 2026-09-22 RKAV Volendam - Spakenburg  [espn:401916460]
     - 2026-09-22 FC Rijnvogels - VVSB  [espn:401916461]
     - 2026-09-22 RKSV Groene Ster - AFC  [espn:401916908]

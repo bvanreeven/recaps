@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-01T19:16:48Z",
+ "updated": "2026-12-02T15:41:24Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -4887,7 +4887,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:388",
     "provider_name": "Coventry City",

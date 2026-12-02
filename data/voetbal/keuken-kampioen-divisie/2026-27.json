@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-01T19:16:48Z",
+ "updated": "2026-12-02T15:41:24Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -6976,82 +6976,6 @@
    ]
   },
   {
-   "id": "espn:401875828",
-   "kind": "match",
-   "start": "2026-11-28T15:30:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:3707",
-    "provider_name": "FC Emmen",
-    "names": [
-     "Emmen",
-     "FC Emmen"
-    ],
-    "abbreviation": "EMM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3707.png",
-    "display": "FC Emmen"
-   },
-   "away": {
-    "id": "espn:3775",
-    "provider_name": "Helmond Sport",
-    "names": [
-     "Helmond Spor",
-     "Helmond Sport"
-    ],
-    "abbreviation": "HEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
-    "display": "Helmond Sport"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-28T15:30:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401876062",
-   "kind": "match",
-   "start": "2026-11-29T11:15:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:2727",
-    "provider_name": "FC Volendam",
-    "names": [
-     "FC Volendam"
-    ],
-    "abbreviation": "VOL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png",
-    "display": "FC Volendam"
-   },
-   "away": {
-    "id": "espn:3732",
-    "provider_name": "FC Eindhoven",
-    "names": [
-     "FC Eindhoven"
-    ],
-    "abbreviation": "EIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
-    "display": "FC Eindhoven"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-11-29T11:15:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401876063",
    "kind": "match",
    "start": "2026-11-29T15:45:00Z",
@@ -7997,6 +7921,82 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875828",
+   "kind": "match",
+   "start": "2026-12-14T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3707",
+    "provider_name": "FC Emmen",
+    "names": [
+     "Emmen",
+     "FC Emmen"
+    ],
+    "abbreviation": "EMM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3707.png",
+    "display": "FC Emmen"
+   },
+   "away": {
+    "id": "espn:3775",
+    "provider_name": "Helmond Sport",
+    "names": [
+     "Helmond Spor",
+     "Helmond Sport"
+    ],
+    "abbreviation": "HEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
+    "display": "Helmond Sport"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-14T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401876062",
+   "kind": "match",
+   "start": "2026-12-14T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2727",
+    "provider_name": "FC Volendam",
+    "names": [
+     "FC Volendam"
+    ],
+    "abbreviation": "VOL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png",
+    "display": "FC Volendam"
+   },
+   "away": {
+    "id": "espn:3732",
+    "provider_name": "FC Eindhoven",
+    "names": [
+     "FC Eindhoven"
+    ],
+    "abbreviation": "EIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
+    "display": "FC Eindhoven"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-14T19:00:00Z",
      "videos": []
     }
    ]
