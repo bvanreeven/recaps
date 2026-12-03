@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-02T15:41:24Z",
+ "updated": "2026-12-03T18:10:29Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -3345,7 +3345,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:146",
     "provider_name": "Heerenveen",
@@ -3371,7 +3371,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-02T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "24U8YH2s_QA",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3382,7 +3387,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3732",
     "provider_name": "FC Eindhoven",
@@ -3408,7 +3413,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-02T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "GFzm0gabPAo",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3419,7 +3429,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:143",
     "provider_name": "Fortuna Sittard",
@@ -3446,7 +3456,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-02T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "_bzXg6spwXY",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3457,7 +3472,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3707",
     "provider_name": "FC Emmen",
