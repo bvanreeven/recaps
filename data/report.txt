@@ -16,12 +16,7 @@ voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-11-25 Sjachtar Donetsk - Fenerbahce  [espn:401915375]
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
     ... and 73 older
-voetbal/premier-league/2026-27: 59 with video, 65 played without video
-    - 2026-11-08 Brighton - Brentford  [espn:401879244]
-    - 2026-11-21 Manchester City - Fulham  [espn:401879233]
-    - 2026-11-21 Aston Villa - Sunderland  [espn:401878756]
-    - 2026-11-21 Coventry City - Crystal Palace  [espn:401879235]
-    - 2026-11-21 AFC Bournemouth - Nottingham Forest  [espn:401879238]
+voetbal/premier-league/2026-27: 60 with video, 70 played without video
     - 2026-11-22 Hull City - Brighton  [espn:401879234]
     - 2026-11-23 Brentford - Everton  [espn:401879237]
     - 2026-11-28 Leeds United - Coventry City  [espn:401879227]
@@ -32,7 +27,12 @@ voetbal/premier-league/2026-27: 59 with video, 65 played without video
     - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]
     - 2026-11-29 Brighton - Newcastle United  [espn:401879231]
     - 2026-12-01 Coventry City - Ipswich Town  [espn:401879221]
-    ... and 50 older
+    - 2026-12-02 Liverpool - Sunderland  [espn:401879219]
+    - 2026-12-02 Hull City - Nottingham Forest  [espn:401879220]
+    - 2026-12-02 Chelsea - Crystal Palace  [espn:401879222]
+    - 2026-12-02 Aston Villa - Everton  [espn:401878751]
+    - 2026-12-02 AFC Bournemouth - Brighton  [espn:401879223]
+    ... and 55 older
 voetbal/conference-league/2026-27: 18 with video, 312 played without video
     - 2026-11-05 AS Monaco - FC Nordsjælland  [espn:401915824]
     - 2026-11-26 Kauno Zalgiris - Riga FC  [espn:401915739]
@@ -50,7 +50,7 @@ voetbal/conference-league/2026-27: 18 with video, 312 played without video
     - 2026-11-26 Borac Banja Luka - Atalanta  [espn:401915806]
     - 2026-11-26 FC Nordsjælland - Panathinaikos  [espn:401915807]
     ... and 297 older
-voetbal/knvb-beker/2026-27: 35 with video, 52 played without video
+voetbal/knvb-beker/2026-27: 38 with video, 52 played without video
     - 2026-09-22 RKAV Volendam - Spakenburg  [espn:401916460]
     - 2026-09-22 FC Rijnvogels - VVSB  [espn:401916461]
     - 2026-09-22 RKSV Groene Ster - AFC  [espn:401916908]

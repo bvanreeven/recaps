@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-03T18:10:29Z",
+ "updated": "2026-12-04T09:41:52Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -3472,7 +3472,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:3707",
     "provider_name": "FC Emmen",
@@ -3499,7 +3499,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-03T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "EpNSBBUqGZU",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3510,7 +3515,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:149",
     "provider_name": "Roda JC Kerkrade",
@@ -3538,7 +3543,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-03T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "HHkQWQlNTOg",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3549,7 +3559,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:139",
     "provider_name": "Ajax Amsterdam",
@@ -3576,7 +3586,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-03T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NT_gJl1JTRc",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
