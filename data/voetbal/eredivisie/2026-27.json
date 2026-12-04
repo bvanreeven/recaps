@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-04T09:41:52Z",
+ "updated": "2026-12-04T19:04:11Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5915,7 +5915,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3735",
     "provider_name": "Telstar",
