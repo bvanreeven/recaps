@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-05T10:41:49Z",
+ "updated": "2026-12-05T19:15:23Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5290,7 +5290,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:363",
     "provider_name": "Chelsea",
@@ -5321,53 +5321,13 @@
    ]
   },
   {
-   "id": "espn:401879210",
-   "kind": "match",
-   "start": "2026-12-05T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:360",
-    "provider_name": "Manchester United",
-    "names": [
-     "Man United",
-     "Man Utd",
-     "Manchester United"
-    ],
-    "abbreviation": "MAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "display": "Manchester United"
-   },
-   "away": {
-    "id": "espn:388",
-    "provider_name": "Coventry City",
-    "names": [
-     "Coventry",
-     "Coventry City"
-    ],
-    "abbreviation": "COV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "display": "Coventry City"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-12-05T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401879211",
    "kind": "match",
    "start": "2026-12-05T15:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:357",
     "provider_name": "Leeds United",
@@ -5406,7 +5366,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:362",
     "provider_name": "Aston Villa",
@@ -5444,7 +5404,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:349",
     "provider_name": "AFC Bournemouth",
@@ -5477,13 +5437,58 @@
    ]
   },
   {
+   "id": "espn:401879210",
+   "kind": "match",
+   "start": "2026-12-05T16:35:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "finished",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:388",
+    "provider_name": "Coventry City",
+    "names": [
+     "Coventry",
+     "Coventry City"
+    ],
+    "abbreviation": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "display": "Coventry City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2026-12-05T16:35:00Z",
+     "videos": [
+      {
+       "id": "aC9mYFgxwS8",
+       "channel": "Viaplay Sport"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "espn:401878747",
    "kind": "match",
    "start": "2026-12-05T17:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:393",
     "provider_name": "Nottingham Forest",

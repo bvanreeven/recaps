@@ -2,7 +2,7 @@
  "sport": "f1",
  "competition": "formule-1",
  "season": "2026",
- "updated": "2026-12-05T10:41:49Z",
+ "updated": "2026-12-05T19:15:23Z",
  "events": [
   {
    "id": "f1:2026:1",
@@ -1187,7 +1187,16 @@
      "id": "qualifying",
      "label": "Kwalificatie",
      "start": "2026-12-05T14:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "slwwnfLeQyM",
+       "channel": "FORMULA 1"
+      },
+      {
+       "id": "n0wOMddOtbY",
+       "channel": "Viaplay Sport"
+      }
+     ]
     },
     {
      "id": "race",

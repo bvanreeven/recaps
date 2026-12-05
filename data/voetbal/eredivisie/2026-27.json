@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-05T10:41:49Z",
+ "updated": "2026-12-05T19:15:23Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5961,7 +5961,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:156",
     "provider_name": "Willem II",
@@ -5999,7 +5999,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:151",
     "provider_name": "Sparta Rotterdam",
@@ -6038,7 +6038,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:140",
     "provider_name": "AZ Alkmaar",
