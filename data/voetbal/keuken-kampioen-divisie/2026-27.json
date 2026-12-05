@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-04T19:04:11Z",
+ "updated": "2026-12-05T01:48:44Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7025,7 +7025,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3730",
     "provider_name": "MVV Maastricht",
@@ -7053,7 +7053,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "rtdYqpqycXQ",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7064,7 +7069,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3775",
     "provider_name": "Helmond Sport",
@@ -7092,7 +7097,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Zg6FlRv9UOU",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7103,7 +7113,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:155",
     "provider_name": "RKC Waalwijk",
@@ -7129,7 +7139,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5as9SBnA3UM",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7140,7 +7155,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3728",
     "provider_name": "TOP Oss",
@@ -7166,7 +7181,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ozCgQ36-nSI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7177,7 +7197,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:154",
     "provider_name": "Vitesse",
@@ -7204,7 +7224,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "xix9r4T4m3U",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

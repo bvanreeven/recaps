@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 126 with video, 0 played without video
+voetbal/eredivisie/2026-27: 127 with video, 0 played without video
 voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-08-11 Lyon - Sparta Prague  [espn:401898000]
     - 2026-10-13 Villarreal - Napoli  [espn:401915410]
@@ -67,7 +67,7 @@ voetbal/knvb-beker/2026-27: 38 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/keuken-kampioen-divisie/2026-27: 163 with video, 1 played without video
+voetbal/keuken-kampioen-divisie/2026-27: 168 with video, 1 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
 voetbal/nations-league/2026-27: 49 with video, 107 played without video
     - 2026-11-15 Kroatië - Tsjechië  [espn:401861178]
