@@ -2,7 +2,7 @@
  "sport": "f1",
  "competition": "formule-1",
  "season": "2026",
- "updated": "2026-12-06T00:59:40Z",
+ "updated": "2026-12-06T17:52:36Z",
  "events": [
   {
    "id": "f1:2026:1",
@@ -1202,7 +1202,12 @@
      "id": "race",
      "label": "Race",
      "start": "2026-12-06T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "gYVEQWkpIMA",
+       "channel": "FORMULA 1"
+      }
+     ]
     }
    ]
   }

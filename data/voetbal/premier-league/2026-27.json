@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-06T00:59:40Z",
+ "updated": "2026-12-06T17:52:36Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5570,7 +5570,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:361",
     "provider_name": "Newcastle United",
@@ -5597,7 +5597,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-06T14:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "MZ0NoKGQ0kE",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -5608,7 +5613,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:368",
     "provider_name": "Everton",
@@ -5645,7 +5650,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:367",
     "provider_name": "Tottenham Hotspur",
