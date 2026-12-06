@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 127 with video, 0 played without video
+voetbal/eredivisie/2026-27: 131 with video, 0 played without video
 voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-08-11 Lyon - Sparta Prague  [espn:401898000]
     - 2026-10-13 Villarreal - Napoli  [espn:401915410]
@@ -16,7 +16,7 @@ voetbal/champions-league/2026-27: 92 with video, 88 played without video
     - 2026-11-25 Sjachtar Donetsk - Fenerbahce  [espn:401915375]
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
     ... and 73 older
-voetbal/premier-league/2026-27: 61 with video, 70 played without video
+voetbal/premier-league/2026-27: 62 with video, 70 played without video
     - 2026-11-22 Hull City - Brighton  [espn:401879234]
     - 2026-11-23 Brentford - Everton  [espn:401879237]
     - 2026-11-28 Leeds United - Coventry City  [espn:401879227]

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-05T19:15:23Z",
+ "updated": "2026-12-06T00:59:40Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -5988,7 +5988,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T15:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "0SiJ6AtHl8I",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -5999,7 +6004,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:151",
     "provider_name": "Sparta Rotterdam",
@@ -6027,7 +6032,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Z0VBzelxAWY",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "xKwYA96x0uc",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6038,7 +6052,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:140",
     "provider_name": "AZ Alkmaar",
@@ -6066,7 +6080,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "hepgwXw6IWc",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "qOI66DxDeV0",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6077,7 +6100,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:143",
     "provider_name": "Fortuna Sittard",
@@ -6104,7 +6127,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "CAz0URez5vQ",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "4tLeEJvsZOc",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

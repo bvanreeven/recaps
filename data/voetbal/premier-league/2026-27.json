@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-05T19:15:23Z",
+ "updated": "2026-12-06T00:59:40Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5488,7 +5488,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:393",
     "provider_name": "Nottingham Forest",
@@ -5527,7 +5527,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:337",
     "provider_name": "Brentford",
@@ -5554,7 +5554,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "hxxcrD2Ie04",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
