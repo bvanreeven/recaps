@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-06T17:52:36Z",
+ "updated": "2026-12-07T00:13:40Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5650,7 +5650,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:367",
     "provider_name": "Tottenham Hotspur",
@@ -5677,7 +5677,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-06T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "zTVIi_ODO_A",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },

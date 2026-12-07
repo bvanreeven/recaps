@@ -2,7 +2,7 @@
  "sport": "f1",
  "competition": "formule-1",
  "season": "2026",
- "updated": "2026-12-06T17:52:36Z",
+ "updated": "2026-12-07T00:13:40Z",
  "events": [
   {
    "id": "f1:2026:1",
@@ -1206,6 +1206,10 @@
       {
        "id": "gYVEQWkpIMA",
        "channel": "FORMULA 1"
+      },
+      {
+       "id": "Kla2tWNM2go",
+       "channel": "Viaplay Sport"
       }
      ]
     }
