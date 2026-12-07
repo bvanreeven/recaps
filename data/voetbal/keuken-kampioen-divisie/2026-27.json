@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-07T08:16:15Z",
+ "updated": "2026-12-07T21:57:44Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7406,7 +7406,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:18278",
     "provider_name": "Jong FC Utrecht",
@@ -7444,7 +7444,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:18748",
     "provider_name": "Jong AZ",
@@ -7481,7 +7481,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:4426",
     "provider_name": "FC Dordrecht",
@@ -7519,7 +7519,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:9983",
     "provider_name": "Jong PSV",
