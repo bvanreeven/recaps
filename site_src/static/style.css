@@ -301,6 +301,7 @@ button { font: inherit; cursor: pointer; }
 
 .over { display: none !important; }
 .match .pending.future { visibility: hidden; }
+.match.off .pending { display: none; }
 .match .actions:has(.pending.future) { display: none; }
 
 .weekend {
@@ -393,7 +394,7 @@ button { font: inherit; cursor: pointer; }
 .league-rows .more { display: block; width: 100%; border: none; border-top: 1px solid var(--line); background: transparent; color: var(--muted); padding: 10px 18px; font-size: 13px; font-weight: 600; text-align: left; }
 .league-rows .more:hover { color: var(--accent); }
 
-.season-line { color: var(--muted); margin: -4px 0 16px; }
+.season-line { color: var(--muted); margin: 4px 0 16px; }
 
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 28px 0 8px; }
 .section-head h2 { margin: 0; }
@@ -639,14 +640,13 @@ footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px
 }
 
 @media (max-width: 520px) {
-  .match { grid-template-columns: 40px 1fr; }
-  .hub-row { grid-template-columns: 52px 1fr; }
+  .match { grid-template-columns: 40px minmax(0, 1fr) auto; }
+  .hub-row { grid-template-columns: 52px minmax(0, 1fr) auto; }
   .hub-row time { font-size: 12px; line-height: 1.3; }
   .hub-row time span { display: block; }
   .month-long { display: none; }
   .month-short { display: inline; }
   .league, .league.size-small { grid-column: span 6; }
-  .match .actions { grid-column: 2; justify-content: flex-start; }
   .top-inner { gap: 10px; }
   .brand-text { display: none; }
   .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
@@ -664,4 +664,72 @@ footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px
   .page-head-inner:has(.club-search) { flex-wrap: wrap; }
   .club-search { width: 100%; order: 3; }
   .club-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  :root { --header-h: 52px; }
+  .top-inner, .subnav-inner, .page-head-inner { padding-left: 10px; padding-right: 10px; }
+  .brand-mark { width: 32px; height: 32px; }
+  .tabs a { padding: 5px 10px; }
+  .theme-toggle { width: 32px; height: 32px; }
+  .subnav-inner { padding-top: 5px; padding-bottom: 5px; }
+  .page-head-inner { padding-top: 8px; padding-bottom: 8px; }
+
+  main { padding: 0 0 24px; }
+  .play-label.generic { display: none; }
+  main > h1, main > p, main > .empty, .section-head, .stage > h2, .club-section h2, .feature .kicker { padding-left: 10px; padding-right: 10px; }
+  h2 { font-size: 16px; margin: 18px 0 6px; }
+  .section-head { margin: 18px 0 6px; }
+  .season-line { margin: 8px 0; font-size: 13px; }
+
+  .leagues { gap: 0; }
+  .league, .day h3, .match, .weekend, .fixture, .tile, .club-tile {
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+  }
+  .league + .league { border-top: none; }
+  .league.size-large { border-top-width: 3px; }
+  .league:hover { box-shadow: none; }
+  .league-head, .size-large .league-head, .size-small .league-head { gap: 10px; padding: 10px 10px 6px; }
+  .league-logo, .size-large .league-logo { width: 40px; height: 40px; }
+  .size-small .league-logo { width: 32px; height: 32px; }
+  .size-large .league-name { font-size: 18px; }
+  .league-name { font-size: 16px; }
+  .league-facts, .size-large .league-facts, .size-small .league-facts { padding: 0 10px 10px; gap: 2px; }
+  .league-facts dt { width: 84px; }
+  .league-rows .match { padding: 8px 10px; }
+  .league-rows .more { padding: 8px 10px; }
+
+  .day { margin: 0; }
+  .day + .day { margin-top: 6px; }
+  .day h3 { padding: 10px 10px 6px; font-size: 14px; }
+  .day > .match:last-child { border-radius: 0; }
+  .match { gap: 10px; padding: 8px 10px; }
+  .match .teams { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+  .match .home, .match .away { display: flex; align-items: flex-start; white-space: normal; line-height: 20px; overflow-wrap: anywhere; }
+  .match .crest { flex: none; margin-top: 0; vertical-align: 0; }
+  .match .crest-none { margin-top: 6px; }
+  .match .dash { display: none; }
+  .match .tag { margin: 0; }
+  .match.off .teams { text-decoration: none; }
+  .match.off .home, .match.off .away { text-decoration: line-through; }
+  .match a.comp { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .match a.comp .comp-logo { display: inline-grid; margin-right: 5px; vertical-align: -2px; }
+  .match .actions { flex-direction: column; align-items: stretch; flex-wrap: nowrap; gap: 4px; }
+  .match .actions .play, .match .actions .alt { text-align: center; }
+  .match .actions .alt { padding: 2px 10px; }
+
+  .weekend { margin: 0; padding: 10px; }
+  .weekend + .weekend { border-top: none; }
+  .features { gap: 0; grid-template-columns: 1fr; }
+  .fixture { padding: 10px; }
+
+  .tiles, .club-grid { gap: 0; }
+  .tile, .club-tile { border-top: none; }
+  .tiles, .club-grid { border-top: 1px solid var(--line); }
+  .tile, .club-tile { box-shadow: 1px 0 0 var(--line); }
+  .club-tile:hover { transform: none; box-shadow: 1px 0 0 var(--line); }
+  .club-section { margin: 14px 0 0; }
+  .club-section h2 { margin-bottom: 6px; }
+
+  footer { padding: 16px 10px 24px; }
 }

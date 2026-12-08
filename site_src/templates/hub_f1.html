@@ -8,7 +8,6 @@
 {% endif %}
 {% endmacro %}
 {% block content %}
-<h1>{{ current_sport.name }}</h1>
 {% for entry in entries %}
 <p class="season-line">
   Seizoen {{ entry.season_id|season_label }}

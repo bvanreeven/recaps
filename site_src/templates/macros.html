@@ -11,13 +11,13 @@
 <img class="logo-dark" src="{{ root }}static/logos/{{ competition_id }}-dark.png" alt="" width="128" height="128">
 {% endmacro %}
 
-{% macro video_link(video, text, cls="play") %}
-<a class="{{ cls }}" href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener" data-video="{{ video.id }}" title="{{ video.channel }} · opent op YouTube">{{ text }}</a>
+{% macro video_link(video, text, cls="play", label="") %}
+<a class="{{ cls }}" href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener" data-video="{{ video.id }}" title="{{ video.channel }} · opent op YouTube">{% if label %}▶ <span class="play-label{% if label == "Samenvatting" %} generic{% endif %}">{{ label }} · </span>{% endif %}{{ text }}</a>
 {% endmacro %}
 
 {% macro session_actions(session, text) %}
 {% if session.videos %}
-{{ video_link(session.videos[0], "▶ " ~ text ~ " · " ~ session.videos[0].channel|short_channel) }}
+{{ video_link(session.videos[0], session.videos[0].channel|short_channel, "play", text) }}
 {% for alt in session.videos[1:] %}{{ video_link(alt, alt.channel|short_channel, "alt") }}{% endfor %}
 {% else %}
 <span class="pending" data-start="{{ session.start }}">{{ text }}</span>
