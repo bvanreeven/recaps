@@ -12,6 +12,7 @@ pin:
   7CtoIEdzGHw: voetbal/keuken-kampioen-divisie/2026-27/espn:401875946  # no dash between the teams
   VMhrG5PRQPs: voetbal/keuken-kampioen-divisie/2026-27/espn:401875943  # title omits "Samenvatting"
   lBeOo3BFBA4: voetbal/keuken-kampioen-divisie/2026-27/espn:401875944  # title omits "Samenvatting"
+  B0h3KUL4T0w: voetbal/eredivisie/2026-27/espn:401875521  # title says "Eredivisie 2026" instead of 26/27
 
 ignore: []
 #  - abc123XYZ00
