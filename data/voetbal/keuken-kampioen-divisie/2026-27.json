@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-07T21:57:44Z",
+ "updated": "2026-12-08T07:42:46Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7433,7 +7433,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "hW1daWTHTKI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7470,7 +7475,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "bbBee8szytM",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7508,7 +7518,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "v-vFmn40gkM",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7545,7 +7560,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "9HLL6JMa69U",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

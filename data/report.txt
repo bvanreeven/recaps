@@ -67,7 +67,7 @@ voetbal/knvb-beker/2026-27: 38 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/keuken-kampioen-divisie/2026-27: 171 with video, 2 played without video
+voetbal/keuken-kampioen-divisie/2026-27: 175 with video, 2 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
     - 2026-12-06 FC Den Bosch - Jong Ajax  [espn:401875827]
 voetbal/nations-league/2026-27: 49 with video, 107 played without video
