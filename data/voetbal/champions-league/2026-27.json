@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-08T20:27:20Z",
+ "updated": "2026-12-08T20:57:51Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -7390,7 +7390,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "TMo_CQKk1D8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },

@@ -1,5 +1,5 @@
 voetbal/eredivisie/2026-27: 134 with video, 0 played without video
-voetbal/champions-league/2026-27: 93 with video, 88 played without video
+voetbal/champions-league/2026-27: 94 with video, 88 played without video
     - 2026-08-11 Lyon - Sparta Prague  [espn:401898000]
     - 2026-10-13 Villarreal - Napoli  [espn:401915410]
     - 2026-10-14 Slovan Bratislava - VfB Stuttgart  [espn:401915405]
