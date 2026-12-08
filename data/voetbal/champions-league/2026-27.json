@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-08T07:42:46Z",
+ "updated": "2026-12-08T20:27:20Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -7363,7 +7363,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:510",
     "provider_name": "Viking FK",
@@ -7401,7 +7401,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:102",
     "provider_name": "Villarreal",
@@ -7428,7 +7428,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "SyTSHbxZXGY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7439,7 +7444,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:132",
     "provider_name": "Bayern Munich",
@@ -7479,7 +7484,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:83",
     "provider_name": "Barcelona",
@@ -7518,7 +7523,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:362",
     "provider_name": "Aston Villa",
@@ -7558,7 +7563,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:114",
     "provider_name": "Napoli",
@@ -7595,7 +7600,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:104",
     "provider_name": "AS Roma",
@@ -7634,7 +7639,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:887",
     "provider_name": "AEK Athens",
@@ -7672,7 +7677,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:360",
     "provider_name": "Manchester United",
