@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-09T05:45:35Z",
+ "updated": "2026-12-09T20:58:02Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -7746,7 +7746,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:521",
     "provider_name": "Slovan Bratislava",
@@ -7786,7 +7786,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:244",
     "provider_name": "Real Betis",
@@ -7824,7 +7824,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:4411",
     "provider_name": "LASK Linz",
@@ -7861,7 +7861,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:134",
     "provider_name": "VfB Stuttgart",
@@ -7899,7 +7899,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:148",
     "provider_name": "PSV Eindhoven",
@@ -7938,7 +7938,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
@@ -7975,7 +7975,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:124",
     "provider_name": "Borussia Dortmund",
@@ -8015,7 +8015,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:364",
     "provider_name": "Liverpool",
@@ -8052,7 +8052,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:175",
     "provider_name": "Lens",
