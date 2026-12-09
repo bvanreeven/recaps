@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-08T20:57:51Z",
+ "updated": "2026-12-09T05:45:35Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -7449,7 +7449,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:132",
     "provider_name": "Bayern Munich",
@@ -7478,7 +7478,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "YeFMCq8ylh8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7489,7 +7494,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:83",
     "provider_name": "Barcelona",
@@ -7517,7 +7522,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "PAWNXSxj0eE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7528,7 +7538,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:362",
     "provider_name": "Aston Villa",
@@ -7557,7 +7567,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "0Z4gCRR_joU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7568,7 +7583,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:114",
     "provider_name": "Napoli",
@@ -7605,7 +7620,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:104",
     "provider_name": "AS Roma",
@@ -7633,7 +7648,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "yti1dmtlXH4",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7644,7 +7664,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:887",
     "provider_name": "AEK Athens",
@@ -7682,7 +7702,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:360",
     "provider_name": "Manchester United",
@@ -7710,7 +7730,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Y3alZ2lPWN8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
