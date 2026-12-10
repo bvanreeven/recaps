@@ -1,7 +1,5 @@
 voetbal/eredivisie/2026-27: 134 with video, 0 played without video
-voetbal/champions-league/2026-27: 99 with video, 88 played without video
-    - 2026-08-11 Lyon - Sparta Prague  [espn:401898000]
-    - 2026-10-13 Villarreal - Napoli  [espn:401915410]
+voetbal/champions-league/2026-27: 106 with video, 90 played without video
     - 2026-10-14 Slovan Bratislava - VfB Stuttgart  [espn:401915405]
     - 2026-10-14 Sjachtar Donetsk - AEK Athene  [espn:401915406]
     - 2026-10-20 VfB Stuttgart - Atlético Madrid  [espn:401915392]
@@ -15,7 +13,9 @@ voetbal/champions-league/2026-27: 99 with video, 88 played without video
     - 2026-11-24 RB Leipzig - Lens  [espn:401915299]
     - 2026-11-25 Sjachtar Donetsk - Fenerbahce  [espn:401915375]
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
-    ... and 73 older
+    - 2026-12-08 Napoli - Club Brugge  [espn:401915287]
+    - 2026-12-08 AEK Athene - Galatasaray  [espn:401915289]
+    ... and 75 older
 voetbal/premier-league/2026-27: 64 with video, 76 played without video
     - 2026-11-29 Fulham - AFC Bournemouth  [espn:401879228]
     - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]

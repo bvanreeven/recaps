@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-09T20:58:02Z",
+ "updated": "2026-12-10T09:37:38Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -7775,7 +7775,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "gpZ9IDszG4Q",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7813,7 +7818,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Q2kxh-d9koI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7824,7 +7834,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:4411",
     "provider_name": "LASK Linz",
@@ -7850,7 +7860,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "KjgX_h6oFHY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7861,7 +7876,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:134",
     "provider_name": "VfB Stuttgart",
@@ -7899,7 +7914,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:148",
     "provider_name": "PSV Eindhoven",
@@ -7927,7 +7942,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "nmH8naih_wo",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7938,7 +7958,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
@@ -7964,7 +7984,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "8lWmTgIUS3A",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -7975,7 +8000,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:124",
     "provider_name": "Borussia Dortmund",
@@ -8004,7 +8029,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "4s4IRDS64pc",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -8015,7 +8045,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:364",
     "provider_name": "Liverpool",
@@ -8041,7 +8071,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-09T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "FjvJTbuHa4Q",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -8052,7 +8087,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:175",
     "provider_name": "Lens",
