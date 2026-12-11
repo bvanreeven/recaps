@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-11T03:27:46Z",
+ "updated": "2026-12-11T20:53:34Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7619,7 +7619,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:18748",
     "provider_name": "Jong AZ",
@@ -7656,7 +7656,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:10597",
     "provider_name": "Jong Ajax",
@@ -7694,7 +7694,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3708",
     "provider_name": "Heracles Almelo",
@@ -7732,7 +7732,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:144",
     "provider_name": "De Graafschap",
@@ -7770,7 +7770,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3707",
     "provider_name": "FC Emmen",
@@ -7808,7 +7808,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:5291",
     "provider_name": "Almere City",
@@ -7846,7 +7846,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:18278",
     "provider_name": "Jong FC Utrecht",
@@ -7884,7 +7884,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:149",
     "provider_name": "Roda JC Kerkrade",
@@ -7922,7 +7922,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3728",
     "provider_name": "TOP Oss",
@@ -7959,7 +7959,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:154",
     "provider_name": "Vitesse",
