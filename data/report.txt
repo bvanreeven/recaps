@@ -1,7 +1,5 @@
 voetbal/eredivisie/2026-27: 134 with video, 0 played without video
-voetbal/champions-league/2026-27: 106 with video, 90 played without video
-    - 2026-10-14 Slovan Bratislava - VfB Stuttgart  [espn:401915405]
-    - 2026-10-14 Sjachtar Donetsk - AEK Athene  [espn:401915406]
+voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-10-20 VfB Stuttgart - Atlético Madrid  [espn:401915392]
     - 2026-10-20 Napoli - Bodø/Glimt  [espn:401915400]
     - 2026-10-21 Club Brugge - Lens  [espn:401915388]
@@ -15,7 +13,9 @@ voetbal/champions-league/2026-27: 106 with video, 90 played without video
     - 2026-11-25 Inter - VfB Stuttgart  [espn:401915376]
     - 2026-12-08 Napoli - Club Brugge  [espn:401915287]
     - 2026-12-08 AEK Athene - Galatasaray  [espn:401915289]
-    ... and 75 older
+    - 2026-12-09 VfB Stuttgart - Lille  [espn:401915365]
+    - 2026-12-09 Lens - Bodø/Glimt  [espn:401915370]
+    ... and 77 older
 voetbal/premier-league/2026-27: 64 with video, 76 played without video
     - 2026-11-29 Fulham - AFC Bournemouth  [espn:401879228]
     - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]
@@ -33,7 +33,7 @@ voetbal/premier-league/2026-27: 64 with video, 76 played without video
     - 2026-12-05 Nottingham Forest - Brighton  [espn:401878747]
     - 2026-12-06 Everton - Fulham  [espn:401879212]
     ... and 61 older
-voetbal/conference-league/2026-27: 18 with video, 312 played without video
+voetbal/conference-league/2026-27: 21 with video, 312 played without video
     - 2026-11-05 AS Monaco - FC Nordsjælland  [espn:401915824]
     - 2026-11-26 Kauno Zalgiris - Riga FC  [espn:401915739]
     - 2026-11-26 SK Brann - AGF  [espn:401915808]

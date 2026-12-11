@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "conference-league",
  "season": "2026-27",
- "updated": "2026-12-10T09:37:38Z",
+ "updated": "2026-12-11T03:27:46Z",
  "events": [
   {
    "id": "espn:401877789",
@@ -12595,7 +12595,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2528",
     "provider_name": "Kairat Almaty",
@@ -12622,7 +12622,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-10T15:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NZdEFet9WCU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -12633,7 +12638,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:126",
     "provider_name": "SC Freiburg",
@@ -12671,7 +12676,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:19246",
     "provider_name": "Riga FC",
@@ -12708,7 +12713,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:8169",
     "provider_name": "KuPS Kuopio",
@@ -12745,7 +12750,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2922",
     "provider_name": "Getafe",
@@ -12782,7 +12787,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:997",
     "provider_name": "Trabzonspor",
@@ -12819,7 +12824,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:620",
     "provider_name": "SK Brann",
@@ -12856,7 +12861,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:17856",
     "provider_name": "Lincoln Red Imps",
@@ -12895,7 +12900,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:20025",
     "provider_name": "Iberia 1999",
@@ -12935,7 +12940,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:909",
     "provider_name": "F.C. København",
@@ -12975,7 +12980,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:20301",
     "provider_name": "Mjällby AIF",
@@ -13013,7 +13018,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:21943",
     "provider_name": "Egnatia",
@@ -13050,7 +13055,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:936",
     "provider_name": "Sint-Truidense",
@@ -13077,7 +13082,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-10T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "UtKQMVqYgsY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -13088,7 +13098,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:331",
     "provider_name": "Brighton & Hove Albion",
@@ -13127,7 +13137,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:489",
     "provider_name": "Hajduk Split",
@@ -13165,7 +13175,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:262",
     "provider_name": "Heart of Midlothian",
@@ -13204,7 +13214,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3024",
     "provider_name": "FC Thun",
@@ -13241,7 +13251,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:7853",
     "provider_name": "AGF",
@@ -13267,7 +13277,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-10T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "cW_DjDlHi28",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
