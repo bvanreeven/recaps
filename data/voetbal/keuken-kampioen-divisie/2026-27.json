@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-11T20:53:34Z",
+ "updated": "2026-12-12T11:06:27Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -7619,7 +7619,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:18748",
     "provider_name": "Jong AZ",
@@ -7645,7 +7645,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "R72DT75lnw0",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7656,7 +7661,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:10597",
     "provider_name": "Jong Ajax",
@@ -7683,7 +7688,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "mE0ND2UMu-I",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7694,7 +7704,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:3708",
     "provider_name": "Heracles Almelo",
@@ -7721,7 +7731,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "RnFpYJRHALQ",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7732,7 +7747,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:144",
     "provider_name": "De Graafschap",
@@ -7759,7 +7774,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Th2uCQFeaEQ",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7770,7 +7790,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:3707",
     "provider_name": "FC Emmen",
@@ -7797,7 +7817,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "yrK9Xj91wkU",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7808,7 +7833,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:5291",
     "provider_name": "Almere City",
@@ -7835,7 +7860,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "CtnoHi-u-YU",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7846,7 +7876,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:18278",
     "provider_name": "Jong FC Utrecht",
@@ -7873,7 +7903,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Rz-yXevKe4c",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7884,7 +7919,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:149",
     "provider_name": "Roda JC Kerkrade",
@@ -7911,7 +7946,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "JWxI-6VckPg",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7922,7 +7962,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:3728",
     "provider_name": "TOP Oss",
@@ -7948,7 +7988,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "RajQujlCOxE",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -7959,7 +8004,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:154",
     "provider_name": "Vitesse",
@@ -7986,7 +8031,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NwV5KbTRNYc",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
