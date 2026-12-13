@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-13T02:55:19Z",
+ "updated": "2026-12-13T17:41:39Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5855,7 +5855,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:366",
     "provider_name": "Sunderland",
@@ -5893,7 +5893,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:331",
     "provider_name": "Brighton & Hove Albion",
@@ -5931,7 +5931,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
@@ -5958,7 +5958,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T14:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "VSfCOpNezGU",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -5969,7 +5974,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:388",
     "provider_name": "Coventry City",

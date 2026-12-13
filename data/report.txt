@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 137 with video, 0 played without video
+voetbal/eredivisie/2026-27: 140 with video, 0 played without video
 voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-10-20 VfB Stuttgart - Atlético Madrid  [espn:401915392]
     - 2026-10-20 Napoli - Bodø/Glimt  [espn:401915400]
@@ -16,7 +16,7 @@ voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-12-09 VfB Stuttgart - Lille  [espn:401915365]
     - 2026-12-09 Lens - Bodø/Glimt  [espn:401915370]
     ... and 77 older
-voetbal/premier-league/2026-27: 66 with video, 76 played without video
+voetbal/premier-league/2026-27: 67 with video, 76 played without video
     - 2026-11-29 Fulham - AFC Bournemouth  [espn:401879228]
     - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]
     - 2026-11-29 Brighton - Newcastle United  [espn:401879231]
