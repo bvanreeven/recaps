@@ -100,7 +100,7 @@ The build includes rounds from 21 days back to 8 days ahead.
 ### Following
 
 Every competition page, the Formula 1 page and every club page has a **Volgen** button; the
-competitions page has a star per competition. **Nieuw** shows followed competitions (all by
+competitions page has a star per competition and the clubs overview a star per club. **Nieuw** shows followed competitions (all by
 default) and, from other competitions, the matches of followed clubs.
 
 ### Competitions, clubs and navigation
