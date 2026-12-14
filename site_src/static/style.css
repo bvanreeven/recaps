@@ -63,6 +63,8 @@ body::before {
 }
 
 .sport-voetbal { --bg-art: url("bg/pitch.svg"); }
+.site-wide { --tint: var(--accent); }
+body.site-wide::before { content: none; }
 .sport-f1 { --bg-art: url("bg/circuit.svg"); }
 
 .top {
@@ -630,6 +632,85 @@ a.fixture-team:hover .fixture-name { color: var(--accent); }
 .club-tile-comps { display: flex; gap: 5px; }
 .club-tile-comps .comp-logo { width: 16px; height: 16px; }
 
+.watch-section { margin: 8px 0 22px; }
+.watch-section h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.watch-section .count, .comp-group .count {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.watch-cards { display: grid; gap: 10px; }
+.watch-cards[data-unsorted]:empty { display: none; }
+
+.watch-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.watch-card summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  list-style: none;
+  cursor: pointer;
+}
+.watch-card summary::-webkit-details-marker { display: none; }
+.watch-card summary::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 4px 3px 2px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+.watch-card[open] summary::after { transform: rotate(-135deg); margin-bottom: -3px; }
+.watch-card summary:hover .watch-name { color: var(--accent); }
+.watch-logo { flex: none; display: grid; place-items: center; width: 36px; height: 36px; }
+.watch-logo img { width: 100%; height: 100%; object-fit: contain; }
+.watch-logo .flag { width: 30px; height: 22px; margin: 0; }
+.watch-title { flex: 1; min-width: 0; display: grid; line-height: 1.3; }
+.watch-name { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+.watch-sub { font-weight: 600; color: var(--muted); }
+.watch-meta { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.watch-badge {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.watch-badge[data-state="nieuw"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 700; }
+.watch-badge[data-state="onderweg"] { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.watch-badge[data-state="gezien"] { color: var(--watched); }
+.watch-card[data-section="gezien"], .watch-card[data-section="binnenkort"] { border-left-color: var(--line); }
+.watch-card[data-section="eerder"] { border-left-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.watch-rows .match { border: none; border-top: 1px solid var(--line); background: transparent; padding: 9px 14px; }
+.watch-row:has(.play.watched) .teams { color: var(--muted); }
+.watch-link {
+  display: block;
+  padding: 9px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.watch-link:hover { color: var(--accent); }
+
 footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px 16px 40px; }
 
 @media (max-width: 1080px) {
@@ -679,6 +760,17 @@ footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px
   h2 { font-size: 16px; margin: 18px 0 6px; }
   .section-head { margin: 18px 0 6px; }
   .season-line { margin: 8px 0; font-size: 13px; }
+
+  .watch-section { margin: 6px 0 14px; }
+  .watch-section h2 { padding: 0 10px; margin-bottom: 6px; }
+  .watch-cards { gap: 0; }
+  .watch-card { border-radius: 0; border-right: none; border-left-width: 3px; }
+  .watch-card + .watch-card { border-top: none; }
+  .watch-card summary { gap: 10px; padding: 10px; }
+  .watch-logo { width: 30px; height: 30px; }
+  .watch-name { font-size: 15px; }
+  .watch-rows .match { padding: 8px 10px; }
+  .watch-link { padding: 8px 10px; }
 
   .leagues { gap: 0; }
   .league, .day h3, .match, .weekend, .fixture, .tile, .club-tile {

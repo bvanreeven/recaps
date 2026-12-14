@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "macros.html" import watch_card with context %}
+{% block content %}
+<div class="watchlist" data-watchlist>
+  {% for key, label in sections %}
+  <section class="watch-section" data-section="{{ key }}" hidden>
+    <h2>{{ label }} <span class="count"></span></h2>
+    <div class="watch-cards"></div>
+  </section>
+  {% endfor %}
+  <div class="watch-cards" data-unsorted>
+    {% for card in cards %}{{ watch_card(card) }}{% endfor %}
+  </div>
+  <p class="empty watch-empty" hidden>Er zijn nu geen samenvattingen.</p>
+</div>
+{% endblock %}

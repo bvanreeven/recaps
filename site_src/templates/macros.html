@@ -72,7 +72,9 @@
 {% endmacro %}
 
 {% macro nav_icon(key) %}
-{% if key == "clubs" %}
+{% if key == "home" %}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg>
+{% elif key == "clubs" %}
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.5 2.7v5.8c0 4.6-3.1 8.4-7.5 9.9-4.4-1.5-7.5-5.3-7.5-9.9V5.5z"/><path d="M12 7.5v9M8 11.5h8"/></svg>
 {% endif %}
 {% endmacro %}
@@ -115,4 +117,43 @@
   </span>
   <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
 </div>
+{% endmacro %}
+
+{% macro watch_card(card) %}
+<details class="watch-card sport-{{ card.sport.id }}" open data-competition="{{ card.competition.id }}">
+  <summary>
+    <span class="watch-logo">{% if card.kind == "weekend" %}{{ flag(card.event.country_code) }}{% elif card.logo %}{{ logo(root, card.competition.id) }}{% endif %}</span>
+    <span class="watch-title">
+      <span class="watch-name">{{ card.competition.name }}{% if card.kind == "weekend" %}<span class="watch-sub"> · {{ card.event.name }}</span>{% elif card.stage %}<span class="watch-sub"> · {{ card.stage }}</span>{% endif %}</span>
+      <span class="watch-meta">{{ card.start|date_range(card.end) }}<span class="watch-progress"></span></span>
+    </span>
+    <span class="watch-badge" hidden></span>
+  </summary>
+  <div class="watch-rows">
+    {% if card.kind == "weekend" %}
+    {% for session in card.event.sessions %}
+    <div class="match hub-row watch-row" data-start="{{ session.start }}" data-videos="{{ [session]|video_ids }}">
+      <time datetime="{{ session.start }}"><span class="hub-date">{{ session.start|short_date }}</span> <span class="hub-time">{{ session.start|local_time }}</span></time>
+      <span class="teams">{{ session.label }}</span>
+      <span class="actions">{{ session_actions(session, session.label) }}</span>
+    </div>
+    {% endfor %}
+    {% else %}
+    {% for event in card.events %}
+    {% set off = event.status in ['postponed', 'cancelled', 'abandoned'] %}
+    <div class="match hub-row watch-row{% if off %} off{% endif %}" data-start="{{ event.start }}" data-videos="{{ event.sessions|video_ids }}" data-clubs="{{ event.home.id }} {{ event.away.id }}"{% if off %} data-off{% endif %}>
+      <time datetime="{{ event.start }}"><span class="hub-date">{{ event.start|short_date }}</span> <span class="hub-time">{{ event.start|local_time }}</span></time>
+      <span class="teams">
+        {% if event.stage and event.stage != card.stage %}<small class="comp">{{ event.stage }}</small>{% endif %}
+        {{ team_name(event.home, "home") }}<span class="dash">–</span>{{ team_name(event.away, "away") }}
+        {% if event.leg %}<small class="tag">{{ LEGS.get(event.leg, event.leg) }}</small>{% endif %}
+        {% if event.status == 'postponed' %}<small class="tag">uitgesteld</small>{% elif event.status in ['cancelled', 'abandoned'] %}<small class="tag">afgelast</small>{% endif %}
+      </span>
+      <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
+    </div>
+    {% endfor %}
+    {% endif %}
+  </div>
+  <a class="watch-link" href="{{ root }}{{ card.url }}">{{ "Naar het weekend" if card.kind == "weekend" else "Hele programma" }} →</a>
+</details>
 {% endmacro %}

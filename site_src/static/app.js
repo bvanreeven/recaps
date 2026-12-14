@@ -188,6 +188,88 @@
     });
   }
 
+  var watchlist = document.querySelector("[data-watchlist]");
+
+  function rowState(row, now) {
+    if (row.hasAttribute("data-off")) return "off";
+    var ids = row.dataset.videos.split(" ").filter(Boolean);
+    if (ids.length) return ids.some(function (id) { return watched[id]; }) ? "watched" : "unseen";
+    var start = Date.parse(row.dataset.start);
+    if (start > now) return "upcoming";
+    return now - start < 2 * DAY ? "pending" : "missing";
+  }
+
+  function rowVisible(card, row) {
+    return true;
+  }
+
+  function summarize(card, now) {
+    var counts = { unseen: 0, watched: 0, pending: 0, upcoming: 0, missing: 0, off: 0 };
+    var latestUnseen = 0, latestPlayed = 0, latest = 0, nextStart = Infinity, shown = 0;
+    card.querySelectorAll(".watch-row").forEach(function (row) {
+      var visible = rowVisible(card, row);
+      row.hidden = !visible;
+      if (!visible) return;
+      shown++;
+      var state = rowState(row, now);
+      var start = Date.parse(row.dataset.start);
+      counts[state]++;
+      if (state === "off") return;
+      latest = Math.max(latest, start);
+      if (state === "unseen") latestUnseen = Math.max(latestUnseen, start);
+      if (state === "upcoming") nextStart = Math.min(nextStart, start);
+      else latestPlayed = Math.max(latestPlayed, start);
+    });
+    var section = null, sortKey = 0;
+    if (!shown) return { section: null };
+    if (counts.unseen) { section = now - latestUnseen < 5 * DAY ? "nieuw" : "eerder"; sortKey = -latestUnseen; }
+    else if (counts.pending || (counts.upcoming && (counts.watched || counts.missing))) { section = "onderweg"; sortKey = -latestPlayed; }
+    else if (counts.upcoming) { section = nextStart - now < 7 * DAY ? "binnenkort" : null; sortKey = nextStart; }
+    else if (counts.watched) { section = "gezien"; sortKey = -latest; }
+    return { section: section, sortKey: sortKey, counts: counts, nextStart: nextStart };
+  }
+
+  function badgeText(summary, now) {
+    var counts = summary.counts;
+    if (summary.section === "nieuw" || summary.section === "eerder") return counts.unseen + " nieuw";
+    if (summary.section === "onderweg") return counts.pending ? counts.pending + " verwacht" : "volgende " + nextLabel(summary.nextStart);
+    if (summary.section === "binnenkort") return relative(summary.nextStart - now);
+    return "✓ gezien";
+  }
+
+  function updateWatchlist(now) {
+    if (!watchlist) return;
+    var buckets = {};
+    watchlist.querySelectorAll(".watch-card").forEach(function (card) {
+      var summary = summarize(card, now);
+      card.hidden = !summary.section;
+      if (!summary.section) return;
+      if (card.dataset.section !== summary.section) {
+        card.open = summary.section === "nieuw" || summary.section === "onderweg";
+        card.dataset.section = summary.section;
+      }
+      var counts = summary.counts;
+      var total = counts.unseen + counts.watched + counts.pending + counts.upcoming + counts.missing;
+      var available = counts.unseen + counts.watched;
+      card.querySelector(".watch-progress").textContent = available ? " · " + available + " van " + total + (total === 1 ? " samenvatting" : " samenvattingen") : "";
+      var badge = card.querySelector(".watch-badge");
+      badge.hidden = false;
+      badge.textContent = badgeText(summary, now);
+      badge.dataset.state = summary.section;
+      (buckets[summary.section] = buckets[summary.section] || []).push({ card: card, key: summary.sortKey });
+    });
+    var any = false;
+    watchlist.querySelectorAll(".watch-section").forEach(function (section) {
+      var items = (buckets[section.dataset.section] || []).sort(function (a, b) { return a.key - b.key; });
+      var list = section.querySelector(".watch-cards");
+      items.forEach(function (item) { list.appendChild(item.card); });
+      section.hidden = !items.length;
+      section.querySelector(".count").textContent = items.length;
+      if (items.length) any = true;
+    });
+    watchlist.querySelector(".watch-empty").hidden = any;
+  }
+
   function updateTimeBased() {
     var now = Date.now();
     markPending();
@@ -196,6 +278,7 @@
     updateFeatures(now);
     updateTiles(now);
     updateClubNext(now);
+    updateWatchlist(now);
   }
 
   function fold(text) {
@@ -285,4 +368,7 @@
   updateContext();
   showUpdated();
   setInterval(updateTimeBased, MINUTE);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") updateTimeBased();
+  });
 })();

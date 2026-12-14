@@ -21,10 +21,13 @@ SEASON_LEAD_DAYS = 60
 ROUND_SPAN_DAYS = 4
 NEXT_STARTS = 40
 TILE_SIZES = ("large", "medium", "small")
+WATCHLIST_PAST_DAYS = 21
+WATCHLIST_AHEAD_DAYS = 8
+WATCHLIST_SECTIONS = [("nieuw", "Nieuw"), ("onderweg", "Onderweg"), ("binnenkort", "Binnenkort"), ("eerder", "Eerder"), ("gezien", "Gezien")]
 
 
-def sport_dir(sport: dict, default_sport: dict) -> str:
-    return "" if sport is default_sport else sport["id"] + "/"
+def sport_dir(sport: dict) -> str:
+    return sport["id"] + "/"
 
 
 def season_url(sport, competition, season_id) -> str:
@@ -72,6 +75,7 @@ class Builder:
         self.club_urls = {}
         self.env.filters["club_url"] = lambda team: self.club_urls.get(team.get("id"), "")
         self.env.filters["initials"] = initials
+        self.env.filters["video_ids"] = lambda sessions: " ".join(v["id"] for s in sessions for v in s.get("videos", []))
 
     def local_day(self, value: str) -> str:
         dt = parse_time(value).astimezone(self.tz)
@@ -125,7 +129,6 @@ class Builder:
             root="../" * depth,
             site=self.site,
             sports=self.sports,
-            default_sport=self.default_sport,
             sport_dir=sport_dir,
             asset_version=self.asset_version,
         )
@@ -216,6 +219,34 @@ class Builder:
                 raise ValueError(f"home: size of {entry['competition']['id']!r} must be one of {', '.join(TILE_SIZES)}")
             tiles.append({**entry, "size": size})
         return tiles
+
+    def round_anchor(self, value: str):
+        day = parse_time(value).astimezone(self.tz).date()
+        return day - timedelta(days=(3, 0, 1, 2, 0, 1, 2)[day.weekday()])
+
+    def watchlist(self) -> list:
+        low = self.now - timedelta(days=WATCHLIST_PAST_DAYS)
+        high = self.now + timedelta(days=WATCHLIST_AHEAD_DAYS)
+        cards = []
+        for sport in self.sports:
+            for competition in sport["competitions"]:
+                season_id, events = self.current_season(sport, competition)
+                url = season_url(sport, competition, season_id)
+                window = [e for e in events if low <= parse_time(e["start"]) <= high]
+                base = {"sport": sport, "competition": competition, "logo": self.has_logo(competition)}
+                rounds = {}
+                for event in window:
+                    if event["kind"] == "weekend":
+                        cards.append({**base, "kind": "weekend", "url": f"{url}#ronde-{event['round']}", "event": event,
+                                      "start": event["sessions"][0]["start"], "end": event["sessions"][-1]["start"]})
+                    else:
+                        rounds.setdefault(self.round_anchor(event["start"]), []).append(event)
+                for round_events in rounds.values():
+                    stages = list(dict.fromkeys(e.get("stage") or "" for e in round_events))
+                    cards.append({**base, "kind": "matches", "url": url, "events": round_events,
+                                  "stage": stages[0] if len(stages) == 1 else "",
+                                  "start": round_events[0]["start"], "end": round_events[-1]["start"]})
+        return sorted(cards, key=lambda card: card["end"], reverse=True)
 
     def collect_clubs(self, sport) -> list:
         clubs = {}
@@ -311,8 +342,18 @@ class Builder:
         clubs_by_sport = {sport["id"]: self.collect_clubs(sport) if sport["matcher"] == "football" else [] for sport in self.sports}
         ensure_cards(self.sports, clubs_by_sport, print)
         self.copy_static()
+        self.render(
+            "home.html",
+            "index.html",
+            page_title="Kijklijst",
+            description="De nieuwste samenvattingen van alle competities, zonder spoilers.",
+            og_image=self.og_image(self.default_sport["id"]),
+            current_tab="home",
+            cards=self.watchlist(),
+            sections=WATCHLIST_SECTIONS,
+        )
         for sport in self.sports:
-            hub_path = sport_dir(sport, self.default_sport) + "index.html"
+            hub_path = sport_dir(sport) + "index.html"
             clubs = clubs_by_sport[sport["id"]]
             entries = self.hub_competitions(sport)
             nav = self.nav(sport, entries, bool(clubs))

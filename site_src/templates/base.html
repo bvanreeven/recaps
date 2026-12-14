@@ -28,7 +28,7 @@
 </script>
 <link rel="stylesheet" href="{{ root }}static/style.css?v={{ asset_version }}">
 </head>
-<body class="sport-{{ current_sport.id if current_sport else default_sport.id }}">
+<body class="{{ "sport-" ~ current_sport.id if current_sport else "site-wide" }}">
 <header class="top">
   <div class="top-inner">
   <a class="brand" href="{{ root }}index.html">
@@ -39,8 +39,9 @@
     </span>
   </a>
   <nav class="tabs">
+    <a class="tab" href="{{ root }}index.html"{% if current_tab == "home" %} aria-current="page"{% endif %}>{{ nav_icon("home") }}<span>Kijklijst</span></a>
     {% for sport in sports %}
-    <a class="tab sport-{{ sport.id }}" href="{{ root }}{{ sport_dir(sport, default_sport) }}index.html"{% if current_sport and sport.id == current_sport.id %} aria-current="page"{% endif %}>{{ sport_icon(sport.id) }}<span>{{ sport.name }}</span></a>
+    <a class="tab sport-{{ sport.id }}" href="{{ root }}{{ sport_dir(sport) }}index.html"{% if current_sport and sport.id == current_sport.id %} aria-current="page"{% endif %}>{{ sport_icon(sport.id) }}<span>{{ sport.name }}</span></a>
     {% endfor %}
   </nav>
   <button type="button" class="theme-toggle" aria-label="Wissel tussen licht en donker" title="Licht/donker">
