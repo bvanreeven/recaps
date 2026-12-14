@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import club_row, club_badge, fixture_card, logo with context %}
+{% from "macros.html" import club_row, club_badge, fixture_card, logo, follow_button with context %}
 {% block page_head %}
 <header class="page-head club-head">
   <div class="page-head-inner">
@@ -9,6 +9,7 @@
     {% set summary = club.matches|length ~ " wedstrijden · " ~ recap_count ~ (" samenvatting" if recap_count == 1 else " samenvattingen") %}
     <span class="page-context" data-default="{{ summary }}">{{ summary }}</span>
   </div>
+  {{ follow_button("club", club.team.id, club.team.display) }}
   <nav class="club-comps" aria-label="Competities">
     {% for item in club.competitions %}<a href="{{ root }}{{ item.url }}" title="{{ item.competition.name }}">{{ logo(root, item.competition.id) }}</a>{% endfor %}
   </nav>

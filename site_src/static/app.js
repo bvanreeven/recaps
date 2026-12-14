@@ -24,6 +24,40 @@
   });
 
   var watched = store.get("watched") || {};
+  var follows = store.get("follows") || {};
+  follows.competitions = follows.competitions || {};
+  follows.clubs = follows.clubs || {};
+
+  function isFollowed(kind, id) {
+    return kind === "competition" ? follows.competitions[id] !== false : !!follows.clubs[id];
+  }
+
+  function setFollowed(kind, id, value) {
+    if (kind === "competition") follows.competitions[id] = value;
+    else if (value) follows.clubs[id] = true;
+    else delete follows.clubs[id];
+    store.set("follows", follows);
+  }
+
+  function applyFollows() {
+    document.querySelectorAll("[data-follow]").forEach(function (button) {
+      var parts = button.dataset.follow.split(":");
+      var on = isFollowed(parts[0], parts.slice(1).join(":"));
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+      button.querySelector(".follow-label").textContent = on ? "Volgend" : "Volgen";
+    });
+  }
+
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest("[data-follow]");
+    if (!button) return;
+    event.preventDefault();
+    var parts = button.dataset.follow.split(":");
+    var kind = parts[0], id = parts.slice(1).join(":");
+    setFollowed(kind, id, !isFollowed(kind, id));
+    applyFollows();
+    updateTimeBased();
+  });
 
   function markWatched(videoId) {
     watched[videoId] = Date.now();
@@ -200,7 +234,19 @@
   }
 
   function rowVisible(card, row) {
-    return true;
+    if (isFollowed("competition", card.dataset.competition)) return true;
+    return (row.dataset.clubs || "").split(" ").some(function (id) { return id && isFollowed("club", id); });
+  }
+
+  function updateFollowSummary() {
+    var summary = watchlist.querySelector(".follow-summary");
+    var ids = watchlist.dataset.competitions.split(" ");
+    var count = ids.filter(function (id) { return isFollowed("competition", id); }).length;
+    var clubs = Object.keys(follows.clubs).length;
+    var text = count === ids.length ? "Je volgt alle " + ids.length + " competities" : "Je volgt " + count + " van " + ids.length + " competities";
+    if (clubs) text += " en " + clubs + (clubs === 1 ? " club" : " clubs");
+    summary.textContent = text;
+    summary.hidden = false;
   }
 
   function summarize(card, now) {
@@ -239,6 +285,7 @@
 
   function updateWatchlist(now) {
     if (!watchlist) return;
+    updateFollowSummary();
     var buckets = {};
     watchlist.querySelectorAll(".watch-card").forEach(function (card) {
       var summary = summarize(card, now);
@@ -362,6 +409,7 @@
   window.addEventListener("resize", function () { measurePageHead(); queueContext(); });
   window.addEventListener("scroll", queueContext, { passive: true });
   applyWatched();
+  applyFollows();
   applyLimits();
   updateTimeBased();
   scrollToToday();

@@ -632,6 +632,30 @@ a.fixture-team:hover .fixture-name { color: var(--accent); }
 .club-tile-comps { display: flex; gap: 5px; }
 .club-tile-comps .comp-logo { width: 16px; height: 16px; }
 
+.follow {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+.follow svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.follow:hover { color: var(--text); border-color: var(--accent); }
+.follow[aria-pressed="true"] { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.follow[aria-pressed="true"] svg { fill: currentColor; }
+.season-line .follow { margin-left: 8px; vertical-align: 1px; }
+
+.follow-summary { margin: 4px 0 14px; color: var(--muted); font-size: 13px; }
+.follow-summary a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
 .watch-section { margin: 8px 0 22px; }
 .watch-section h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
 .watch-section .count, .comp-group .count {
@@ -741,6 +765,8 @@ footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px
   .page-logo .club-crest { width: 34px; height: 34px; }
   .club-comps a { width: 30px; height: 30px; padding: 4px; }
   .club-head .club-comps { display: none; }
+  .page-head .follow { padding: 4px 9px; }
+  .page-head .follow-label { display: none; }
   .club-head .page-head-inner { flex-wrap: nowrap; }
   .page-head-inner:has(.club-search) { flex-wrap: wrap; }
   .club-search { width: 100%; order: 3; }

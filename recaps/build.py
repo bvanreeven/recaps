@@ -350,6 +350,7 @@ class Builder:
             og_image=self.og_image(self.default_sport["id"]),
             current_tab="home",
             cards=self.watchlist(),
+            competition_ids=[c["id"] for sport in self.sports for c in sport["competitions"]],
             sections=WATCHLIST_SECTIONS,
         )
         for sport in self.sports:

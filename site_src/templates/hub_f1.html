@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import weekend_card with context %}
+{% from "macros.html" import weekend_card, follow_button with context %}
 {% macro season_links(entry) %}
 {% if entry.seasons|length > 1 %}
 <nav class="seasons">
@@ -13,6 +13,7 @@
   Seizoen {{ entry.season_id|season_label }}
   {%- if entry.events %} · <span class="progress" data-total="{{ entry.events|length }}">{{ entry.finished }} van {{ entry.events|length }} races verreden</span>{% endif %}
   {%- for s in entry.pending_seasons %} · kalender {{ s|season_label }} volgt{% endfor %}
+  {{ follow_button("competition", entry.competition.id, entry.competition.name) }}
 </p>
 
 {% if entry.events %}

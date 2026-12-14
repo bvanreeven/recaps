@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import match_row, weekend_card, logo with context %}
+{% from "macros.html" import match_row, weekend_card, logo, follow_button with context %}
 {% block page_head %}
 <header class="page-head">
   <div class="page-head-inner">
@@ -10,6 +10,7 @@
     <h1>{{ competition.name }}</h1>
     <span class="page-context" data-default="Seizoen {{ season_id|season_label }}">Seizoen {{ season_id|season_label }}</span>
   </div>
+  {{ follow_button("competition", competition.id, competition.name) }}
   <nav class="seasons">
     {% for s in seasons|reverse %}<a href="{{ s }}.html"{% if s == season_id %} aria-current="page"{% endif %}>{{ s|season_label }}</a>{% endfor %}
   </nav>
