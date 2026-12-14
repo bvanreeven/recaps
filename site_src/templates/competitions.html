@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "macros.html" import logo, flag, follow_button with context %}
+{% block page_head %}
+<header class="page-head">
+  <div class="page-head-inner">
+  <div class="page-title">
+    <h1>Competities</h1>
+    <span class="page-context" data-default="{{ competition_count }} competities">{{ competition_count }} competities</span>
+  </div>
+  <label class="club-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    <input type="search" placeholder="Zoek een competitie" aria-label="Zoek een competitie" autocomplete="off" data-filter-search>
+  </label>
+  </div>
+</header>
+{% endblock %}
+{% block content %}
+<p class="follow-intro">Kies met de ster welke competities in je kijklijst staan.{% if clubs_url %} Een club volg je op de <a href="{{ root }}{{ clubs_url }}">pagina van de club</a>.{% endif %}</p>
+{% for group in groups %}
+<section class="comp-group" data-filter-section data-context="{{ group.name }}">
+  <h2>{{ group.name }} <span class="count">{{ group.entries|length }}</span></h2>
+  <div class="comp-list">
+    {% for entry in group.entries %}
+    <div class="comp-item sport-{{ entry.sport.id }}" data-filter-item data-name="{{ entry.competition.name }} {{ entry.competition.get('short', '') }} {{ group.name }}">
+      <a class="comp-link" href="{{ root }}{{ entry.home_url }}">
+        <span class="comp-item-logo">{% if entry.logo %}{{ logo(root, entry.competition.id) }}{% endif %}</span>
+        <span class="comp-item-text">
+          <span class="comp-item-name">{{ entry.competition.name }}</span>
+          <span class="comp-item-next" data-starts="{{ entry.next_starts|join(' ') }}"><span class="comp-item-season">{{ entry.season_id|season_label }} · </span><span class="next-text">{{ entry.next_starts[0]|next_label if entry.next_starts else "Geen wedstrijden gepland" }}</span></span>
+        </span>
+      </a>
+      {{ follow_button("competition", entry.competition.id, entry.competition.name) }}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<p class="empty filter-empty" hidden>Geen competitie gevonden.</p>
+{% endblock %}

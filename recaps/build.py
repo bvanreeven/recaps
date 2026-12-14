@@ -18,9 +18,7 @@ DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "z
 MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"]
 SHORT_MONTHS = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"]
 SEASON_LEAD_DAYS = 60
-ROUND_SPAN_DAYS = 4
 NEXT_STARTS = 40
-TILE_SIZES = ("large", "medium", "small")
 WATCHLIST_PAST_DAYS = 21
 WATCHLIST_AHEAD_DAYS = 8
 WATCHLIST_SECTIONS = [("nieuw", "Nieuw"), ("onderweg", "Onderweg"), ("binnenkort", "Binnenkort"), ("eerder", "Eerder"), ("gezien", "Gezien")]
@@ -73,6 +71,7 @@ class Builder:
         self.env.filters["short_channel"] = lambda name: shorts.get(name, name)
         self.asset_version = ""
         self.club_urls = {}
+        self.clubs_url = ""
         self.env.filters["club_url"] = lambda team: self.club_urls.get(team.get("id"), "")
         self.env.filters["initials"] = initials
         self.env.filters["video_ids"] = lambda sessions: " ".join(v["id"] for s in sessions for v in s.get("videos", []))
@@ -129,8 +128,8 @@ class Builder:
             root="../" * depth,
             site=self.site,
             sports=self.sports,
-            sport_dir=sport_dir,
             asset_version=self.asset_version,
+            clubs_url=self.clubs_url,
         )
         out = OUTPUT_DIR / path
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -144,12 +143,6 @@ class Builder:
         for event in events:
             by_label.setdefault(event.get("stage") or "", []).append(event)
         return [{"label": label, "days": self.days(stage_events)} for label, stage_events in by_label.items()]
-
-    def main_stage(self, events: list) -> str:
-        counts = {}
-        for event in events:
-            counts[event.get("stage") or ""] = counts.get(event.get("stage") or "", 0) + 1
-        return max(counts, key=counts.get) if counts else ""
 
     def days(self, events: list) -> list:
         days = []
@@ -171,30 +164,20 @@ class Builder:
             fallback = (season_id, events)
         return fallback or (str(competition["seasons"][-1]), [])
 
-    def latest_round(self, events: list) -> list:
-        with_video = [e for e in events if any(s.get("videos") for s in e["sessions"])]
-        if not with_video:
-            return []
-        cutoff = parse_time(with_video[-1]["start"]) - timedelta(days=ROUND_SPAN_DAYS)
-        return [e for e in with_video if parse_time(e["start"]) >= cutoff]
-
     def hub_competitions(self, sport) -> list:
         entries = []
         for competition in sport["competitions"]:
             seasons = [str(x) for x in competition["seasons"]]
             season_id, events = self.current_season(sport, competition)
             later = seasons[seasons.index(season_id) + 1:]
-            latest = self.latest_round(events)
             finished = [e for e in events if parse_time(e.get("end", e["start"])) < self.now]
             entries.append({
                 "competition": competition,
                 "seasons": list(reversed(seasons)),
                 "season_id": season_id,
                 "url": season_url(sport, competition, season_id),
+                "home_url": sport_dir(sport) + "index.html" if sport["matcher"] == "f1" else season_url(sport, competition, season_id),
                 "events": events,
-                "main_stage": self.main_stage(events),
-                "latest": latest,
-                "latest_videos": [" ".join(v["id"] for s in e["sessions"] for v in s.get("videos", [])) for e in latest],
                 "next_starts": self.next_starts(events),
                 "logo": self.has_logo(competition),
                 "finished": len(finished),
@@ -206,19 +189,6 @@ class Builder:
         cutoff = self.now - timedelta(hours=2)
         starts = [e["start"] for e in events if parse_time(e["start"]) > cutoff and e.get("status") not in ("postponed", "cancelled")]
         return starts[:NEXT_STARTS]
-
-    def home_tiles(self, sport, entries: list) -> list:
-        sizes = sport.get("home", {})
-        unknown = set(sizes) - {entry["competition"]["id"] for entry in entries}
-        if unknown:
-            raise ValueError(f"home: unknown competition {sorted(unknown)[0]!r} in sport {sport['id']!r}")
-        tiles = []
-        for entry in entries:
-            size = sizes.get(entry["competition"]["id"], "small")
-            if size not in TILE_SIZES:
-                raise ValueError(f"home: size of {entry['competition']['id']!r} must be one of {', '.join(TILE_SIZES)}")
-            tiles.append({**entry, "size": size})
-        return tiles
 
     def round_anchor(self, value: str):
         day = parse_time(value).astimezone(self.tz).date()
@@ -284,18 +254,7 @@ class Builder:
             months[-1]["matches"].append(match)
         return months
 
-    def nav(self, sport, entries: list, has_clubs: bool) -> list:
-        if len(sport["competitions"]) < 2:
-            return []
-        items = []
-        for entry in entries:
-            competition = entry["competition"]
-            items.append({"key": competition["id"], "label": competition.get("short", competition["name"]), "url": entry["url"], "logo": entry["logo"]})
-        if has_clubs:
-            items.append({"key": "clubs", "label": "Clubs", "url": f"{sport['id']}/clubs/index.html"})
-        return items
-
-    def render_clubs(self, sport, clubs: list, nav: list) -> None:
+    def render_clubs(self, sport, clubs: list) -> None:
         sections = []
         for competition in sport["competitions"]:
             members = [c for c in clubs if c["primary"] is competition]
@@ -308,8 +267,7 @@ class Builder:
             description=f"Alle {len(clubs)} clubs en landen, met hun wedstrijden en samenvattingen zonder spoilers.",
             og_image=self.og_image(sport["id"]),
             current_sport=sport,
-            nav=nav,
-            nav_current="clubs",
+            current_tab="clubs",
             sections=sections,
             club_count=len(clubs),
         )
@@ -328,8 +286,7 @@ class Builder:
                 description=f"Alle wedstrijden en samenvattingen van {club['team']['display']}, zonder spoilers.",
                 og_image=self.og_image(club_card_key(club["team"]), sport["id"]),
                 current_sport=sport,
-                nav=nav,
-                nav_current="clubs",
+                current_tab="clubs",
                 club=club,
                 months=self.months(matches),
                 upcoming=upcoming[:3],
@@ -337,11 +294,22 @@ class Builder:
                 recap_count=len(recaps),
             )
 
+    def competition_groups(self, entries_by_sport: dict) -> list:
+        groups = {}
+        for sport in self.sports:
+            for entry in entries_by_sport[sport["id"]]:
+                name = entry["competition"].get("group", sport["name"])
+                groups.setdefault(name, []).append({**entry, "sport": sport})
+        return [{"name": name, "entries": entries} for name, entries in groups.items()]
+
     def run(self) -> None:
         OUTPUT_DIR.mkdir(exist_ok=True)
         clubs_by_sport = {sport["id"]: self.collect_clubs(sport) if sport["matcher"] == "football" else [] for sport in self.sports}
+        self.clubs_url = next((f"{sport['id']}/clubs/index.html" for sport in self.sports if clubs_by_sport[sport["id"]]), "")
         ensure_cards(self.sports, clubs_by_sport, print)
         self.copy_static()
+        entries_by_sport = {sport["id"]: self.hub_competitions(sport) for sport in self.sports}
+        competition_count = sum(len(sport["competitions"]) for sport in self.sports)
         self.render(
             "home.html",
             "index.html",
@@ -353,11 +321,17 @@ class Builder:
             competition_ids=[c["id"] for sport in self.sports for c in sport["competitions"]],
             sections=WATCHLIST_SECTIONS,
         )
+        self.render(
+            "competitions.html",
+            "competities.html",
+            page_title="Competities",
+            description=f"Alle {competition_count} competities met samenvattingen zonder spoilers.",
+            og_image=self.og_image(self.default_sport["id"]),
+            current_tab="competitions",
+            groups=self.competition_groups(entries_by_sport),
+            competition_count=competition_count,
+        )
         for sport in self.sports:
-            hub_path = sport_dir(sport) + "index.html"
-            clubs = clubs_by_sport[sport["id"]]
-            entries = self.hub_competitions(sport)
-            nav = self.nav(sport, entries, bool(clubs))
             for competition in sport["competitions"]:
                 seasons = [str(s) for s in competition["seasons"]]
                 for season_id in seasons:
@@ -367,8 +341,7 @@ class Builder:
                         "season.html",
                         season_url(sport, competition, season_id),
                         page_title=f"{competition['name']} {season_label(season_id)}",
-                        nav=nav,
-                        nav_current=competition["id"],
+                        current_tab="competitions",
                         description=f"Alle samenvattingen van de {competition['name']} {season_label(season_id)}, zonder spoilers.",
                         og_image=self.og_image(competition["id"], sport["id"]),
                         current_sport=sport,
@@ -379,23 +352,22 @@ class Builder:
                         stages=self.stages(events),
                         updated=data.get("updated"),
                     )
-            self.render(
-                "hub_f1.html" if sport["matcher"] == "f1" else "hub_football.html",
-                hub_path,
-                page_title=sport["name"],
-                nav=nav,
-                description=sport["description"],
-                og_image=self.og_image(sport["id"]),
-                current_sport=sport,
-                entries=entries,
-                tiles=self.home_tiles(sport, entries),
-                season_url=season_url,
-            )
-            if clubs:
-                self.render_clubs(sport, clubs, nav)
+            if sport["matcher"] == "f1":
+                self.render(
+                    "hub_f1.html",
+                    sport_dir(sport) + "index.html",
+                    page_title=sport["name"],
+                    current_tab="competitions",
+                    description=sport["description"],
+                    og_image=self.og_image(sport["id"]),
+                    current_sport=sport,
+                    entries=entries_by_sport[sport["id"]],
+                    season_url=season_url,
+                )
+            if clubs_by_sport[sport["id"]]:
+                self.render_clubs(sport, clubs_by_sport[sport["id"]])
         save_json(OUTPUT_DIR / "updated.json", {"updated": format_time(self.now)})
         print(f"Built site into {OUTPUT_DIR} at {format_time(self.now)}")
-
 
 def run() -> None:
     Builder().run()

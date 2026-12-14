@@ -73,16 +73,6 @@
       var ids = tile.dataset.raceVideos.split(" ").filter(Boolean);
       tile.classList.toggle("watched", ids.some(function (id) { return watched[id]; }));
     });
-    document.querySelectorAll("[data-latest-videos]").forEach(function (league) {
-      var groups = league.dataset.latestVideos.split("|").filter(Boolean);
-      var badge = league.querySelector(".league-badge");
-      var fresh = groups.filter(function (group) {
-        return !group.split(" ").some(function (id) { return watched[id]; });
-      }).length;
-      badge.hidden = !groups.length;
-      badge.classList.toggle("seen", !fresh);
-      badge.textContent = fresh ? fresh + " nieuw" : "✓ gezien";
-    });
   }
 
   function onVideoClick(event) {
@@ -92,31 +82,6 @@
 
   document.addEventListener("click", onVideoClick);
   document.addEventListener("auxclick", onVideoClick);
-
-  function applyLimits() {
-    document.querySelectorAll("[data-limit]").forEach(function (box) {
-      var limit = Number(box.dataset.limit);
-      var expanded = box.classList.contains("expanded");
-      var rows = box.querySelectorAll(".hub-row");
-      rows.forEach(function (row, index) { row.classList.toggle("over", !expanded && index >= limit); });
-      if (rows.length <= limit) return;
-      var more = box.querySelector(".more");
-      if (!more) {
-        more = document.createElement("button");
-        more.type = "button";
-        more.className = "more";
-        box.appendChild(more);
-      }
-      more.textContent = expanded ? "Toon minder" : "Toon alle " + rows.length;
-    });
-  }
-
-  document.addEventListener("click", function (event) {
-    var more = event.target.closest(".more");
-    if (!more) return;
-    more.closest("[data-limit]").classList.toggle("expanded");
-    applyLimits();
-  });
 
   function markPending() {
     var now = Date.now();
@@ -164,15 +129,15 @@
   }
 
   function updateNext(now) {
-    document.querySelectorAll(".league-next[data-starts]").forEach(function (el) {
+    document.querySelectorAll("[data-starts]").forEach(function (el) {
       var starts = el.dataset.starts.split(" ").filter(Boolean).map(Date.parse);
       var live = starts.some(function (start) { return start <= now && start > now - 2 * HOUR; });
       var next = starts.filter(function (start) { return start > now; })[0];
-      var dd = el.querySelector("dd");
-      dd.classList.toggle("live", live);
-      if (live) dd.textContent = "Nu bezig";
-      else if (next) dd.textContent = nextLabel(next) + " · " + relative(next - now);
-      else dd.textContent = "Geen wedstrijden gepland";
+      var text = el.querySelector(".next-text");
+      text.classList.toggle("live", live);
+      if (live) text.textContent = "Nu bezig";
+      else if (next) text.textContent = nextLabel(next) + " · " + relative(next - now);
+      else text.textContent = "Geen wedstrijden gepland";
     });
   }
 
@@ -245,7 +210,7 @@
     var clubs = Object.keys(follows.clubs).length;
     var text = count === ids.length ? "Je volgt alle " + ids.length + " competities" : "Je volgt " + count + " van " + ids.length + " competities";
     if (clubs) text += " en " + clubs + (clubs === 1 ? " club" : " clubs");
-    summary.textContent = text;
+    summary.querySelector(".follow-text").textContent = text;
     summary.hidden = false;
   }
 
@@ -332,33 +297,27 @@
     return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   }
 
-  var clubSearch = document.querySelector("[data-club-search]");
+  var filterSearch = document.querySelector("[data-filter-search]");
 
-  function filterClubs() {
-    var query = fold(clubSearch.value.trim());
+  function applyFilter() {
+    var query = fold(filterSearch.value.trim());
     var found = false;
-    document.querySelectorAll(".club-section").forEach(function (section) {
+    document.querySelectorAll("[data-filter-section]").forEach(function (section) {
       var visible = 0;
-      section.querySelectorAll(".club-tile").forEach(function (tile) {
-        var match = !query || fold(tile.dataset.name).indexOf(query) !== -1;
-        tile.hidden = !match;
+      section.querySelectorAll("[data-filter-item]").forEach(function (item) {
+        var match = !query || fold(item.dataset.name).indexOf(query) !== -1;
+        item.hidden = !match;
         if (match) visible++;
       });
       section.hidden = !visible;
       section.querySelector(".count").textContent = visible;
       if (visible) found = true;
     });
-    document.querySelector(".club-empty").hidden = found;
+    document.querySelector(".filter-empty").hidden = found;
     queueContext();
   }
 
-  if (clubSearch) clubSearch.addEventListener("input", filterClubs);
-
-  var activeNav = document.querySelector(".subnav [aria-current]");
-  if (activeNav) {
-    var bar = activeNav.parentElement;
-    bar.scrollLeft = activeNav.offsetLeft - (bar.clientWidth - activeNav.offsetWidth) / 2;
-  }
+  if (filterSearch) filterSearch.addEventListener("input", applyFilter);
 
   function measurePageHead() {
     var head = document.querySelector(".page-head");
@@ -410,7 +369,6 @@
   window.addEventListener("scroll", queueContext, { passive: true });
   applyWatched();
   applyFollows();
-  applyLimits();
   updateTimeBased();
   scrollToToday();
   updateContext();

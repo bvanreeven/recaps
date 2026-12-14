@@ -1,4 +1,4 @@
-{% from "macros.html" import sport_icon, nav_icon, logo %}
+{% from "macros.html" import nav_icon %}
 <!doctype html>
 <html lang="nl">
 <head>
@@ -40,9 +40,8 @@
   </a>
   <nav class="tabs">
     <a class="tab" href="{{ root }}index.html"{% if current_tab == "home" %} aria-current="page"{% endif %}>{{ nav_icon("home") }}<span>Kijklijst</span></a>
-    {% for sport in sports %}
-    <a class="tab sport-{{ sport.id }}" href="{{ root }}{{ sport_dir(sport) }}index.html"{% if current_sport and sport.id == current_sport.id %} aria-current="page"{% endif %}>{{ sport_icon(sport.id) }}<span>{{ sport.name }}</span></a>
-    {% endfor %}
+    <a class="tab" href="{{ root }}competities.html"{% if current_tab == "competitions" %} aria-current="page"{% endif %}>{{ nav_icon("competitions") }}<span>Competities</span></a>
+    {% if clubs_url %}<a class="tab" href="{{ root }}{{ clubs_url }}"{% if current_tab == "clubs" %} aria-current="page"{% endif %}>{{ nav_icon("clubs") }}<span>Clubs</span></a>{% endif %}
   </nav>
   <button type="button" class="theme-toggle" aria-label="Wissel tussen licht en donker" title="Licht/donker">
     <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -50,15 +49,6 @@
   </button>
   </div>
 </header>
-{% if nav %}
-<nav class="subnav" aria-label="{{ current_sport.name }}">
-  <div class="subnav-inner">
-    {% for item in nav %}
-    <a href="{{ root }}{{ item.url }}"{% if item.key == nav_current %} aria-current="page"{% endif %}>{% if item.logo %}<span class="subnav-logo">{{ logo(root, item.key) }}</span>{% else %}{{ nav_icon(item.key) }}{% endif %}<span>{{ item.label }}</span></a>
-    {% endfor %}
-  </div>
-</nav>
-{% endif %}
 {% block page_head %}{% endblock %}
 <main>
 {% block content %}{% endblock %}

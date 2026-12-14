@@ -1,11 +1,3 @@
-{% macro sport_icon(sport_id) %}
-{% if sport_id == "voetbal" %}
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.2l4.6 3.3-1.8 5.4H9.2l-1.8-5.4z"/><path d="M12 2.5v4.7M16.6 10.5l4.4-1.6M14.8 15.9l2.8 3.8M9.2 15.9l-2.8 3.8M7.4 10.5L3 8.9"/></svg>
-{% elif sport_id == "f1" %}
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V3.5"/><path d="M5 4h14v10H5z"/><path d="M5 4h3.5v3.3H5zM12 4h3.5v3.3H12zM8.5 7.3H12v3.4H8.5zM15.5 7.3H19v3.4h-3.5zM5 10.7h3.5V14H5zM12 10.7h3.5V14H12z" fill="currentColor" stroke="none"/></svg>
-{% endif %}
-{% endmacro %}
-
 {% macro follow_button(kind, id, name) %}
 <button type="button" class="follow" data-follow="{{ kind }}:{{ id }}" aria-pressed="false" title="{{ name }} volgen in je kijklijst">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6 .9-4.35 4.25 1 6L12 17l-5.4 2.85 1-6L3.3 9.6l6-.9z"/></svg>
@@ -81,6 +73,8 @@
 {% macro nav_icon(key) %}
 {% if key == "home" %}
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg>
+{% elif key == "competitions" %}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5a2.5 2.5 0 0 0 2.6 3.6M17 6h2.5a2.5 2.5 0 0 1-2.6 3.6M12 14v3.5M8.5 20.5h7M9.5 17.5h5"/></svg>
 {% elif key == "clubs" %}
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.5 2.7v5.8c0 4.6-3.1 8.4-7.5 9.9-4.4-1.5-7.5-5.3-7.5-9.9V5.5z"/><path d="M12 7.5v9M8 11.5h8"/></svg>
 {% endif %}
@@ -115,16 +109,6 @@
 </article>
 {% endmacro %}
 
-{% macro hub_row(entry, event) %}
-<div class="match hub-row">
-  <time datetime="{{ event.start }}"><span class="hub-date">{{ event.start|short_date }}</span> <span class="hub-time">{{ event.start|local_time }}</span></time>
-  <span class="teams">
-    {% if event.stage and event.stage != entry.main_stage %}<small class="comp">{{ event.stage }}</small>{% endif %}
-    {{ team_name(event.home, "home") }}<span class="dash">–</span>{{ team_name(event.away, "away") }}
-  </span>
-  <span class="actions">{{ session_actions(event.sessions[0], "Samenvatting") }}</span>
-</div>
-{% endmacro %}
 
 {% macro watch_card(card) %}
 <details class="watch-card sport-{{ card.sport.id }}" open data-competition="{{ card.competition.id }}">

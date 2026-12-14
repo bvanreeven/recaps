@@ -34,17 +34,12 @@ sports:
     name: Voetbal
     description: Samenvattingen van de Eredivisie, Champions League, Premier League en meer, zonder spoilers.
     matcher: football
-    # Size of each competition's tile on the start page: large (with the latest recaps), medium or
-    # small (the default).
-    home:
-      eredivisie: large
-      champions-league: large
-      premier-league: medium
-      conference-league: medium
     competitions:
-    # The order of this list is the order of the competitions everywhere on the site.
+    # The order of this list is the order of the competitions everywhere on the site. group is the
+    # heading on the competitions page; groups appear in the order they are first used.
       - id: eredivisie
         name: Eredivisie
+        group: Nederland
         fixtures: {provider: espn_soccer, league: ned.1}
         keywords: [eredivisie]
         sources:
@@ -55,6 +50,7 @@ sports:
 
       - id: champions-league
         name: Champions League
+        group: Europa
         fixtures: {provider: espn_soccer, leagues: [uefa.champions_qual, uefa.champions]}
         keywords: [champions league]
         sources:
@@ -63,6 +59,7 @@ sports:
 
       - id: premier-league
         name: Premier League
+        group: Engeland
         fixtures: {provider: espn_soccer, league: eng.1}
         keywords: [premier league]
         sources:
@@ -71,6 +68,7 @@ sports:
 
       - id: conference-league
         name: Conference League
+        group: Europa
         fixtures: {provider: espn_soccer, leagues: [uefa.europa.conf_qual, uefa.europa.conf]}
         keywords: [conference league]
         sources:
@@ -79,6 +77,7 @@ sports:
 
       - id: knvb-beker
         name: KNVB Beker
+        group: Nederland
         fixtures:
           provider: espn_soccer
           league: ned.cup
@@ -91,6 +90,7 @@ sports:
 
       - id: keuken-kampioen-divisie
         name: Keuken Kampioen Divisie
+        group: Nederland
         short: KKD
         fixtures: {provider: espn_soccer, league: ned.2}
         keywords: [keuken kampioen divisie, kkd]
@@ -101,6 +101,7 @@ sports:
 
       - id: nations-league
         name: Nations League
+        group: Interlands
         fixtures: {provider: espn_soccer, league: uefa.nations}
         keywords: [nations league]
         sources:
@@ -115,6 +116,7 @@ sports:
     competitions:
       - id: formule-1
         name: Formule 1
+        group: Motorsport
         fixtures: {provider: jolpica_f1}
         keywords: [formule 1, formula 1, f1, grand prix, gp]
         sessions: [sprint_qualifying, sprint, qualifying, race]
