@@ -127,7 +127,6 @@ class Builder:
             page_url=self.site["url"] + path.removesuffix("index.html"),
             root="../" * depth,
             site=self.site,
-            sports=self.sports,
             asset_version=self.asset_version,
             clubs_url=self.clubs_url,
         )

@@ -80,34 +80,52 @@ main button links to the first video from a channel with `neutral_titles`, then 
 | Viaplay Sport | Premier League, Formule 1 | spoilers |
 | FORMULA 1 | Formule 1 (English) | neutral |
 
-### Start pages
+### Kijklijst (start page)
 
-- **Voetbal**: shows a tile for each competition with its logo, the latest round, the number of
-  unwatched recaps and the next match. The tiles follow the order of the sport's `competitions`
-  list in `config/competitions.yaml`, which sets the order of the competitions everywhere on the
-  site. Their size is set in the sport's `home` map (small by default). Large tiles also list the
-  recaps of the latest round. Logos are
-  `site_src/static/logos/<competition id>.png`, with a `-dark.png` variant for dark mode.
-- **Formule 1**: shows two cards: the last weekend with its recaps, and the next weekend with session
-  times and countdowns. Below them are a season progress line and a calendar grid that marks each GP
-  as upcoming, available (▶) or watched (✓).
+`index.html` shows recent and upcoming recaps from all competitions as cards: one card per
+competition and round (a weekend from Friday to Monday or a midweek from Tuesday to Thursday), and
+one per Formula 1 weekend. The browser sorts the cards into sections based on the clock and on which recaps
+you have opened:
+
+| Section | Cards |
+|---|---|
+| Nieuw | recaps you have not opened yet, the newest less than 5 days old |
+| Onderweg | round in progress or recaps still expected |
+| Binnenkort | rounds starting within 7 days |
+| Eerder | recaps you have not opened yet, older than 5 days, collapsed |
+| Gezien | every available recap opened, collapsed |
+
+The build includes rounds from 21 days back to 8 days ahead.
+
+### Following
+
+Every competition page, the Formula 1 page and every club page has a **Volgen** button; the
+competitions page has a star per competition. The kijklijst shows followed competitions (all by
+default) and, from other competitions, the matches of followed clubs.
+
+### Competitions, clubs and navigation
+
+The top bar has three tabs: **Kijklijst**, **Competities** and **Clubs**. `competities.html` lists
+all competitions grouped by their `group` in `config/competitions.yaml`, with a search box, the next
+match and the follow star. Groups appear in the order they are first used, and the order of the
+`competitions` lists sets the order everywhere else. Logos are
+`site_src/static/logos/<competition id>.png`, with a `-dark.png` variant for dark mode.
+
+The Formula 1 page (`f1/index.html`) shows the last and next weekend, the season progress and a
+calendar grid that marks each GP as upcoming, available (▶) or watched (✓).
+
+Every team name links to its club page, `voetbal/clubs/<name>.html`, which lists all its matches
+across competitions and seasons by month, with cards for the last recap and the next match.
+`voetbal/clubs/index.html` lists all clubs with a search box, grouped under the first competition
+they play most matches in. A competition's optional `short` name is used on club pages.
 
 Everything that depends on the current time is computed in the browser, so the pages stay correct
 between updates.
 
-### Clubs and navigation
-
-Football pages have a second navigation bar with every competition (linking to its current season)
-and **Clubs**. Every team name links to its club page, `voetbal/clubs/<name>.html`, which lists all
-its matches across competitions and seasons by month, with cards for the last recap and the next
-match. `voetbal/clubs/index.html` lists all clubs with a search box, grouped under the first
-competition they play most matches in. A competition's optional `short` name is
-used in the navigation bar and on club pages.
-
 ### Watched recaps
 
-Watched recaps are marked ✓. This, and the light or dark theme choice, are remembered in the
-browser's localStorage.
+Watched recaps are marked ✓. This, followed competitions and clubs, and the light or dark theme
+choice are remembered in the browser's localStorage.
 
 ## Adding things
 
@@ -118,8 +136,7 @@ browser's localStorage.
   - `sources`.
 
   Its place in the list is its place everywhere on the site. Then run `update --full-rescan` if it
-  reuses an already cached channel. Give it a tile size in the sport's `home` map if it should not
-  be small, and add its logo: the scoreboard API's `leagues[0].logos` lists a light and a dark
+  reuses an already cached channel. Give it a `group` for the competitions page, and add its logo: the scoreboard API's `leagues[0].logos` lists a light and a dark
   version.
 - **New channel**: add it under `channels`, with a `short` name for the play buttons. The YouTube id is the `UC...` id of the channel page.
 - **New sport**: add a fixture provider in `recaps/fixtures/`, a matcher in
