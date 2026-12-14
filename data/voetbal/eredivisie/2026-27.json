@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-13T17:41:39Z",
+ "updated": "2026-12-14T07:54:21Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -6627,7 +6627,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T15:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "SQccj4H9dfM",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "Qkh_0JGDkKM",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6638,7 +6647,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:139",
     "provider_name": "Ajax Amsterdam",
@@ -6666,7 +6675,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "IHyUlrWiW8A",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "0PUWsdmKxwY",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

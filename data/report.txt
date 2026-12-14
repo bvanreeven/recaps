@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 140 with video, 0 played without video
+voetbal/eredivisie/2026-27: 142 with video, 0 played without video
 voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-10-20 VfB Stuttgart - Atlético Madrid  [espn:401915392]
     - 2026-10-20 Napoli - Bodø/Glimt  [espn:401915400]
@@ -16,9 +16,7 @@ voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-12-09 VfB Stuttgart - Lille  [espn:401915365]
     - 2026-12-09 Lens - Bodø/Glimt  [espn:401915370]
     ... and 77 older
-voetbal/premier-league/2026-27: 67 with video, 76 played without video
-    - 2026-11-29 Fulham - AFC Bournemouth  [espn:401879228]
-    - 2026-11-29 Crystal Palace - Hull City  [espn:401879230]
+voetbal/premier-league/2026-27: 68 with video, 78 played without video
     - 2026-11-29 Brighton - Newcastle United  [espn:401879231]
     - 2026-12-01 Coventry City - Ipswich Town  [espn:401879221]
     - 2026-12-02 Liverpool - Sunderland  [espn:401879219]
@@ -32,7 +30,9 @@ voetbal/premier-league/2026-27: 67 with video, 76 played without video
     - 2026-12-05 AFC Bournemouth - Hull City  [espn:401879216]
     - 2026-12-05 Nottingham Forest - Brighton  [espn:401878747]
     - 2026-12-06 Everton - Fulham  [espn:401879212]
-    ... and 61 older
+    - 2026-12-12 Ipswich Town - Newcastle United  [espn:401878744]
+    - 2026-12-12 Fulham - Brentford  [espn:401879206]
+    ... and 63 older
 voetbal/conference-league/2026-27: 21 with video, 327 played without video
     - 2026-12-10 SC Freiburg - Panathinaikos  [espn:401915733]
     - 2026-12-10 Riga FC - Atalanta  [espn:401915734]

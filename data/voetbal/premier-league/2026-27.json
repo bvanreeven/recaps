@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-13T17:41:39Z",
+ "updated": "2026-12-14T07:54:21Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -5920,7 +5920,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T14:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "J8lCzPO0w18",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -5974,7 +5979,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:388",
     "provider_name": "Coventry City",
@@ -6012,7 +6017,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:384",
     "provider_name": "Crystal Palace",
