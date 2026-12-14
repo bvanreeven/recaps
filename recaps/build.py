@@ -238,8 +238,6 @@ class Builder:
             taken.add(slug)
             club["url"] = f"{sport['id']}/clubs/{slug}.html"
             club["competitions"] = list(club["competitions"].values())
-            counts = [sum(m["competition"] is item["competition"] for m in club["matches"]) for item in club["competitions"]]
-            club["primary"] = club["competitions"][counts.index(max(counts))]["competition"]
             club["matches"].sort(key=lambda m: (m["event"]["start"], m["event"]["id"]))
             self.club_urls[club["team"]["id"]] = club["url"]
         return sorted(clubs.values(), key=lambda c: strip_accents(c["team"]["display"]).lower())
@@ -256,7 +254,7 @@ class Builder:
     def render_clubs(self, sport, clubs: list) -> None:
         sections = []
         for competition in sport["competitions"]:
-            members = [c for c in clubs if c["primary"] is competition]
+            members = [c for c in clubs if any(item["competition"] is competition for item in c["competitions"])]
             if members:
                 sections.append({"competition": competition, "has_logo": self.has_logo(competition), "clubs": members})
         self.render(

@@ -116,8 +116,8 @@ calendar grid that marks each GP as upcoming, available (▶) or watched (✓).
 
 Every team name links to its club page, `voetbal/clubs/<name>.html`, which lists all its matches
 across competitions and seasons by month, with cards for the last recap and the next match.
-`voetbal/clubs/index.html` lists all clubs with a search box, grouped under the first competition
-they play most matches in. A competition's optional `short` name is used on club pages.
+`voetbal/clubs/index.html` lists all clubs with a search box, under every competition they play
+in. A competition's optional `short` name is used on club pages.
 
 Everything that depends on the current time is computed in the browser, so the pages stay correct
 between updates.
