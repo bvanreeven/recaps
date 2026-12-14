@@ -501,13 +501,13 @@ a.fixture-team:hover .fixture-name { color: var(--accent); }
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
-.club-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 8px; }
+.club-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
 .club-tile {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 6px;
   min-width: 0;
-  padding: 9px 12px;
+  padding-right: 8px;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -515,6 +515,11 @@ a.fixture-team:hover .fixture-name { color: var(--accent); }
   transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
 .club-tile:hover { border-color: var(--accent); transform: translateY(-1px); box-shadow: 0 4px 14px color-mix(in srgb, var(--text) 8%, transparent); }
+.club-tile-link { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 9px 0 9px 12px; text-decoration: none; }
+.club-tile-link:hover .club-tile-name { color: var(--accent); }
+.club-tile .follow { padding: 5px; }
+.club-tile .follow svg { width: 14px; height: 14px; }
+.club-tile .follow-label { display: none; }
 .club-tile .club-crest { width: 32px; height: 32px; }
 .club-tile .club-initials { font-size: 12px; }
 .club-tile-text { display: grid; gap: 3px; min-width: 0; }
