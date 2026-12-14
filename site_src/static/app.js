@@ -276,7 +276,8 @@
       var list = section.querySelector(".watch-cards");
       items.forEach(function (item) { list.appendChild(item.card); });
       section.hidden = !items.length;
-      section.querySelector(".count").textContent = items.length;
+      var count = section.querySelector(".count");
+      if (count) count.textContent = items.length;
       if (items.length) any = true;
     });
     watchlist.querySelector(".watch-empty").hidden = any;

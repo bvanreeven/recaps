@@ -80,7 +80,7 @@ main button links to the first video from a channel with `neutral_titles`, then 
 | Viaplay Sport | Premier League, Formule 1 | spoilers |
 | FORMULA 1 | Formule 1 (English) | neutral |
 
-### Kijklijst (start page)
+### Nieuw (start page)
 
 `index.html` shows recent and upcoming recaps from all competitions as cards: one card per
 competition and round (a weekend from Friday to Monday or a midweek from Tuesday to Thursday), and
@@ -89,7 +89,7 @@ you have opened:
 
 | Section | Cards |
 |---|---|
-| Nieuw | recaps you have not opened yet, the newest less than 5 days old |
+| (top, no heading) | recaps you have not opened yet, the newest less than 5 days old |
 | Onderweg | round in progress or recaps still expected |
 | Binnenkort | rounds starting within 7 days |
 | Eerder | recaps you have not opened yet, older than 5 days, collapsed |
@@ -100,12 +100,12 @@ The build includes rounds from 21 days back to 8 days ahead.
 ### Following
 
 Every competition page, the Formula 1 page and every club page has a **Volgen** button; the
-competitions page has a star per competition. The kijklijst shows followed competitions (all by
+competitions page has a star per competition. **Nieuw** shows followed competitions (all by
 default) and, from other competitions, the matches of followed clubs.
 
 ### Competitions, clubs and navigation
 
-The top bar has three tabs: **Kijklijst**, **Competities** and **Clubs**. `competities.html` lists
+The top bar has three tabs: **Nieuw**, **Competities** and **Clubs**. `competities.html` lists
 all competitions grouped by their `group` in `config/competitions.yaml`, with a search box, the next
 match and the follow star. Groups appear in the order they are first used, and the order of the
 `competitions` lists sets the order everywhere else. Logos are

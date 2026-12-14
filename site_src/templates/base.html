@@ -39,7 +39,7 @@
     </span>
   </a>
   <nav class="tabs">
-    <a class="tab" href="{{ root }}index.html"{% if current_tab == "home" %} aria-current="page"{% endif %}>{{ nav_icon("home") }}<span>Kijklijst</span></a>
+    <a class="tab" href="{{ root }}index.html"{% if current_tab == "home" %} aria-current="page"{% endif %}>{{ nav_icon("home") }}<span>Nieuw</span></a>
     <a class="tab" href="{{ root }}competities.html"{% if current_tab == "competitions" %} aria-current="page"{% endif %}>{{ nav_icon("competitions") }}<span>Competities</span></a>
     {% if clubs_url %}<a class="tab" href="{{ root }}{{ clubs_url }}"{% if current_tab == "clubs" %} aria-current="page"{% endif %}>{{ nav_icon("clubs") }}<span>Clubs</span></a>{% endif %}
   </nav>

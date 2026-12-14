@@ -5,7 +5,7 @@
   <p class="follow-summary" hidden><span class="follow-text"></span> · <a href="{{ root }}competities.html">Aanpassen</a></p>
   {% for key, label in sections %}
   <section class="watch-section" data-section="{{ key }}" hidden>
-    <h2>{{ label }} <span class="count"></span></h2>
+    {% if key != "nieuw" %}<h2>{{ label }} <span class="count"></span></h2>{% endif %}
     <div class="watch-cards"></div>
   </section>
   {% endfor %}

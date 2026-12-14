@@ -15,7 +15,7 @@
 </header>
 {% endblock %}
 {% block content %}
-<p class="follow-intro">Kies met de ster welke competities in je kijklijst staan.{% if clubs_url %} Een club volg je op de <a href="{{ root }}{{ clubs_url }}">pagina van de club</a>.{% endif %}</p>
+<p class="follow-intro">Kies met de ster welke competities op Nieuw verschijnen.{% if clubs_url %} Een club volg je op de <a href="{{ root }}{{ clubs_url }}">pagina van de club</a>.{% endif %}</p>
 {% for group in groups %}
 <section class="comp-group" data-filter-section data-context="{{ group.name }}">
   <h2>{{ group.name }} <span class="count">{{ group.entries|length }}</span></h2>

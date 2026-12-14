@@ -312,7 +312,7 @@ class Builder:
         self.render(
             "home.html",
             "index.html",
-            page_title="Kijklijst",
+            page_title="Nieuw",
             description="De nieuwste samenvattingen van alle competities, zonder spoilers.",
             og_image=self.og_image(self.default_sport["id"]),
             current_tab="home",
