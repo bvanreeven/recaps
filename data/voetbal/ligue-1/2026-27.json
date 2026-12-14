@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "ligue-1",
  "season": "2026-27",
- "updated": "2026-12-14T20:40:04Z",
+ "updated": "2026-12-14T20:44:56Z",
  "events": [
   {
    "id": "espn:401876489",
@@ -347,7 +347,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-23T18:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "nvpVCi8HsTQ",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -389,7 +394,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-28T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "LJOrPrAppxM",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -814,7 +824,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-04T19:05:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "elCiDEY7wEM",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-14T20:40:04Z",
+ "updated": "2026-12-14T20:44:56Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -8047,7 +8047,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3707",
     "provider_name": "FC Emmen",
@@ -8086,7 +8086,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:2727",
     "provider_name": "FC Volendam",

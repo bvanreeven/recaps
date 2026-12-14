@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-14T20:40:04Z",
+ "updated": "2026-12-14T20:44:56Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6057,7 +6057,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:306",
     "provider_name": "Hull City",

@@ -16,8 +16,7 @@ voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-12-09 VfB Stuttgart - Lille  [espn:401915365]
     - 2026-12-09 Lens - Bodø/Glimt  [espn:401915370]
     ... and 77 older
-voetbal/premier-league/2026-27: 68 with video, 78 played without video
-    - 2026-11-29 Brighton - Newcastle United  [espn:401879231]
+voetbal/premier-league/2026-27: 68 with video, 79 played without video
     - 2026-12-01 Coventry City - Ipswich Town  [espn:401879221]
     - 2026-12-02 Liverpool - Sunderland  [espn:401879219]
     - 2026-12-02 Hull City - Nottingham Forest  [espn:401879220]
@@ -32,7 +31,59 @@ voetbal/premier-league/2026-27: 68 with video, 78 played without video
     - 2026-12-06 Everton - Fulham  [espn:401879212]
     - 2026-12-12 Ipswich Town - Newcastle United  [espn:401878744]
     - 2026-12-12 Fulham - Brentford  [espn:401879206]
-    ... and 63 older
+    - 2026-12-13 Sunderland - Nottingham Forest  [espn:401878741]
+    ... and 64 older
+voetbal/laliga/2026-27: 93 with video, 66 played without video
+    - 2026-11-22 Racing Santander - Real Sociedad  [espn:401882800]
+    - 2026-11-22 Osasuna - Málaga  [espn:401882801]
+    - 2026-11-28 Real Betis - Rayo Vallecano  [espn:401882796]
+    - 2026-11-28 Málaga - Athletic Bilbao  [espn:401882790]
+    - 2026-11-29 Valencia - Osasuna  [espn:401882787]
+    - 2026-11-29 Celta Vigo - Villarreal  [espn:401882795]
+    - 2026-12-04 Alavés - Espanyol  [espn:401882786]
+    - 2026-12-05 Racing Santander - Deportivo La Coruña  [espn:401882780]
+    - 2026-12-05 Rayo Vallecano - Levante  [espn:401882779]
+    - 2026-12-05 Villarreal - Real Sociedad  [espn:401882777]
+    - 2026-12-06 Osasuna - Elche  [espn:401882781]
+    - 2026-12-06 Getafe - Valencia  [espn:401882782]
+    - 2026-12-09 Rayo Vallecano - Athletic Bilbao  [espn:401882849]
+    - 2026-12-12 Levante - Alavés  [espn:401882771]
+    - 2026-12-12 Villarreal - Rayo Vallecano  [espn:401882767]
+    ... and 51 older
+voetbal/bundesliga/2026-27: 10 with video, 105 played without video
+    - 2026-12-05 Union Berlin - Hamburger SV  [espn:401884712]
+    - 2026-12-05 FC Augsburg - 1. FC Köln  [espn:401884713]
+    - 2026-12-05 SC Freiburg - TSG Hoffenheim  [espn:401884715]
+    - 2026-12-05 Bayer Leverkusen - Borussia Mönchengladbach  [espn:401884716]
+    - 2026-12-05 RB Leipzig - Mainz  [espn:401884717]
+    - 2026-12-05 Eintracht Frankfurt - Werder Bremen  [espn:401884714]
+    - 2026-12-06 Schalke 04 - Borussia Dortmund  [espn:401884711]
+    - 2026-12-06 SV Elversberg - VfB Stuttgart  [espn:401884710]
+    - 2026-12-11 Hamburger SV - Schalke 04  [espn:401884704]
+    - 2026-12-12 SC Paderborn - SV Elversberg  [espn:401884701]
+    - 2026-12-12 1. FC Köln - RB Leipzig  [espn:401884703]
+    - 2026-12-12 VfB Stuttgart - Union Berlin  [espn:401884708]
+    - 2026-12-12 Borussia Dortmund - FC Augsburg  [espn:401884709]
+    - 2026-12-12 Borussia Mönchengladbach - Eintracht Frankfurt  [espn:401884705]
+    - 2026-12-13 Mainz - SC Freiburg  [espn:401884706]
+    ... and 90 older
+voetbal/ligue-1/2026-27: 3 with video, 121 played without video
+    - 2026-12-05 Lille - AJ Auxerre  [espn:401876384]
+    - 2026-12-05 Strasbourg - Lorient  [espn:401876379]
+    - 2026-12-05 Paris FC - Le Mans  [espn:401876381]
+    - 2026-12-05 AS Monaco - Angers  [espn:401876382]
+    - 2026-12-05 Lens - Le Havre  [espn:401876385]
+    - 2026-12-06 Troyes - Olympique Lyon  [espn:401876377]
+    - 2026-12-06 Stade Rennes - Brest  [espn:401876380]
+    - 2026-12-06 Olympique Marseille - Nice  [espn:401876383]
+    - 2026-12-11 AJ Auxerre - Toulouse  [espn:401876375]
+    - 2026-12-12 PSG - Paris FC  [espn:401876370]
+    - 2026-12-12 Nice - Lens  [espn:401876371]
+    - 2026-12-12 Le Havre - Le Mans  [espn:401876373]
+    - 2026-12-12 Brest - Troyes  [espn:401876374]
+    - 2026-12-12 Angers - Strasbourg  [espn:401876376]
+    - 2026-12-13 Lorient - Lille  [espn:401876372]
+    ... and 106 older
 voetbal/conference-league/2026-27: 21 with video, 327 played without video
     - 2026-12-10 SC Freiburg - Panathinaikos  [espn:401915733]
     - 2026-12-10 Riga FC - Atalanta  [espn:401915734]

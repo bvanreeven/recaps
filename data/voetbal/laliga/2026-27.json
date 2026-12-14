@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-14T20:40:04Z",
+ "updated": "2026-12-14T20:44:56Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -37,7 +37,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-15T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "9Fj_rDvkuNU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -75,7 +80,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-15T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "kCJH2kOqs4A",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -150,7 +160,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-16T17:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "dzVoisatGWw",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -190,7 +205,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-17T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "jbln5JBlMts",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -228,7 +248,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-19T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "j6P98IWbBys",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -266,7 +291,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-20T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5qdNDs8ZMtY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -304,7 +334,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-21T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "aOZUJ3k9yhU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -344,7 +379,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-22T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "zDnYiWhbiME",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -381,7 +421,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-22T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "-X4BpJy6PGQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -418,7 +463,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-22T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "BId-lkN6qjI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -456,7 +506,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-23T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "s5pFWzJyb0g",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -532,7 +587,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-23T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5brgNgRzDe0",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -647,7 +707,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-25T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "oZiG1Y4Q8Y8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -684,7 +749,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-26T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "L1jQys1NUF8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -762,7 +832,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-27T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ZhBLzB3L_fM",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -837,7 +912,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-28T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "d_b6YjLlvzM",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -875,7 +955,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-29T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "-wrO2nTXVCI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -912,7 +997,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-29T17:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "B28ULBKboxI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -950,7 +1040,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-29T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "tZeKj7zVQVE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -987,7 +1082,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-30T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "JoUdLDDm-MA",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1067,7 +1167,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-30T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "lcTB7ulXlPQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1143,7 +1248,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-08-31T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "M3s5dq-LvS8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1180,7 +1290,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-03T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "wurAqos5-PQ",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1218,7 +1333,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-04T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "X9cxN7LEWqo",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1259,7 +1379,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-05T14:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "46eNONHOGsk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1338,7 +1463,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-05T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "rJOv-hurzjE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1376,7 +1506,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-06T14:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "YtE8cqDcqkY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1487,7 +1622,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-06T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Ls5y_8sDSNg",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1524,7 +1664,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-07T17:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NDuGTYdrimA",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1561,7 +1706,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-07T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "K_6p-UY-pFI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1598,7 +1748,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-11T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Ae0rJQuKykw",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1713,7 +1868,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-12T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "tckloD8oI3w",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1751,7 +1911,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-12T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "3g5SCHhYj6w",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1826,7 +1991,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-13T14:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "AImKbKDbNJ0",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1904,7 +2074,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-13T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "MQTHmvpHGg8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1942,7 +2117,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-14T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "GAjVInoPZtE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -1980,7 +2160,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-15T17:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "mQsPo8oaXGE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2054,7 +2239,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-15T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ov35OpT1kV0",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2171,7 +2361,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-16T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "RN7gYT0U3_k",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2283,7 +2478,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "7mHsFdPiti8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2437,7 +2637,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-19T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "kWe1pdxac5c",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2512,7 +2717,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-20T14:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Jg6sBdxg3AU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2590,7 +2800,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-09-20T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "6baBd69MEa8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2702,7 +2917,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-10T14:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "3kwtOLwMCec",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2740,7 +2960,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-10T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Yef8pPNnFUs",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2777,7 +3002,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-10T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "9iS2hanYIHk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2892,7 +3122,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-11T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "7GaCUVcvRsY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -2967,7 +3202,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-12T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "vOJSi6AMS4A",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3007,7 +3247,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-16T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "V7KFgvgklTk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3045,7 +3290,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-17T12:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "STVnEpZFkCk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3121,7 +3371,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-17T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "kOwze6DlmZI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3310,7 +3565,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "03wWswRC174",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3348,7 +3608,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-19T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "nP7wySzFUzI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3425,7 +3690,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-23T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5yhkZNUcKAE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3579,7 +3849,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-24T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "h9mWcOWzUPY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3619,7 +3894,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-25T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "yBB4qjf9XFs",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3657,7 +3937,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-25T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "4p9OcNwqh40",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3732,7 +4017,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-25T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "cKIRiRiBniE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3769,7 +4059,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-26T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "llsI5hyFcow",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3806,7 +4101,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-30T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "e4jJGONxAgg",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3844,7 +4144,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-31T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "MCXVXidQmo4",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -3958,7 +4263,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-10-31T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "_vhoucSISxg",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4033,7 +4343,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-01T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "McFlsUR1X8c",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4110,7 +4425,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-01T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "oBlyXtR_1Uo",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4187,7 +4507,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-06T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "uPDL5uQ1XS8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4265,7 +4590,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-07T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Mx91Xyl4pOE",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4305,7 +4635,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-07T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "o2NBpn0pcgw",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4342,7 +4677,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-07T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "BSaew77sVXM",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4380,7 +4720,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-08T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5EbHMG2p-yg",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4531,7 +4876,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-08T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "tgK2bCLy1zg",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4571,7 +4921,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-20T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "JKQc3scJ_KY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4687,7 +5042,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-21T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NdYh8W4ZnP8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4724,7 +5084,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-21T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "w79sKgGb6-o",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4762,7 +5127,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-22T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "dq_PRtpNtbw",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4875,7 +5245,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-22T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "2EOB3rKJgCU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4912,7 +5287,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-23T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "96Fgyciy8Ko",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -4950,7 +5330,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-27T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "EZszuHVRoFI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5067,7 +5452,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-28T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "alAjxySQvW8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5104,7 +5494,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-28T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "KT9mnjRiCmU",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5182,7 +5577,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-29T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Nzz0Vy22qvk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5256,7 +5656,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-29T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "U9QvUPPMDrI",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5293,7 +5698,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-11-30T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "uqp55L8CoIk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5330,7 +5740,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-02T18:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "08oXk48wcJo",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5369,7 +5784,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-02T20:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "5HKJbN42wTo",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5560,7 +5980,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-05T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "KwYcNbvwIKc",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5637,7 +6062,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-06T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "-GP0GBS1Jqc",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5713,7 +6143,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-06T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "lOE7bkZjz2Q",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5750,7 +6185,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-07T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "t5mb7fRey24",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5828,7 +6268,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-11T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "JP9x8UjB170",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5941,7 +6386,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-12T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ryopRfHH5LM",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -5980,7 +6430,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-12T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "BBYleIfRzkk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6018,7 +6473,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "jZVaWZxRIxw",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6135,7 +6595,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-13T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "klmVhohwKg4",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
