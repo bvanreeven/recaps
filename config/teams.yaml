@@ -86,3 +86,15 @@ teams:
   West Ham United: {display: West Ham United, aliases: [Hammers]}
   Sporting CP: {display: Sporting Portugal}
   Shakhtar Donetsk: {display: Sjachtar Donetsk}
+  FC Cologne: {display: 1. FC Köln, aliases: [FC Köln, Köln, Keulen]}
+  Hamburg SV: {display: Hamburger SV, aliases: [HSV, Hamburg]}
+  Borussia Mönchengladbach: {display: Borussia Mönchengladbach, aliases: [Gladbach]}
+  1. FC Union Berlin: {display: Union Berlin}
+  SC Paderborn 07: {display: SC Paderborn}
+  Athletic Club: {display: Athletic Bilbao, aliases: [Athletic Club, Bilbao]}
+  Deportivo: {display: Deportivo La Coruña, aliases: [Deportivo A Coruña, Depor]}
+  Stade Rennais: {display: Stade Rennes, aliases: [Rennes, Stade Rennais]}
+  Le Havre AC: {display: Le Havre}
+  Lille: {display: Lille, aliases: [LOSC, Rijsel]}
+  Lyon: {display: Olympique Lyon, aliases: [Lyon, OL]}
+  Marseille: {display: Olympique Marseille, aliases: [Marseille, OM]}

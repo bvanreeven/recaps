@@ -76,8 +76,8 @@ main button links to the first video from a channel with `neutral_titles`, then 
 |---|---|---|
 | NOS Sport | Eredivisie, Nations League (Oranje) | neutral |
 | ESPN NL | Keuken Kampioen Divisie, KNVB Beker, Eredivisie (fallback) | spoilers |
-| Ziggo Sport | Champions League, Conference League, Nations League | spoilers |
-| Viaplay Sport | Premier League, Formule 1 | spoilers |
+| Ziggo Sport | Champions League, Conference League, LaLiga, Nations League | spoilers |
+| Viaplay Sport | Premier League, Bundesliga, Ligue 1, Formule 1 | spoilers |
 | FORMULA 1 | Formule 1 (English) | neutral |
 
 ### Nieuw (start page)

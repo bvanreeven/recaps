@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "champions-league",
  "season": "2026-27",
- "updated": "2026-12-14T07:54:21Z",
+ "updated": "2026-12-14T20:40:04Z",
  "events": [
   {
    "id": "espn:401877823",
@@ -2351,11 +2351,13 @@
     "id": "espn:167",
     "provider_name": "Lyon",
     "names": [
-     "Lyon"
+     "Lyon",
+     "OL",
+     "Olympique Lyon"
     ],
     "abbreviation": "LYON",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-    "display": "Lyon"
+    "display": "Olympique Lyon"
    },
    "sessions": [
     {
@@ -2886,11 +2888,13 @@
     "id": "espn:167",
     "provider_name": "Lyon",
     "names": [
-     "Lyon"
+     "Lyon",
+     "OL",
+     "Olympique Lyon"
     ],
     "abbreviation": "LYON",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-    "display": "Lyon"
+    "display": "Olympique Lyon"
    },
    "away": {
     "id": "espn:433",
@@ -3019,11 +3023,13 @@
     "id": "espn:167",
     "provider_name": "Lyon",
     "names": [
-     "Lyon"
+     "Lyon",
+     "OL",
+     "Olympique Lyon"
     ],
     "abbreviation": "LYON",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-    "display": "Lyon"
+    "display": "Olympique Lyon"
    },
    "sessions": [
     {
@@ -3486,11 +3492,13 @@
     "id": "espn:167",
     "provider_name": "Lyon",
     "names": [
-     "Lyon"
+     "Lyon",
+     "OL",
+     "Olympique Lyon"
     ],
     "abbreviation": "LYON",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-    "display": "Lyon"
+    "display": "Olympique Lyon"
    },
    "away": {
     "id": "espn:436",
@@ -3699,7 +3707,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -4578,7 +4588,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -5503,7 +5515,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -6073,7 +6087,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -7324,7 +7340,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -7892,7 +7910,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -8397,7 +8417,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -9450,7 +9472,9 @@
     "id": "espn:166",
     "provider_name": "Lille",
     "names": [
-     "Lille"
+     "LOSC",
+     "Lille",
+     "Rijsel"
     ],
     "abbreviation": "LILL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",

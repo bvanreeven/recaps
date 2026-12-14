@@ -66,6 +66,33 @@ sports:
           - channel: viaplay_nl
         seasons: ["2026-27"]
 
+      - id: laliga
+        name: LaLiga
+        group: Spanje
+        fixtures: {provider: espn_soccer, league: esp.1}
+        keywords: [la liga, laliga]
+        sources:
+          - channel: ziggo_sport
+        seasons: ["2026-27"]
+
+      - id: bundesliga
+        name: Bundesliga
+        group: Duitsland
+        fixtures: {provider: espn_soccer, league: ger.1}
+        keywords: [bundesliga]
+        sources:
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
+      - id: ligue-1
+        name: Ligue 1
+        group: Frankrijk
+        fixtures: {provider: espn_soccer, league: fra.1}
+        keywords: [ligue 1]
+        sources:
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
       - id: conference-league
         name: Conference League
         group: Europa
