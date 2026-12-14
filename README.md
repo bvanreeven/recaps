@@ -106,8 +106,9 @@ default) and, from other competitions, the matches of followed clubs.
 ### Competitions, clubs and navigation
 
 The top bar has three tabs: **Nieuw**, **Competities** and **Clubs**. `competities.html` lists
-all competitions grouped by their `group` in `config/competitions.yaml`, with a search box, the next
-match and the follow star. Groups appear in the order they are first used, and the order of the
+all competitions grouped by their `group` in `config/competitions.yaml` (Nationaal or
+Internationaal), with a search box, the next match, the follow star and, for a competition with a
+`country`, its flag. `update` downloads those flags. Groups appear in the order they are first used, and the order of the
 `competitions` lists sets the order everywhere else. Logos are
 `site_src/static/logos/<competition id>.png`, with a `-dark.png` variant for dark mode.
 

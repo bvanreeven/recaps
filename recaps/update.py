@@ -74,7 +74,8 @@ def run(only: str | None = None, skip_fixtures: bool = False, skip_youtube: bool
         events = load_events(sport, competition, season_id, teams, skip_fixtures, log)
         season_events[(sport["id"], competition["id"], season_id)] = events
         log(f"  {sport['id']}/{competition['id']}/{season_id}: {len(events)} events")
-    ensure_assets([event for events in season_events.values() for event in events], log)
+    countries = {c["country"] for s in config["sports"] for c in s["competitions"] if c.get("country")}
+    ensure_assets([event for events in season_events.values() for event in events], log, countries)
 
     caches = {}
     for _, competition, _ in seasons:

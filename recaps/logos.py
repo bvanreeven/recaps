@@ -33,12 +33,12 @@ def flag_file(code: str):
     return FLAG_DIR / f"{code}.svg"
 
 
-def ensure_assets(events: list, log) -> None:
+def ensure_assets(events: list, log, flag_codes=()) -> None:
     TEAM_DIR.mkdir(parents=True, exist_ok=True)
     TEAM_LARGE_DIR.mkdir(parents=True, exist_ok=True)
     FLAG_DIR.mkdir(parents=True, exist_ok=True)
     teams = {}
-    codes = set()
+    codes = set(flag_codes)
     for event in events:
         for side in ("home", "away"):
             team = event.get(side)

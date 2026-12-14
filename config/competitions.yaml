@@ -36,10 +36,12 @@ sports:
     matcher: football
     competitions:
     # The order of this list is the order of the competitions everywhere on the site. group is the
-    # heading on the competitions page; groups appear in the order they are first used.
+    # heading on the competitions page; groups appear in the order they are first used. country is
+    # a flagcdn.com code, shown as a flag next to the name.
       - id: eredivisie
         name: Eredivisie
-        group: Nederland
+        group: Nationaal
+        country: nl
         fixtures: {provider: espn_soccer, league: ned.1}
         keywords: [eredivisie]
         sources:
@@ -48,63 +50,22 @@ sports:
             require_keywords: false
         seasons: ["2026-27"]
 
-      - id: champions-league
-        name: Champions League
-        group: Europa
-        fixtures: {provider: espn_soccer, leagues: [uefa.champions_qual, uefa.champions]}
-        keywords: [champions league]
+      - id: keuken-kampioen-divisie
+        name: Keuken Kampioen Divisie
+        group: Nationaal
+        country: nl
+        short: KKD
+        fixtures: {provider: espn_soccer, league: ned.2}
+        keywords: [keuken kampioen divisie, kkd]
         sources:
-          - channel: ziggo_sport
-        seasons: ["2026-27"]
-
-      - id: premier-league
-        name: Premier League
-        group: Engeland
-        fixtures: {provider: espn_soccer, league: eng.1}
-        keywords: [premier league]
-        sources:
-          - channel: viaplay_nl
-        seasons: ["2026-27"]
-
-      - id: laliga
-        name: LaLiga
-        group: Spanje
-        fixtures: {provider: espn_soccer, league: esp.1}
-        keywords: [la liga, laliga]
-        sources:
-          - channel: ziggo_sport
-        seasons: ["2026-27"]
-
-      - id: bundesliga
-        name: Bundesliga
-        group: Duitsland
-        fixtures: {provider: espn_soccer, league: ger.1}
-        keywords: [bundesliga]
-        sources:
-          - channel: viaplay_nl
-        seasons: ["2026-27"]
-
-      - id: ligue-1
-        name: Ligue 1
-        group: Frankrijk
-        fixtures: {provider: espn_soccer, league: fra.1}
-        keywords: [ligue 1]
-        sources:
-          - channel: viaplay_nl
-        seasons: ["2026-27"]
-
-      - id: conference-league
-        name: Conference League
-        group: Europa
-        fixtures: {provider: espn_soccer, leagues: [uefa.europa.conf_qual, uefa.europa.conf]}
-        keywords: [conference league]
-        sources:
-          - channel: ziggo_sport
+          - channel: espn_nl
+            require_keywords: false
         seasons: ["2026-27"]
 
       - id: knvb-beker
         name: KNVB Beker
-        group: Nederland
+        group: Nationaal
+        country: nl
         fixtures:
           provider: espn_soccer
           league: ned.cup
@@ -115,20 +76,67 @@ sports:
             require_keywords: false
         seasons: ["2026-27"]
 
-      - id: keuken-kampioen-divisie
-        name: Keuken Kampioen Divisie
-        group: Nederland
-        short: KKD
-        fixtures: {provider: espn_soccer, league: ned.2}
-        keywords: [keuken kampioen divisie, kkd]
+      - id: premier-league
+        name: Premier League
+        group: Nationaal
+        country: gb-eng
+        fixtures: {provider: espn_soccer, league: eng.1}
+        keywords: [premier league]
         sources:
-          - channel: espn_nl
-            require_keywords: false
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
+      - id: laliga
+        name: LaLiga
+        group: Nationaal
+        country: es
+        fixtures: {provider: espn_soccer, league: esp.1}
+        keywords: [la liga, laliga]
+        sources:
+          - channel: ziggo_sport
+        seasons: ["2026-27"]
+
+      - id: bundesliga
+        name: Bundesliga
+        group: Nationaal
+        country: de
+        fixtures: {provider: espn_soccer, league: ger.1}
+        keywords: [bundesliga]
+        sources:
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
+      - id: ligue-1
+        name: Ligue 1
+        group: Nationaal
+        country: fr
+        fixtures: {provider: espn_soccer, league: fra.1}
+        keywords: [ligue 1]
+        sources:
+          - channel: viaplay_nl
+        seasons: ["2026-27"]
+
+      - id: champions-league
+        name: Champions League
+        group: Internationaal
+        fixtures: {provider: espn_soccer, leagues: [uefa.champions_qual, uefa.champions]}
+        keywords: [champions league]
+        sources:
+          - channel: ziggo_sport
+        seasons: ["2026-27"]
+
+      - id: conference-league
+        name: Conference League
+        group: Internationaal
+        fixtures: {provider: espn_soccer, leagues: [uefa.europa.conf_qual, uefa.europa.conf]}
+        keywords: [conference league]
+        sources:
+          - channel: ziggo_sport
         seasons: ["2026-27"]
 
       - id: nations-league
         name: Nations League
-        group: Interlands
+        group: Internationaal
         fixtures: {provider: espn_soccer, league: uefa.nations}
         keywords: [nations league]
         sources:
@@ -143,7 +151,7 @@ sports:
     competitions:
       - id: formule-1
         name: Formule 1
-        group: Motorsport
+        group: Internationaal
         fixtures: {provider: jolpica_f1}
         keywords: [formule 1, formula 1, f1, grand prix, gp]
         sessions: [sprint_qualifying, sprint, qualifying, race]

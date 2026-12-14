@@ -25,7 +25,7 @@
       <a class="comp-link" href="{{ root }}{{ entry.home_url }}">
         <span class="comp-item-logo">{% if entry.logo %}{{ logo(root, entry.competition.id) }}{% endif %}</span>
         <span class="comp-item-text">
-          <span class="comp-item-name">{{ entry.competition.name }}</span>
+          <span class="comp-item-name">{{ entry.competition.name }}{{ flag(entry.competition.country) }}</span>
           <span class="comp-item-next" data-starts="{{ entry.next_starts|join(' ') }}"><span class="comp-item-season">{{ entry.season_id|season_label }} · </span><span class="next-text">{{ entry.next_starts[0]|next_label if entry.next_starts else "Geen wedstrijden gepland" }}</span></span>
         </span>
       </a>
