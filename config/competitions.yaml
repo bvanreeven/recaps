@@ -96,6 +96,16 @@ sports:
           - channel: ziggo_sport
         seasons: ["2026-27"]
 
+      - id: serie-a
+        name: Serie A
+        group: Nationaal
+        country: it
+        fixtures: {provider: espn_soccer, league: ita.1}
+        keywords: [serie a]
+        sources:
+          - channel: ziggo_sport
+        seasons: ["2026-27"]
+
       - id: bundesliga
         name: Bundesliga
         group: Nationaal

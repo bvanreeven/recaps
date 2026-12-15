@@ -53,6 +53,23 @@ voetbal/laliga/2026-27: 93 with video, 68 played without video
     - 2026-12-13 Deportivo La Coruña - Athletic Bilbao  [espn:401882774]
     - 2026-12-13 Real Sociedad - Getafe  [espn:401882768]
     ... and 53 older
+voetbal/serie-a/2026-27: 92 with video, 57 played without video
+    - 2026-11-08 Monza - Atalanta  [espn:401874800]
+    - 2026-11-08 Genoa - AC Milan  [espn:401875018]
+    - 2026-11-21 Lazio - Lecce  [espn:401874981]
+    - 2026-11-22 Sassuolo - Genoa  [espn:401874960]
+    - 2026-11-22 Bologna - Udinese  [espn:401875047]
+    - 2026-11-23 Monza - Fiorentina  [espn:401875009]
+    - 2026-11-27 Venezia - Bologna  [espn:401875004]
+    - 2026-11-28 Frosinone - Parma  [espn:401875081]
+    - 2026-11-29 Udinese - Fiorentina  [espn:401875031]
+    - 2026-12-06 Genoa - Torino  [espn:401875017]
+    - 2026-12-07 Fiorentina - Cagliari  [espn:401875107]
+    - 2026-12-11 Udinese - Frosinone  [espn:401874775]
+    - 2026-12-12 Cagliari - Venezia  [espn:401874820]
+    - 2026-12-12 Lecce - Sassuolo  [espn:401874982]
+    - 2026-12-13 Parma - Fiorentina  [espn:401874761]
+    ... and 42 older
 voetbal/bundesliga/2026-27: 10 with video, 107 played without video
     - 2026-12-05 SC Freiburg - TSG Hoffenheim  [espn:401884715]
     - 2026-12-05 Bayer Leverkusen - Borussia Mönchengladbach  [espn:401884716]
