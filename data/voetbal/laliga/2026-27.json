@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-14T20:44:56Z",
+ "updated": "2026-12-15T05:07:41Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6611,7 +6611,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:88",
     "provider_name": "Espanyol",
