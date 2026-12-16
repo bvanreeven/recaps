@@ -36,8 +36,7 @@ voetbal/premier-league/2026-27: 69 with video, 81 played without video
     - 2026-12-13 Coventry City - Aston Villa  [espn:401879208]
     - 2026-12-13 Crystal Palace - Manchester United  [espn:401879207]
     ... and 66 older
-voetbal/laliga/2026-27: 93 with video, 68 played without video
-    - 2026-11-28 Real Betis - Rayo Vallecano  [espn:401882796]
+voetbal/laliga/2026-27: 93 with video, 69 played without video
     - 2026-11-28 Málaga - Athletic Bilbao  [espn:401882790]
     - 2026-11-29 Valencia - Osasuna  [espn:401882787]
     - 2026-11-29 Celta Vigo - Villarreal  [espn:401882795]
@@ -52,7 +51,8 @@ voetbal/laliga/2026-27: 93 with video, 68 played without video
     - 2026-12-12 Villarreal - Rayo Vallecano  [espn:401882767]
     - 2026-12-13 Deportivo La Coruña - Athletic Bilbao  [espn:401882774]
     - 2026-12-13 Real Sociedad - Getafe  [espn:401882768]
-    ... and 53 older
+    - 2026-12-14 Espanyol - Celta Vigo  [espn:401882772]
+    ... and 54 older
 voetbal/serie-a/2026-27: 92 with video, 58 played without video
     - 2026-11-08 Genoa - AC Milan  [espn:401875018]
     - 2026-11-21 Lazio - Lecce  [espn:401874981]
