@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-16T21:44:37Z",
+ "updated": "2026-12-17T02:25:33Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -3629,7 +3629,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-16T17:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "eID3m3A1Tp8",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3668,7 +3673,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-16T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "2hnu__KioTk",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -3679,7 +3689,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:148",
     "provider_name": "PSV Eindhoven",
@@ -3706,7 +3716,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-16T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "q8ugUrszRtI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
