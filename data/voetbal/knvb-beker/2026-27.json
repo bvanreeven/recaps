@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "knvb-beker",
  "season": "2026-27",
- "updated": "2026-12-17T16:34:56Z",
+ "updated": "2026-12-17T21:13:59Z",
  "events": [
   {
    "id": "espn:401907192",
@@ -3732,7 +3732,7 @@
    "stage": "2e ronde",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:7049",
     "provider_name": "Excelsior '31",

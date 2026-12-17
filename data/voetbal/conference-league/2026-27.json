@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "conference-league",
  "season": "2026-27",
- "updated": "2026-12-17T16:34:56Z",
+ "updated": "2026-12-17T21:13:59Z",
  "events": [
   {
    "id": "espn:401877789",
@@ -13293,7 +13293,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:8089",
     "provider_name": "Universitatea Craiova",
@@ -13334,7 +13334,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:2994",
     "provider_name": "Braga",
@@ -13371,7 +13371,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:10834",
     "provider_name": "CSKA Sofia",
@@ -13408,7 +13408,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:443",
     "provider_name": "Panathinaikos",
@@ -13446,7 +13446,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:22281",
     "provider_name": "Pafos",
@@ -13484,7 +13484,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3611",
     "provider_name": "KAA Gent",
@@ -13521,7 +13521,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:20703",
     "provider_name": "Inter D'Escaldes",
@@ -13558,7 +13558,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:20028",
     "provider_name": "Kauno Zalgiris",
@@ -13596,7 +13596,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:7922",
     "provider_name": "Jablonec",
@@ -13633,7 +13633,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:2290",
     "provider_name": "Red Star Belgrade",
@@ -13673,7 +13673,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:20710",
     "provider_name": "Borac Banja Luka",
@@ -13711,7 +13711,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:152",
     "provider_name": "FC Twente",
@@ -13748,7 +13748,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:7672",
     "provider_name": "FC Lugano",
@@ -13785,7 +13785,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:105",
     "provider_name": "Atalanta",
@@ -13823,7 +13823,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:174",
     "provider_name": "AS Monaco",
@@ -13862,7 +13862,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3101",
     "provider_name": "FC Nordsjælland",
@@ -13900,7 +13900,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:572",
     "provider_name": "FC Midtjylland",
@@ -13938,7 +13938,7 @@
    "stage": "Competitiefase",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:139",
     "provider_name": "Ajax Amsterdam",
