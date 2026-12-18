@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-18T06:35:46Z",
+ "updated": "2026-12-18T13:52:57Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -6285,43 +6285,6 @@
    ]
   },
   {
-   "id": "espn:401875529",
-   "kind": "match",
-   "start": "2026-12-06T15:45:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "postponed",
-   "home": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
-    "names": [
-     "ADO Den Haag"
-    ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
-   },
-   "away": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
-    "names": [
-     "Excelsior"
-    ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2026-12-06T15:45:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875516",
    "kind": "match",
    "start": "2026-12-12T15:30:00Z",
@@ -7371,44 +7334,6 @@
    ]
   },
   {
-   "id": "espn:401875446",
-   "kind": "match",
-   "start": "2027-01-15T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "away": {
-    "id": "espn:151",
-    "provider_name": "Sparta Rotterdam",
-    "names": [
-     "Sparta",
-     "Sparta Rotterdam"
-    ],
-    "abbreviation": "SPA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-    "display": "Sparta Rotterdam"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-15T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875676",
    "kind": "match",
    "start": "2027-01-16T15:30:00Z",
@@ -7480,6 +7405,44 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-01-16T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875446",
+   "kind": "match",
+   "start": "2027-01-16T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "away": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+    "display": "Sparta Rotterdam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T19:00:00Z",
      "videos": []
     }
    ]
@@ -8389,6 +8352,43 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-01-31T15:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875529",
+   "kind": "match",
+   "start": "2027-02-05T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-05T20:00:00Z",
      "videos": []
     }
    ]

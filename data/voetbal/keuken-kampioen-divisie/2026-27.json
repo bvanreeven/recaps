@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-18T06:35:46Z",
+ "updated": "2026-12-18T13:52:57Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -8656,6 +8656,43 @@
    ]
   },
   {
+   "id": "espn:401876083",
+   "kind": "match",
+   "start": "2027-01-08T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:9983",
+    "provider_name": "Jong PSV",
+    "names": [
+     "Jong PSV"
+    ],
+    "abbreviation": "JPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9983.png",
+    "display": "Jong PSV"
+   },
+   "away": {
+    "id": "espn:5291",
+    "provider_name": "Almere City",
+    "names": [
+     "Almere City"
+    ],
+    "abbreviation": "ALM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
+    "display": "Almere City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-08T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401875475",
    "kind": "match",
    "start": "2027-01-09T15:30:00Z",
@@ -8846,43 +8883,6 @@
    ]
   },
   {
-   "id": "espn:401876083",
-   "kind": "match",
-   "start": "2027-01-11T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:9983",
-    "provider_name": "Jong PSV",
-    "names": [
-     "Jong PSV"
-    ],
-    "abbreviation": "JPS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9983.png",
-    "display": "Jong PSV"
-   },
-   "away": {
-    "id": "espn:5291",
-    "provider_name": "Almere City",
-    "names": [
-     "Almere City"
-    ],
-    "abbreviation": "ALM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
-    "display": "Almere City"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-11T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875470",
    "kind": "match",
    "start": "2027-01-15T19:00:00Z",
@@ -8960,43 +8960,6 @@
    ]
   },
   {
-   "id": "espn:401875472",
-   "kind": "match",
-   "start": "2027-01-15T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:144",
-    "provider_name": "De Graafschap",
-    "names": [
-     "De Graafschap"
-    ],
-    "abbreviation": "GRA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/144.png",
-    "display": "De Graafschap"
-   },
-   "away": {
-    "id": "espn:3732",
-    "provider_name": "FC Eindhoven",
-    "names": [
-     "FC Eindhoven"
-    ],
-    "abbreviation": "EIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
-    "display": "FC Eindhoven"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-15T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401876084",
    "kind": "match",
    "start": "2027-01-15T19:00:00Z",
@@ -9024,43 +8987,6 @@
     "abbreviation": "DBO",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/271.png",
     "display": "FC Den Bosch"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-15T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401876085",
-   "kind": "match",
-   "start": "2027-01-15T19:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:141",
-    "provider_name": "NAC Breda",
-    "names": [
-     "NAC Breda"
-    ],
-    "abbreviation": "NAC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/141.png",
-    "display": "NAC Breda"
-   },
-   "away": {
-    "id": "espn:9983",
-    "provider_name": "Jong PSV",
-    "names": [
-     "Jong PSV"
-    ],
-    "abbreviation": "JPS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9983.png",
-    "display": "Jong PSV"
    },
    "sessions": [
     {
@@ -9218,6 +9144,80 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-01-16T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875472",
+   "kind": "match",
+   "start": "2027-01-16T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:144",
+    "provider_name": "De Graafschap",
+    "names": [
+     "De Graafschap"
+    ],
+    "abbreviation": "GRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/144.png",
+    "display": "De Graafschap"
+   },
+   "away": {
+    "id": "espn:3732",
+    "provider_name": "FC Eindhoven",
+    "names": [
+     "FC Eindhoven"
+    ],
+    "abbreviation": "EIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
+    "display": "FC Eindhoven"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401876085",
+   "kind": "match",
+   "start": "2027-01-18T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:141",
+    "provider_name": "NAC Breda",
+    "names": [
+     "NAC Breda"
+    ],
+    "abbreviation": "NAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/141.png",
+    "display": "NAC Breda"
+   },
+   "away": {
+    "id": "espn:9983",
+    "provider_name": "Jong PSV",
+    "names": [
+     "Jong PSV"
+    ],
+    "abbreviation": "JPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9983.png",
+    "display": "Jong PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-18T19:00:00Z",
      "videos": []
     }
    ]
@@ -9492,7 +9492,7 @@
   {
    "id": "espn:401876097",
    "kind": "match",
-   "start": "2027-01-23T15:30:00Z",
+   "start": "2027-01-23T17:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9521,7 +9521,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-23T15:30:00Z",
+     "start": "2027-01-23T17:45:00Z",
      "videos": []
     }
    ]
@@ -10019,7 +10019,7 @@
   {
    "id": "espn:401876111",
    "kind": "match",
-   "start": "2027-02-05T19:00:00Z",
+   "start": "2027-02-04T17:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10048,7 +10048,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-05T19:00:00Z",
+     "start": "2027-02-04T17:45:00Z",
      "videos": []
     }
    ]
