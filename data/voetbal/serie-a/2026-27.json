@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2026-12-18T13:52:57Z",
+ "updated": "2026-12-18T18:54:51Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -6066,7 +6066,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:4057",
     "provider_name": "Frosinone",

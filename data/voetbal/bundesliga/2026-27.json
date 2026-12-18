@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "bundesliga",
  "season": "2026-27",
- "updated": "2026-12-18T13:52:57Z",
+ "updated": "2026-12-18T18:54:51Z",
  "events": [
   {
    "id": "espn:401884817",
@@ -6481,9 +6481,48 @@
    ]
   },
   {
+   "id": "espn:401884651",
+   "kind": "match",
+   "start": "2027-01-29T19:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3841",
+    "provider_name": "FC Augsburg",
+    "names": [
+     "Augsburg",
+     "FC Augsburg"
+    ],
+    "abbreviation": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "display": "FC Augsburg"
+   },
+   "away": {
+    "id": "espn:125",
+    "provider_name": "Eintracht Frankfurt",
+    "names": [
+     "Eintracht Frankfurt",
+     "Frankfurt"
+    ],
+    "abbreviation": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "display": "Eintracht Frankfurt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-29T19:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401884647",
    "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
+   "start": "2027-01-30T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6514,89 +6553,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884648",
-   "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:122",
-    "provider_name": "FC Cologne",
-    "names": [
-     "1. FC Köln",
-     "Cologne",
-     "FC Cologne",
-     "FC Köln",
-     "Keulen",
-     "Köln"
-    ],
-    "abbreviation": "KOE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-    "display": "1. FC Köln"
-   },
-   "away": {
-    "id": "espn:134",
-    "provider_name": "VfB Stuttgart",
-    "names": [
-     "Stuttgart",
-     "VfB Stuttgart"
-    ],
-    "abbreviation": "VFB",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-    "display": "VfB Stuttgart"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884649",
-   "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:598",
-    "provider_name": "1. FC Union Berlin",
-    "names": [
-     "1. FC Union Berlin",
-     "Union Berlin"
-    ],
-    "abbreviation": "FCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-    "display": "Union Berlin"
-   },
-   "away": {
-    "id": "espn:131",
-    "provider_name": "Bayer Leverkusen",
-    "names": [
-     "Bayer Leverkusen",
-     "Leverkusen"
-    ],
-    "abbreviation": "B04",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-    "display": "Bayer Leverkusen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
+     "start": "2027-01-30T14:30:00Z",
      "videos": []
     }
    ]
@@ -6604,7 +6561,7 @@
   {
    "id": "espn:401884650",
    "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
+   "start": "2027-01-30T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6636,46 +6593,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884651",
-   "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3841",
-    "provider_name": "FC Augsburg",
-    "names": [
-     "Augsburg",
-     "FC Augsburg"
-    ],
-    "abbreviation": "FCA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-    "display": "FC Augsburg"
-   },
-   "away": {
-    "id": "espn:125",
-    "provider_name": "Eintracht Frankfurt",
-    "names": [
-     "Eintracht Frankfurt",
-     "Frankfurt"
-    ],
-    "abbreviation": "SGE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-    "display": "Eintracht Frankfurt"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
+     "start": "2027-01-30T14:30:00Z",
      "videos": []
     }
    ]
@@ -6683,7 +6601,7 @@
   {
    "id": "espn:401884652",
    "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
+   "start": "2027-01-30T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6715,7 +6633,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
+     "start": "2027-01-30T14:30:00Z",
      "videos": []
     }
    ]
@@ -6723,7 +6641,7 @@
   {
    "id": "espn:401884653",
    "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
+   "start": "2027-01-30T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6753,46 +6671,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884654",
-   "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:124",
-    "provider_name": "Borussia Dortmund",
-    "names": [
-     "Borussia Dortmund",
-     "Dortmund"
-    ],
-    "abbreviation": "DOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-    "display": "Borussia Dortmund"
-   },
-   "away": {
-    "id": "espn:7911",
-    "provider_name": "TSG Hoffenheim",
-    "names": [
-     "Hoffenheim",
-     "TSG Hoffenheim"
-    ],
-    "abbreviation": "TSG",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-    "display": "TSG Hoffenheim"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
+     "start": "2027-01-30T14:30:00Z",
      "videos": []
     }
    ]
@@ -6800,7 +6679,7 @@
   {
    "id": "espn:401884655",
    "kind": "match",
-   "start": "2027-01-30T20:00:00Z",
+   "start": "2027-01-30T17:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6832,71 +6711,20 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-30T20:00:00Z",
+     "start": "2027-01-30T17:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401884638",
+   "id": "espn:401884649",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-01-31T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:3307",
-    "provider_name": "SC Paderborn 07",
-    "names": [
-     "Paderborn",
-     "SC Paderborn",
-     "SC Paderborn 07"
-    ],
-    "abbreviation": "SCP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-    "display": "SC Paderborn"
-   },
-   "away": {
-    "id": "espn:124",
-    "provider_name": "Borussia Dortmund",
-    "names": [
-     "Borussia Dortmund",
-     "Dortmund"
-    ],
-    "abbreviation": "DOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-    "display": "Borussia Dortmund"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884639",
-   "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:133",
-    "provider_name": "Schalke 04",
-    "names": [
-     "Schalke",
-     "Schalke 04"
-    ],
-    "abbreviation": "S04",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-    "display": "Schalke 04"
-   },
-   "away": {
     "id": "espn:598",
     "provider_name": "1. FC Union Berlin",
     "names": [
@@ -6907,11 +6735,104 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
     "display": "Union Berlin"
    },
+   "away": {
+    "id": "espn:131",
+    "provider_name": "Bayer Leverkusen",
+    "names": [
+     "Bayer Leverkusen",
+     "Leverkusen"
+    ],
+    "abbreviation": "B04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "display": "Bayer Leverkusen"
+   },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-01-31T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884654",
+   "kind": "match",
+   "start": "2027-01-31T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "display": "Borussia Dortmund"
+   },
+   "away": {
+    "id": "espn:7911",
+    "provider_name": "TSG Hoffenheim",
+    "names": [
+     "Hoffenheim",
+     "TSG Hoffenheim"
+    ],
+    "abbreviation": "TSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "display": "TSG Hoffenheim"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-31T16:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884648",
+   "kind": "match",
+   "start": "2027-01-31T18:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:122",
+    "provider_name": "FC Cologne",
+    "names": [
+     "1. FC Köln",
+     "Cologne",
+     "FC Cologne",
+     "FC Köln",
+     "Keulen",
+     "Köln"
+    ],
+    "abbreviation": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "display": "1. FC Köln"
+   },
+   "away": {
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
+    "names": [
+     "Stuttgart",
+     "VfB Stuttgart"
+    ],
+    "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "display": "VfB Stuttgart"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-31T18:30:00Z",
      "videos": []
     }
    ]
@@ -6919,7 +6840,7 @@
   {
    "id": "espn:401884640",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-05T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6954,47 +6875,46 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-05T19:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401884641",
+   "id": "espn:401884639",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-06T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:127",
-    "provider_name": "Hamburg SV",
+    "id": "espn:133",
+    "provider_name": "Schalke 04",
     "names": [
-     "HSV",
-     "Hamburg",
-     "Hamburg SV",
-     "Hamburger SV"
+     "Schalke",
+     "Schalke 04"
     ],
-    "abbreviation": "HSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "display": "Hamburger SV"
+    "abbreviation": "S04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+    "display": "Schalke 04"
    },
    "away": {
-    "id": "espn:11420",
-    "provider_name": "RB Leipzig",
+    "id": "espn:598",
+    "provider_name": "1. FC Union Berlin",
     "names": [
-     "RB Leipzig"
+     "1. FC Union Berlin",
+     "Union Berlin"
     ],
-    "abbreviation": "RBL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-    "display": "RB Leipzig"
+    "abbreviation": "FCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "display": "Union Berlin"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-06T14:30:00Z",
      "videos": []
     }
    ]
@@ -7002,7 +6922,7 @@
   {
    "id": "espn:401884642",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-06T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7033,7 +6953,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-06T14:30:00Z",
      "videos": []
     }
    ]
@@ -7041,7 +6961,7 @@
   {
    "id": "espn:401884643",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-06T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7071,7 +6991,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-06T14:30:00Z",
      "videos": []
     }
    ]
@@ -7079,7 +6999,7 @@
   {
    "id": "espn:401884644",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-06T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7110,7 +7030,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-06T14:30:00Z",
      "videos": []
     }
    ]
@@ -7118,7 +7038,7 @@
   {
    "id": "espn:401884645",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-06T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7149,7 +7069,47 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-06T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884641",
+   "kind": "match",
+   "start": "2027-02-06T17:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:127",
+    "provider_name": "Hamburg SV",
+    "names": [
+     "HSV",
+     "Hamburg",
+     "Hamburg SV",
+     "Hamburger SV"
+    ],
+    "abbreviation": "HSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "display": "Hamburger SV"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-06T17:30:00Z",
      "videos": []
     }
    ]
@@ -7157,7 +7117,7 @@
   {
    "id": "espn:401884646",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-07T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7189,7 +7149,47 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-07T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884638",
+   "kind": "match",
+   "start": "2027-02-07T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3307",
+    "provider_name": "SC Paderborn 07",
+    "names": [
+     "Paderborn",
+     "SC Paderborn",
+     "SC Paderborn 07"
+    ],
+    "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "display": "SC Paderborn"
+   },
+   "away": {
+    "id": "espn:124",
+    "provider_name": "Borussia Dortmund",
+    "names": [
+     "Borussia Dortmund",
+     "Dortmund"
+    ],
+    "abbreviation": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "display": "Borussia Dortmund"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-07T16:30:00Z",
      "videos": []
     }
    ]
@@ -7197,7 +7197,7 @@
   {
    "id": "espn:401884629",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-12T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7228,52 +7228,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884630",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:122",
-    "provider_name": "FC Cologne",
-    "names": [
-     "1. FC Köln",
-     "Cologne",
-     "FC Cologne",
-     "FC Köln",
-     "Keulen",
-     "Köln"
-    ],
-    "abbreviation": "KOE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-    "display": "1. FC Köln"
-   },
-   "away": {
-    "id": "espn:127",
-    "provider_name": "Hamburg SV",
-    "names": [
-     "HSV",
-     "Hamburg",
-     "Hamburg SV",
-     "Hamburger SV"
-    ],
-    "abbreviation": "HSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "display": "Hamburger SV"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-12T19:30:00Z",
      "videos": []
     }
    ]
@@ -7281,7 +7236,7 @@
   {
    "id": "espn:401884631",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7313,7 +7268,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T14:30:00Z",
      "videos": []
     }
    ]
@@ -7321,7 +7276,7 @@
   {
    "id": "espn:401884632",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7351,85 +7306,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884633",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3841",
-    "provider_name": "FC Augsburg",
-    "names": [
-     "Augsburg",
-     "FC Augsburg"
-    ],
-    "abbreviation": "FCA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-    "display": "FC Augsburg"
-   },
-   "away": {
-    "id": "espn:137",
-    "provider_name": "Werder Bremen",
-    "names": [
-     "Bremen",
-     "Werder Bremen"
-    ],
-    "abbreviation": "SVW",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-    "display": "Werder Bremen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884634",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:126",
-    "provider_name": "SC Freiburg",
-    "names": [
-     "Freiburg",
-     "SC Freiburg"
-    ],
-    "abbreviation": "SCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-    "display": "SC Freiburg"
-   },
-   "away": {
-    "id": "espn:125",
-    "provider_name": "Eintracht Frankfurt",
-    "names": [
-     "Eintracht Frankfurt",
-     "Frankfurt"
-    ],
-    "abbreviation": "SGE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-    "display": "Eintracht Frankfurt"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T14:30:00Z",
      "videos": []
     }
    ]
@@ -7437,7 +7314,7 @@
   {
    "id": "espn:401884635",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7469,7 +7346,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T14:30:00Z",
      "videos": []
     }
    ]
@@ -7477,7 +7354,7 @@
   {
    "id": "espn:401884636",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7507,7 +7384,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T14:30:00Z",
      "videos": []
     }
    ]
@@ -7515,7 +7392,7 @@
   {
    "id": "espn:401884637",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7546,46 +7423,130 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T14:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401884620",
+   "id": "espn:401884630",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-13T17:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:10388",
-    "provider_name": "SV Elversberg",
+    "id": "espn:122",
+    "provider_name": "FC Cologne",
     "names": [
-     "Elversberg",
-     "SV Elversberg"
+     "1. FC Köln",
+     "Cologne",
+     "FC Cologne",
+     "FC Köln",
+     "Keulen",
+     "Köln"
     ],
-    "abbreviation": "ELV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-    "display": "SV Elversberg"
+    "abbreviation": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "display": "1. FC Köln"
    },
    "away": {
-    "id": "espn:598",
-    "provider_name": "1. FC Union Berlin",
+    "id": "espn:127",
+    "provider_name": "Hamburg SV",
     "names": [
-     "1. FC Union Berlin",
-     "Union Berlin"
+     "HSV",
+     "Hamburg",
+     "Hamburg SV",
+     "Hamburger SV"
     ],
-    "abbreviation": "FCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-    "display": "Union Berlin"
+    "abbreviation": "HSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "display": "Hamburger SV"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-13T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884633",
+   "kind": "match",
+   "start": "2027-02-14T14:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3841",
+    "provider_name": "FC Augsburg",
+    "names": [
+     "Augsburg",
+     "FC Augsburg"
+    ],
+    "abbreviation": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "display": "FC Augsburg"
+   },
+   "away": {
+    "id": "espn:137",
+    "provider_name": "Werder Bremen",
+    "names": [
+     "Bremen",
+     "Werder Bremen"
+    ],
+    "abbreviation": "SVW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "display": "Werder Bremen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884634",
+   "kind": "match",
+   "start": "2027-02-14T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:126",
+    "provider_name": "SC Freiburg",
+    "names": [
+     "Freiburg",
+     "SC Freiburg"
+    ],
+    "abbreviation": "SCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "display": "SC Freiburg"
+   },
+   "away": {
+    "id": "espn:125",
+    "provider_name": "Eintracht Frankfurt",
+    "names": [
+     "Eintracht Frankfurt",
+     "Frankfurt"
+    ],
+    "abbreviation": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "display": "Eintracht Frankfurt"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T16:30:00Z",
      "videos": []
     }
    ]
@@ -7593,7 +7554,7 @@
   {
    "id": "espn:401884621",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-19T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7624,7 +7585,46 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-19T19:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884620",
+   "kind": "match",
+   "start": "2027-02-20T14:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:10388",
+    "provider_name": "SV Elversberg",
+    "names": [
+     "Elversberg",
+     "SV Elversberg"
+    ],
+    "abbreviation": "ELV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "display": "SV Elversberg"
+   },
+   "away": {
+    "id": "espn:598",
+    "provider_name": "1. FC Union Berlin",
+    "names": [
+     "1. FC Union Berlin",
+     "Union Berlin"
+    ],
+    "abbreviation": "FCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "display": "Union Berlin"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T14:30:00Z",
      "videos": []
     }
    ]
@@ -7632,7 +7632,7 @@
   {
    "id": "espn:401884622",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-20T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7663,48 +7663,125 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-20T14:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401884623",
+   "id": "espn:401884627",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-20T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:127",
-    "provider_name": "Hamburg SV",
+    "id": "espn:134",
+    "provider_name": "VfB Stuttgart",
     "names": [
-     "HSV",
-     "Hamburg",
-     "Hamburg SV",
-     "Hamburger SV"
+     "Stuttgart",
+     "VfB Stuttgart"
     ],
-    "abbreviation": "HSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "display": "Hamburger SV"
+    "abbreviation": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "display": "VfB Stuttgart"
    },
    "away": {
-    "id": "espn:7911",
-    "provider_name": "TSG Hoffenheim",
+    "id": "espn:3307",
+    "provider_name": "SC Paderborn 07",
     "names": [
-     "Hoffenheim",
-     "TSG Hoffenheim"
+     "Paderborn",
+     "SC Paderborn",
+     "SC Paderborn 07"
     ],
-    "abbreviation": "TSG",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-    "display": "TSG Hoffenheim"
+    "abbreviation": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "display": "SC Paderborn"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-20T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884628",
+   "kind": "match",
+   "start": "2027-02-20T14:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:132",
+    "provider_name": "Bayern Munich",
+    "names": [
+     "Bayern",
+     "Bayern Munich",
+     "Bayern München"
+    ],
+    "abbreviation": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "display": "Bayern München"
+   },
+   "away": {
+    "id": "espn:3841",
+    "provider_name": "FC Augsburg",
+    "names": [
+     "Augsburg",
+     "FC Augsburg"
+    ],
+    "abbreviation": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "display": "FC Augsburg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401884625",
+   "kind": "match",
+   "start": "2027-02-20T17:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:125",
+    "provider_name": "Eintracht Frankfurt",
+    "names": [
+     "Eintracht Frankfurt",
+     "Frankfurt"
+    ],
+    "abbreviation": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "display": "Eintracht Frankfurt"
+   },
+   "away": {
+    "id": "espn:11420",
+    "provider_name": "RB Leipzig",
+    "names": [
+     "RB Leipzig"
+    ],
+    "abbreviation": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "display": "RB Leipzig"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T17:30:00Z",
      "videos": []
     }
    ]
@@ -7712,7 +7789,7 @@
   {
    "id": "espn:401884624",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7747,45 +7824,48 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T14:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401884625",
+   "id": "espn:401884623",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T16:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:125",
-    "provider_name": "Eintracht Frankfurt",
+    "id": "espn:127",
+    "provider_name": "Hamburg SV",
     "names": [
-     "Eintracht Frankfurt",
-     "Frankfurt"
+     "HSV",
+     "Hamburg",
+     "Hamburg SV",
+     "Hamburger SV"
     ],
-    "abbreviation": "SGE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-    "display": "Eintracht Frankfurt"
+    "abbreviation": "HSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "display": "Hamburger SV"
    },
    "away": {
-    "id": "espn:11420",
-    "provider_name": "RB Leipzig",
+    "id": "espn:7911",
+    "provider_name": "TSG Hoffenheim",
     "names": [
-     "RB Leipzig"
+     "Hoffenheim",
+     "TSG Hoffenheim"
     ],
-    "abbreviation": "RBL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-    "display": "RB Leipzig"
+    "abbreviation": "TSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "display": "TSG Hoffenheim"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T16:30:00Z",
      "videos": []
     }
    ]
@@ -7793,7 +7873,7 @@
   {
    "id": "espn:401884626",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T18:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7823,87 +7903,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884627",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:134",
-    "provider_name": "VfB Stuttgart",
-    "names": [
-     "Stuttgart",
-     "VfB Stuttgart"
-    ],
-    "abbreviation": "VFB",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-    "display": "VfB Stuttgart"
-   },
-   "away": {
-    "id": "espn:3307",
-    "provider_name": "SC Paderborn 07",
-    "names": [
-     "Paderborn",
-     "SC Paderborn",
-     "SC Paderborn 07"
-    ],
-    "abbreviation": "SCP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-    "display": "SC Paderborn"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401884628",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:132",
-    "provider_name": "Bayern Munich",
-    "names": [
-     "Bayern",
-     "Bayern Munich",
-     "Bayern München"
-    ],
-    "abbreviation": "MUN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-    "display": "Bayern München"
-   },
-   "away": {
-    "id": "espn:3841",
-    "provider_name": "FC Augsburg",
-    "names": [
-     "Augsburg",
-     "FC Augsburg"
-    ],
-    "abbreviation": "FCA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-    "display": "FC Augsburg"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T18:30:00Z",
      "videos": []
     }
    ]
