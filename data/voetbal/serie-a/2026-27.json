@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2026-12-18T18:54:51Z",
+ "updated": "2026-12-18T22:48:09Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -6066,7 +6066,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:4057",
     "provider_name": "Frosinone",
@@ -6092,7 +6092,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "dwkMY0xOaOk",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6103,7 +6108,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:113",
     "provider_name": "Lecce",

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-18T18:54:51Z",
+ "updated": "2026-12-18T22:48:09Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -8133,7 +8133,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3775",
     "provider_name": "Helmond Sport",
@@ -8171,7 +8171,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:4426",
     "provider_name": "FC Dordrecht",
@@ -8209,7 +8209,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:144",
     "provider_name": "De Graafschap",
@@ -8247,7 +8247,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2727",
     "provider_name": "FC Volendam",
@@ -8285,7 +8285,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3730",
     "provider_name": "MVV Maastricht",
@@ -8323,7 +8323,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:141",
     "provider_name": "NAC Breda",
@@ -8361,7 +8361,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:155",
     "provider_name": "RKC Waalwijk",
@@ -8398,7 +8398,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:9983",
     "provider_name": "Jong PSV",
