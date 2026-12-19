@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-19T14:10:50Z",
+ "updated": "2026-12-19T18:25:48Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -8475,7 +8475,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3731",
     "provider_name": "VVV-Venlo",

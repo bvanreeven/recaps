@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-19T14:10:50Z",
+ "updated": "2026-12-19T18:25:48Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -6704,7 +6704,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2566",
     "provider_name": "Excelsior",
@@ -6731,7 +6731,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T15:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "D3F94vgfu_Y",
+       "channel": "NOS Sport"
+      }
+     ]
     }
    ]
   },
@@ -6742,7 +6747,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:143",
     "provider_name": "Fortuna Sittard",

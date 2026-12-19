@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-19T14:10:50Z",
+ "updated": "2026-12-19T18:25:48Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6648,7 +6648,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:243",
     "provider_name": "Sevilla",
@@ -6675,7 +6675,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T13:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "ZwV9n9O0LA8",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6686,7 +6691,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:94",
     "provider_name": "Valencia",
@@ -6723,7 +6728,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:97",
     "provider_name": "Osasuna",

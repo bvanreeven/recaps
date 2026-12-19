@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-19T14:10:50Z",
+ "updated": "2026-12-19T18:25:48Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6101,7 +6101,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:337",
     "provider_name": "Brentford",
@@ -6139,7 +6139,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:349",
     "provider_name": "AFC Bournemouth",
@@ -6167,7 +6167,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "WzshmeU9Ntw",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -6178,7 +6183,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:382",
     "provider_name": "Manchester City",
@@ -6217,7 +6222,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:357",
     "provider_name": "Leeds United",
@@ -6255,7 +6260,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:364",
     "provider_name": "Liverpool",

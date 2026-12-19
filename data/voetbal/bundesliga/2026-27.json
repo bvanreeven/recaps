@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "bundesliga",
  "season": "2026-27",
- "updated": "2026-12-19T14:10:50Z",
+ "updated": "2026-12-19T18:25:48Z",
  "events": [
   {
    "id": "espn:401884817",
@@ -4742,7 +4742,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:10388",
     "provider_name": "SV Elversberg",
@@ -4783,7 +4783,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2950",
     "provider_name": "Mainz",
@@ -4825,7 +4825,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3841",
     "provider_name": "FC Augsburg",
@@ -4865,7 +4865,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:131",
     "provider_name": "Bayer Leverkusen",
@@ -4904,7 +4904,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:11420",
     "provider_name": "RB Leipzig",
