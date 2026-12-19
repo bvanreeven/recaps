@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2026-12-19T18:25:48Z",
+ "updated": "2026-12-19T22:09:23Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -6189,7 +6189,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:103",
     "provider_name": "AC Milan",
@@ -6216,7 +6216,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T17:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "FAwxJ3jqHEY",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6227,7 +6232,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:104",
     "provider_name": "AS Roma",

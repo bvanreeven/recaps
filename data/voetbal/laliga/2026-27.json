@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-19T18:25:48Z",
+ "updated": "2026-12-19T22:09:23Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6728,7 +6728,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:97",
     "provider_name": "Osasuna",
@@ -6765,7 +6765,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:83",
     "provider_name": "Barcelona",

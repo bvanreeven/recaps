@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 144 with video, 0 played without video
+voetbal/eredivisie/2026-27: 145 with video, 0 played without video
 voetbal/keuken-kampioen-divisie/2026-27: 196 with video, 2 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
     - 2026-12-06 FC Den Bosch - Jong Ajax  [espn:401875827]
@@ -19,7 +19,7 @@ voetbal/knvb-beker/2026-27: 42 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/premier-league/2026-27: 70 with video, 81 played without video
+voetbal/premier-league/2026-27: 71 with video, 81 played without video
     - 2026-12-02 Hull City - Nottingham Forest  [espn:401879220]
     - 2026-12-02 Chelsea - Crystal Palace  [espn:401879222]
     - 2026-12-02 Aston Villa - Everton  [espn:401878751]
@@ -53,7 +53,7 @@ voetbal/laliga/2026-27: 94 with video, 69 played without video
     - 2026-12-13 Real Sociedad - Getafe  [espn:401882768]
     - 2026-12-14 Espanyol - Celta Vigo  [espn:401882772]
     ... and 54 older
-voetbal/serie-a/2026-27: 94 with video, 58 played without video
+voetbal/serie-a/2026-27: 95 with video, 58 played without video
     - 2026-11-08 Genoa - AC Milan  [espn:401875018]
     - 2026-11-21 Lazio - Lecce  [espn:401874981]
     - 2026-11-22 Sassuolo - Genoa  [espn:401874960]

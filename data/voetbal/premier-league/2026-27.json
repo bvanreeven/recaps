@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-19T18:25:48Z",
+ "updated": "2026-12-19T22:09:23Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6260,7 +6260,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:364",
     "provider_name": "Liverpool",
@@ -6287,7 +6287,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T17:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "zgU6Nquxxfc",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
