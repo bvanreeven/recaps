@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2026-12-18T22:48:09Z",
+ "updated": "2026-12-19T02:11:04Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -6136,7 +6136,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:45:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "k2ln96PmQug",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },

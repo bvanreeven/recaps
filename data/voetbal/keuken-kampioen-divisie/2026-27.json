@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "keuken-kampioen-divisie",
  "season": "2026-27",
- "updated": "2026-12-18T22:48:09Z",
+ "updated": "2026-12-19T02:11:04Z",
  "events": [
   {
    "id": "espn:401875990",
@@ -8160,7 +8160,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "MHItCxx3d8w",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8198,7 +8203,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "OkKpAuDuhqA",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8236,7 +8246,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "tk5LfIWz8aY",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8274,7 +8289,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "DFz6ffJHUGg",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8312,7 +8332,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "06uWJEqYo3w",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8350,7 +8375,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "PD7AFLNIox8",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8387,7 +8417,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Dk1L-OOkL8Y",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -8424,7 +8459,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-18T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "P0PcbpKNSeI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },

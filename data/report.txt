@@ -1,5 +1,5 @@
 voetbal/eredivisie/2026-27: 143 with video, 0 played without video
-voetbal/keuken-kampioen-divisie/2026-27: 188 with video, 2 played without video
+voetbal/keuken-kampioen-divisie/2026-27: 196 with video, 2 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
     - 2026-12-06 FC Den Bosch - Jong Ajax  [espn:401875827]
 voetbal/knvb-beker/2026-27: 42 with video, 52 played without video
@@ -53,7 +53,7 @@ voetbal/laliga/2026-27: 93 with video, 69 played without video
     - 2026-12-13 Real Sociedad - Getafe  [espn:401882768]
     - 2026-12-14 Espanyol - Celta Vigo  [espn:401882772]
     ... and 54 older
-voetbal/serie-a/2026-27: 93 with video, 58 played without video
+voetbal/serie-a/2026-27: 94 with video, 58 played without video
     - 2026-11-08 Genoa - AC Milan  [espn:401875018]
     - 2026-11-21 Lazio - Lecce  [espn:401874981]
     - 2026-11-22 Sassuolo - Genoa  [espn:401874960]
@@ -121,23 +121,23 @@ voetbal/champions-league/2026-27: 106 with video, 92 played without video
     - 2026-12-09 VfB Stuttgart - Lille  [espn:401915365]
     - 2026-12-09 Lens - Bodø/Glimt  [espn:401915370]
     ... and 77 older
-voetbal/conference-league/2026-27: 26 with video, 327 played without video
-    - 2026-12-10 SC Freiburg - Panathinaikos  [espn:401915733]
-    - 2026-12-10 Riga FC - Atalanta  [espn:401915734]
-    - 2026-12-10 KuPS Kuopio - CSKA Sofia  [espn:401915735]
-    - 2026-12-10 Getafe - Inter D'Escaldes  [espn:401915736]
-    - 2026-12-10 Trabzonspor - Jablonec  [espn:401915796]
-    - 2026-12-10 SK Brann - Braga  [espn:401915797]
-    - 2026-12-10 Lincoln Red Imps - FC Midtjylland  [espn:401915798]
-    - 2026-12-10 Iberia 1999 - Rode Ster Belgrado  [espn:401915799]
-    - 2026-12-10 FC Kopenhagen - FC Lugano  [espn:401915800]
-    - 2026-12-10 Mjällby AIF - Pafos  [espn:401915628]
-    - 2026-12-10 Egnatia - Kauno Zalgiris  [espn:401915629]
-    - 2026-12-10 Brighton - AS Monaco  [espn:401915732]
-    - 2026-12-10 Hajduk Split - FC Nordsjælland  [espn:401915792]
+voetbal/conference-league/2026-27: 26 with video, 340 played without video
     - 2026-12-10 Heart of Midlothian - Borac Banja Luka  [espn:401915793]
     - 2026-12-10 FC Thun - KAA Gent  [espn:401915794]
-    ... and 312 older
+    - 2026-12-17 Universitatea Craiova - FC Kopenhagen  [espn:401915613]
+    - 2026-12-17 Braga - Egnatia  [espn:401915614]
+    - 2026-12-17 CSKA Sofia - FC Thun  [espn:401915615]
+    - 2026-12-17 Pafos - Heart of Midlothian  [espn:401915617]
+    - 2026-12-17 Inter D'Escaldes - AGF  [espn:401915619]
+    - 2026-12-17 Kauno Zalgiris - SC Freiburg  [espn:401915620]
+    - 2026-12-17 Jablonec - Iberia 1999  [espn:401915621]
+    - 2026-12-17 Rode Ster Belgrado - Trabzonspor  [espn:401915622]
+    - 2026-12-17 Borac Banja Luka - Riga FC  [espn:401915623]
+    - 2026-12-17 FC Lugano - Sint-Truidense  [espn:401915625]
+    - 2026-12-17 AS Monaco - Lincoln Red Imps  [espn:401915627]
+    - 2026-12-17 FC Nordsjælland - KuPS Kuopio  [espn:401915729]
+    - 2026-12-17 FC Midtjylland - Hajduk Split  [espn:401915730]
+    ... and 325 older
 voetbal/nations-league/2026-27: 49 with video, 107 played without video
     - 2026-11-15 Kroatië - Tsjechië  [espn:401861178]
     - 2026-11-16 Faeröer - Moldavië  [espn:401861180]
