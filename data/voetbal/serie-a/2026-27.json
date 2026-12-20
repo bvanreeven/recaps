@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2026-12-20T13:19:30Z",
+ "updated": "2026-12-20T18:22:41Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -6274,7 +6274,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:109",
     "provider_name": "Fiorentina",
@@ -6311,7 +6311,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:239",
     "provider_name": "Torino",
@@ -6348,7 +6348,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:17530",
     "provider_name": "Venezia",
@@ -6385,7 +6385,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:3263",
     "provider_name": "Genoa",

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-20T13:19:30Z",
+ "updated": "2026-12-20T18:22:41Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -6872,7 +6872,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T11:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "QlhyEgWXHfE",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "Oww03YsLvWI",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6883,7 +6892,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3736",
     "provider_name": "SC Cambuur",
@@ -6910,7 +6919,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T13:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "6ukyleuACkw",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "L11xUub8D2Q",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6921,7 +6939,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:142",
     "provider_name": "Feyenoord Rotterdam",
@@ -6948,7 +6966,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T13:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "2y25RUQ6O-I",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "DVNfCL3yloU",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
@@ -6959,7 +6986,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:3706",
     "provider_name": "Go Ahead Eagles",

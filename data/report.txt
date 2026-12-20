@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 146 with video, 0 played without video
+voetbal/eredivisie/2026-27: 149 with video, 0 played without video
 voetbal/keuken-kampioen-divisie/2026-27: 198 with video, 2 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
     - 2026-12-06 FC Den Bosch - Jong Ajax  [espn:401875827]

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "bundesliga",
  "season": "2026-27",
- "updated": "2026-12-20T13:19:30Z",
+ "updated": "2026-12-20T18:22:41Z",
  "events": [
   {
    "id": "espn:401884817",
@@ -4942,7 +4942,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:126",
     "provider_name": "SC Freiburg",
@@ -4981,7 +4981,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:598",
     "provider_name": "1. FC Union Berlin",

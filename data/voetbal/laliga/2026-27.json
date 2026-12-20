@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-20T13:19:30Z",
+ "updated": "2026-12-20T18:22:41Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6808,7 +6808,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:101",
     "provider_name": "Rayo Vallecano",
@@ -6846,7 +6846,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:85",
     "provider_name": "Celta Vigo",
@@ -6884,7 +6884,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:2922",
     "provider_name": "Getafe",
@@ -6921,7 +6921,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:96",
     "provider_name": "Alavés",

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-20T13:19:30Z",
+ "updated": "2026-12-20T18:22:41Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6303,7 +6303,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:366",
     "provider_name": "Sunderland",
@@ -6341,7 +6341,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:331",
     "provider_name": "Brighton & Hove Albion",
@@ -6380,7 +6380,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:393",
     "provider_name": "Nottingham Forest",
@@ -6418,7 +6418,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
