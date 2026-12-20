@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-20T18:22:41Z",
+ "updated": "2026-12-20T22:23:55Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6369,7 +6369,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T14:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "AVoXTTsyrZw",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -6418,7 +6423,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:359",
     "provider_name": "Arsenal",
@@ -6446,7 +6451,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "4fPNFObRYUM",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },

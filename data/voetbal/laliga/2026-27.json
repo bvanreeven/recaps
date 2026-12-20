@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-20T18:22:41Z",
+ "updated": "2026-12-20T22:23:55Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6873,7 +6873,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-20T15:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "7LPs4U50DXM",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },
@@ -6884,7 +6889,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:2922",
     "provider_name": "Getafe",
@@ -6921,7 +6926,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:96",
     "provider_name": "Alavés",
@@ -6958,7 +6963,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:90",
     "provider_name": "Deportivo",

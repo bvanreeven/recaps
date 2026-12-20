@@ -1,4 +1,4 @@
-voetbal/eredivisie/2026-27: 149 with video, 0 played without video
+voetbal/eredivisie/2026-27: 151 with video, 0 played without video
 voetbal/keuken-kampioen-divisie/2026-27: 198 with video, 2 played without video
     - 2026-10-03 FC Eindhoven - De Graafschap  [espn:401875908]
     - 2026-12-06 FC Den Bosch - Jong Ajax  [espn:401875827]
@@ -19,10 +19,7 @@ voetbal/knvb-beker/2026-27: 42 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/premier-league/2026-27: 71 with video, 81 played without video
-    - 2026-12-02 Hull City - Nottingham Forest  [espn:401879220]
-    - 2026-12-02 Chelsea - Crystal Palace  [espn:401879222]
-    - 2026-12-02 Aston Villa - Everton  [espn:401878751]
+voetbal/premier-league/2026-27: 73 with video, 84 played without video
     - 2026-12-02 AFC Bournemouth - Brighton  [espn:401879223]
     - 2026-12-05 Chelsea - Liverpool  [espn:401879213]
     - 2026-12-05 Leeds United - Ipswich Town  [espn:401879211]
@@ -35,9 +32,11 @@ voetbal/premier-league/2026-27: 71 with video, 81 played without video
     - 2026-12-13 Sunderland - Nottingham Forest  [espn:401878741]
     - 2026-12-13 Coventry City - Aston Villa  [espn:401879208]
     - 2026-12-13 Crystal Palace - Manchester United  [espn:401879207]
-    ... and 66 older
-voetbal/laliga/2026-27: 95 with video, 69 played without video
-    - 2026-11-28 Málaga - Athletic Bilbao  [espn:401882790]
+    - 2026-12-19 Brentford - Newcastle United  [espn:401879203]
+    - 2026-12-19 Manchester City - Hull City  [espn:401879199]
+    - 2026-12-19 Leeds United - Fulham  [espn:401879201]
+    ... and 69 older
+voetbal/laliga/2026-27: 96 with video, 70 played without video
     - 2026-11-29 Valencia - Osasuna  [espn:401882787]
     - 2026-11-29 Celta Vigo - Villarreal  [espn:401882795]
     - 2026-12-04 Alavés - Espanyol  [espn:401882786]
@@ -52,9 +51,9 @@ voetbal/laliga/2026-27: 95 with video, 69 played without video
     - 2026-12-13 Deportivo La Coruña - Athletic Bilbao  [espn:401882774]
     - 2026-12-13 Real Sociedad - Getafe  [espn:401882768]
     - 2026-12-14 Espanyol - Celta Vigo  [espn:401882772]
-    ... and 54 older
-voetbal/serie-a/2026-27: 96 with video, 58 played without video
-    - 2026-11-08 Genoa - AC Milan  [espn:401875018]
+    - 2026-12-19 Valencia - Espanyol  [espn:401882757]
+    ... and 55 older
+voetbal/serie-a/2026-27: 96 with video, 59 played without video
     - 2026-11-21 Lazio - Lecce  [espn:401874981]
     - 2026-11-22 Sassuolo - Genoa  [espn:401874960]
     - 2026-11-22 Bologna - Udinese  [espn:401875047]
@@ -69,12 +68,9 @@ voetbal/serie-a/2026-27: 96 with video, 58 played without video
     - 2026-12-12 Lecce - Sassuolo  [espn:401874982]
     - 2026-12-13 Parma - Fiorentina  [espn:401874761]
     - 2026-12-14 Atalanta - Genoa  [espn:401875032]
-    ... and 43 older
-voetbal/bundesliga/2026-27: 10 with video, 108 played without video
-    - 2026-12-05 Bayer Leverkusen - Borussia Mönchengladbach  [espn:401884716]
-    - 2026-12-05 RB Leipzig - Mainz  [espn:401884717]
-    - 2026-12-05 Eintracht Frankfurt - Werder Bremen  [espn:401884714]
-    - 2026-12-06 Schalke 04 - Borussia Dortmund  [espn:401884711]
+    - 2026-12-19 Sassuolo - Parma  [espn:401874973]
+    ... and 44 older
+voetbal/bundesliga/2026-27: 10 with video, 112 played without video
     - 2026-12-06 SV Elversberg - VfB Stuttgart  [espn:401884710]
     - 2026-12-11 Hamburger SV - Schalke 04  [espn:401884704]
     - 2026-12-12 SC Paderborn - SV Elversberg  [espn:401884701]
@@ -86,7 +82,11 @@ voetbal/bundesliga/2026-27: 10 with video, 108 played without video
     - 2026-12-13 TSG Hoffenheim - Bayern München  [espn:401884707]
     - 2026-12-13 Werder Bremen - Bayer Leverkusen  [espn:401884702]
     - 2026-12-18 Bayern München - Werder Bremen  [espn:401884700]
-    ... and 93 older
+    - 2026-12-19 SV Elversberg - Hamburger SV  [espn:401884692]
+    - 2026-12-19 Mainz - 1. FC Köln  [espn:401884695]
+    - 2026-12-19 FC Augsburg - SC Paderborn  [espn:401884696]
+    - 2026-12-19 Bayer Leverkusen - Eintracht Frankfurt  [espn:401884698]
+    ... and 97 older
 voetbal/ligue-1/2026-27: 3 with video, 123 played without video
     - 2026-12-05 Paris FC - Le Mans  [espn:401876381]
     - 2026-12-05 AS Monaco - Angers  [espn:401876382]
