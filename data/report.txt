@@ -70,8 +70,7 @@ voetbal/serie-a/2026-27: 96 with video, 58 played without video
     - 2026-12-13 Parma - Fiorentina  [espn:401874761]
     - 2026-12-14 Atalanta - Genoa  [espn:401875032]
     ... and 43 older
-voetbal/bundesliga/2026-27: 10 with video, 107 played without video
-    - 2026-12-05 SC Freiburg - TSG Hoffenheim  [espn:401884715]
+voetbal/bundesliga/2026-27: 10 with video, 108 played without video
     - 2026-12-05 Bayer Leverkusen - Borussia Mönchengladbach  [espn:401884716]
     - 2026-12-05 RB Leipzig - Mainz  [espn:401884717]
     - 2026-12-05 Eintracht Frankfurt - Werder Bremen  [espn:401884714]
@@ -86,7 +85,8 @@ voetbal/bundesliga/2026-27: 10 with video, 107 played without video
     - 2026-12-13 Mainz - SC Freiburg  [espn:401884706]
     - 2026-12-13 TSG Hoffenheim - Bayern München  [espn:401884707]
     - 2026-12-13 Werder Bremen - Bayer Leverkusen  [espn:401884702]
-    ... and 92 older
+    - 2026-12-18 Bayern München - Werder Bremen  [espn:401884700]
+    ... and 93 older
 voetbal/ligue-1/2026-27: 3 with video, 123 played without video
     - 2026-12-05 Paris FC - Le Mans  [espn:401876381]
     - 2026-12-05 AS Monaco - Angers  [espn:401876382]
