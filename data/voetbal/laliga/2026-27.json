@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-19T22:09:23Z",
+ "updated": "2026-12-20T00:58:46Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -6792,7 +6792,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "UT4lKJbGHew",
+       "channel": "Ziggo Sport"
+      }
+     ]
     }
    ]
   },

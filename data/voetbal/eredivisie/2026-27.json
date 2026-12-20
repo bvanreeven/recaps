@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-19T22:09:23Z",
+ "updated": "2026-12-20T00:58:46Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -6735,6 +6735,10 @@
       {
        "id": "D3F94vgfu_Y",
        "channel": "NOS Sport"
+      },
+      {
+       "id": "mf8ZfCOTdXM",
+       "channel": "ESPN NL"
       }
      ]
     }
@@ -6779,6 +6783,10 @@
       {
        "id": "XUPWCBPcsRA",
        "channel": "NOS Sport"
+      },
+      {
+       "id": "WyZ_Fnr0Vks",
+       "channel": "ESPN NL"
       }
      ]
     }
@@ -6817,7 +6825,16 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-19T20:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "HtzzK3j1N0U",
+       "channel": "NOS Sport"
+      },
+      {
+       "id": "Eo_lyWyUhys",
+       "channel": "ESPN NL"
+      }
+     ]
     }
    ]
   },
