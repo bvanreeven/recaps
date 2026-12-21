@@ -53,8 +53,7 @@ voetbal/laliga/2026-27: 97 with video, 71 played without video
     - 2026-12-19 Valencia - Espanyol  [espn:401882757]
     - 2026-12-19 Osasuna - Villarreal  [espn:401882760]
     ... and 56 older
-voetbal/serie-a/2026-27: 97 with video, 59 played without video
-    - 2026-11-21 Lazio - Lecce  [espn:401874981]
+voetbal/serie-a/2026-27: 97 with video, 60 played without video
     - 2026-11-22 Sassuolo - Genoa  [espn:401874960]
     - 2026-11-22 Bologna - Udinese  [espn:401875047]
     - 2026-11-23 Monza - Fiorentina  [espn:401875009]
@@ -69,7 +68,8 @@ voetbal/serie-a/2026-27: 97 with video, 59 played without video
     - 2026-12-13 Parma - Fiorentina  [espn:401874761]
     - 2026-12-14 Atalanta - Genoa  [espn:401875032]
     - 2026-12-19 Sassuolo - Parma  [espn:401874973]
-    ... and 44 older
+    - 2026-12-20 Fiorentina - Bologna  [espn:401874836]
+    ... and 45 older
 voetbal/bundesliga/2026-27: 10 with video, 113 played without video
     - 2026-12-11 Hamburger SV - Schalke 04  [espn:401884704]
     - 2026-12-12 SC Paderborn - SV Elversberg  [espn:401884701]
