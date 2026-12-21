@@ -117,6 +117,9 @@ class Builder:
                 digest.update(path.read_bytes())
         self.asset_version = digest.hexdigest()[:10]
         (OUTPUT_DIR / ".nojekyll").write_text("")
+        pages = SITE_SRC / "pages"
+        if pages.exists():
+            shutil.copytree(pages, OUTPUT_DIR, dirs_exist_ok=True)
 
     def og_image(self, *keys: str) -> str:
         return next(f"static/og/{key}.jpg" for key in keys if card_path(key).exists())

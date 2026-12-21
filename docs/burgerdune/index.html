@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Burgers &amp; Dune</title>
+<meta name="description" content="Waar eten we een burger voor de film? Burgerrestaurants binnen 2 km van Pathé Delft.">
+<meta property="og:title" content="Burgers &amp; Dune 🍔">
+<meta property="og:description" content="Burger eten voor de film: de beste plekken binnen 2 km van Pathé Delft.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bvanreeven.github.io/recaps/burgerdune/img/og.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="confetti" aria-hidden="true"></div>
+  <h1><span class="burger" aria-hidden="true">🍔</span> <span class="title">Burgers &amp; Dune</span></h1>
+  <p class="sub">Eerst een burger, dan Dune. Alles binnen 2 km van <a href="https://www.pathe.nl/bioscoop/delft" target="_blank" rel="noopener">Pathé Delft</a>.</p>
+</header>
+
+<main>
+  <div class="toolbar" role="group" aria-label="Sorteren">
+    <span class="toolbar-label">Sorteer</span>
+    <button type="button" data-sort="distance" aria-pressed="true">Dichtbij</button>
+    <button type="button" data-sort="price" aria-pressed="false">Goedkoop</button>
+    <button type="button" data-sort="name" aria-pressed="false">A–Z</button>
+  </div>
+  <ol class="list" id="list"></ol>
+  <h2 class="section">Morgen dicht, tip voor een andere keer</h2>
+  <ol class="list" id="closed-list"></ol>
+  <p class="foot">Afstand is loopafstand geschat vanaf Pathé, Vesteplein 5. Prijzen en openingstijden kunnen veranderen: check even de site voor je gaat.</p>
+</main>
+
+<script src="restaurants.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
