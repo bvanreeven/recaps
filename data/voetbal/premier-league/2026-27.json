@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-22T08:53:47Z",
+ "updated": "2026-12-22T16:45:53Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -9184,6 +9184,84 @@
    ]
   },
   {
+   "id": "espn:401878710",
+   "kind": "match",
+   "start": "2027-02-05T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:357",
+    "provider_name": "Leeds United",
+    "names": [
+     "Leeds",
+     "Leeds United"
+    ],
+    "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "display": "Leeds United"
+   },
+   "away": {
+    "id": "espn:349",
+    "provider_name": "AFC Bournemouth",
+    "names": [
+     "AFC Bournemouth",
+     "Bournemouth"
+    ],
+    "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "display": "AFC Bournemouth"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-05T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401879149",
+   "kind": "match",
+   "start": "2027-02-06T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:373",
+    "provider_name": "Ipswich Town",
+    "names": [
+     "Ipswich",
+     "Ipswich Town"
+    ],
+    "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "display": "Ipswich Town"
+   },
+   "away": {
+    "id": "espn:367",
+    "provider_name": "Tottenham Hotspur",
+    "names": [
+     "Spurs",
+     "Tottenham Hotspur"
+    ],
+    "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "display": "Tottenham Hotspur"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-06T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401878709",
    "kind": "match",
    "start": "2027-02-06T15:00:00Z",
@@ -9210,45 +9288,6 @@
     "abbreviation": "AVL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401878710",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:357",
-    "provider_name": "Leeds United",
-    "names": [
-     "Leeds",
-     "Leeds United"
-    ],
-    "abbreviation": "LEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "display": "Leeds United"
-   },
-   "away": {
-    "id": "espn:349",
-    "provider_name": "AFC Bournemouth",
-    "names": [
-     "AFC Bournemouth",
-     "Bournemouth"
-    ],
-    "abbreviation": "BOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "display": "AFC Bournemouth"
    },
    "sessions": [
     {
@@ -9299,43 +9338,6 @@
    ]
   },
   {
-   "id": "espn:401878712",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:359",
-    "provider_name": "Arsenal",
-    "names": [
-     "Arsenal"
-    ],
-    "abbreviation": "ARS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "display": "Arsenal"
-   },
-   "away": {
-    "id": "espn:364",
-    "provider_name": "Liverpool",
-    "names": [
-     "Liverpool"
-    ],
-    "abbreviation": "LIV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "display": "Liverpool"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401879147",
    "kind": "match",
    "start": "2027-02-06T15:00:00Z",
@@ -9363,160 +9365,6 @@
     "abbreviation": "BRE",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "display": "Brentford"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879148",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:360",
-    "provider_name": "Manchester United",
-    "names": [
-     "Man United",
-     "Man Utd",
-     "Manchester United"
-    ],
-    "abbreviation": "MAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "display": "Manchester United"
-   },
-   "away": {
-    "id": "espn:363",
-    "provider_name": "Chelsea",
-    "names": [
-     "Chelsea"
-    ],
-    "abbreviation": "CHE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "display": "Chelsea"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879149",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:373",
-    "provider_name": "Ipswich Town",
-    "names": [
-     "Ipswich",
-     "Ipswich Town"
-    ],
-    "abbreviation": "IPS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "display": "Ipswich Town"
-   },
-   "away": {
-    "id": "espn:367",
-    "provider_name": "Tottenham Hotspur",
-    "names": [
-     "Spurs",
-     "Tottenham Hotspur"
-    ],
-    "abbreviation": "TOT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "display": "Tottenham Hotspur"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879150",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:370",
-    "provider_name": "Fulham",
-    "names": [
-     "Fulham"
-    ],
-    "abbreviation": "FUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "display": "Fulham"
-   },
-   "away": {
-    "id": "espn:382",
-    "provider_name": "Manchester City",
-    "names": [
-     "Man City",
-     "Manchester City"
-    ],
-    "abbreviation": "MNC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "display": "Manchester City"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-06T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879151",
-   "kind": "match",
-   "start": "2027-02-06T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:368",
-    "provider_name": "Everton",
-    "names": [
-     "Everton"
-    ],
-    "abbreviation": "EVE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "display": "Everton"
-   },
-   "away": {
-    "id": "espn:361",
-    "provider_name": "Newcastle United",
-    "names": [
-     "Newcastle",
-     "Newcastle United"
-    ],
-    "abbreviation": "NEW",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "display": "Newcastle United"
    },
    "sessions": [
     {
@@ -9567,47 +9415,86 @@
    ]
   },
   {
-   "id": "espn:401878706",
+   "id": "espn:401879148",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-06T17:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:373",
-    "provider_name": "Ipswich Town",
+    "id": "espn:360",
+    "provider_name": "Manchester United",
     "names": [
-     "Ipswich",
-     "Ipswich Town"
+     "Man United",
+     "Man Utd",
+     "Manchester United"
     ],
-    "abbreviation": "IPS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "display": "Ipswich Town"
+    "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "display": "Manchester United"
    },
    "away": {
-    "id": "espn:359",
-    "provider_name": "Arsenal",
+    "id": "espn:363",
+    "provider_name": "Chelsea",
     "names": [
-     "Arsenal"
+     "Chelsea"
     ],
-    "abbreviation": "ARS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "display": "Arsenal"
+    "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "display": "Chelsea"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-06T17:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401878707",
+   "id": "espn:401879150",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-07T14:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:370",
+    "provider_name": "Fulham",
+    "names": [
+     "Fulham"
+    ],
+    "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "display": "Fulham"
+   },
+   "away": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "display": "Manchester City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-07T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401879151",
+   "kind": "match",
+   "start": "2027-02-07T14:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9623,21 +9510,58 @@
     "display": "Everton"
    },
    "away": {
-    "id": "espn:357",
-    "provider_name": "Leeds United",
+    "id": "espn:361",
+    "provider_name": "Newcastle United",
     "names": [
-     "Leeds",
-     "Leeds United"
+     "Newcastle",
+     "Newcastle United"
     ],
-    "abbreviation": "LEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "display": "Leeds United"
+    "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "display": "Newcastle United"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-07T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878712",
+   "kind": "match",
+   "start": "2027-02-07T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-07T16:30:00Z",
      "videos": []
     }
    ]
@@ -9645,7 +9569,7 @@
   {
    "id": "espn:401878708",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-09T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9675,84 +9599,83 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-09T19:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401879140",
+   "id": "espn:401879143",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-09T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:367",
-    "provider_name": "Tottenham Hotspur",
+    "id": "espn:306",
+    "provider_name": "Hull City",
     "names": [
-     "Spurs",
-     "Tottenham Hotspur"
+     "Hull",
+     "Hull City"
     ],
-    "abbreviation": "TOT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "display": "Tottenham Hotspur"
+    "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "display": "Hull City"
    },
    "away": {
-    "id": "espn:382",
-    "provider_name": "Manchester City",
+    "id": "espn:366",
+    "provider_name": "Sunderland",
     "names": [
-     "Man City",
-     "Manchester City"
+     "Sunderland"
     ],
-    "abbreviation": "MNC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "display": "Manchester City"
+    "abbreviation": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "display": "Sunderland"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-09T19:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401879141",
+   "id": "espn:401879146",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-09T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:361",
-    "provider_name": "Newcastle United",
+    "id": "espn:362",
+    "provider_name": "Aston Villa",
     "names": [
-     "Newcastle",
-     "Newcastle United"
+     "Aston Villa"
     ],
-    "abbreviation": "NEW",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "display": "Newcastle United"
+    "abbreviation": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "display": "Aston Villa"
    },
    "away": {
-    "id": "espn:363",
-    "provider_name": "Chelsea",
+    "id": "espn:349",
+    "provider_name": "AFC Bournemouth",
     "names": [
-     "Chelsea"
+     "AFC Bournemouth",
+     "Bournemouth"
     ],
-    "abbreviation": "CHE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "display": "Chelsea"
+    "abbreviation": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "display": "AFC Bournemouth"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-09T19:30:00Z",
      "videos": []
     }
    ]
@@ -9760,7 +9683,7 @@
   {
    "id": "espn:401879142",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-09T20:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9792,45 +9715,83 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-09T20:15:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401879143",
+   "id": "espn:401878707",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-10T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:306",
-    "provider_name": "Hull City",
+    "id": "espn:368",
+    "provider_name": "Everton",
     "names": [
-     "Hull",
-     "Hull City"
+     "Everton"
     ],
-    "abbreviation": "HUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "display": "Hull City"
+    "abbreviation": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "display": "Everton"
    },
    "away": {
-    "id": "espn:366",
-    "provider_name": "Sunderland",
+    "id": "espn:357",
+    "provider_name": "Leeds United",
     "names": [
-     "Sunderland"
+     "Leeds",
+     "Leeds United"
     ],
-    "abbreviation": "SUN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-    "display": "Sunderland"
+    "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "display": "Leeds United"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-10T19:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401879141",
+   "kind": "match",
+   "start": "2027-02-10T19:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:361",
+    "provider_name": "Newcastle United",
+    "names": [
+     "Newcastle",
+     "Newcastle United"
+    ],
+    "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "display": "Newcastle United"
+   },
+   "away": {
+    "id": "espn:363",
+    "provider_name": "Chelsea",
+    "names": [
+     "Chelsea"
+    ],
+    "abbreviation": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "display": "Chelsea"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-10T19:30:00Z",
      "videos": []
     }
    ]
@@ -9838,7 +9799,7 @@
   {
    "id": "espn:401879144",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-10T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9868,7 +9829,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-10T19:30:00Z",
      "videos": []
     }
    ]
@@ -9876,7 +9837,7 @@
   {
    "id": "espn:401879145",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-10T19:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9906,45 +9867,121 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-10T19:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401879146",
+   "id": "espn:401879140",
    "kind": "match",
-   "start": "2027-02-10T20:00:00Z",
+   "start": "2027-02-10T20:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:362",
-    "provider_name": "Aston Villa",
+    "id": "espn:367",
+    "provider_name": "Tottenham Hotspur",
     "names": [
-     "Aston Villa"
+     "Spurs",
+     "Tottenham Hotspur"
     ],
-    "abbreviation": "AVL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "display": "Aston Villa"
+    "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "display": "Tottenham Hotspur"
    },
    "away": {
-    "id": "espn:349",
-    "provider_name": "AFC Bournemouth",
+    "id": "espn:382",
+    "provider_name": "Manchester City",
     "names": [
-     "AFC Bournemouth",
-     "Bournemouth"
+     "Man City",
+     "Manchester City"
     ],
-    "abbreviation": "BOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "display": "AFC Bournemouth"
+    "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "display": "Manchester City"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-10T20:00:00Z",
+     "start": "2027-02-10T20:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878706",
+   "kind": "match",
+   "start": "2027-02-11T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:373",
+    "provider_name": "Ipswich Town",
+    "names": [
+     "Ipswich",
+     "Ipswich Town"
+    ],
+    "abbreviation": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "display": "Ipswich Town"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-11T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878705",
+   "kind": "match",
+   "start": "2027-02-20T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "display": "Arsenal"
+   },
+   "away": {
+    "id": "espn:370",
+    "provider_name": "Fulham",
+    "names": [
+     "Fulham"
+    ],
+    "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "display": "Fulham"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T12:30:00Z",
      "videos": []
     }
    ]
@@ -9976,44 +10013,6 @@
     "abbreviation": "EVE",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "display": "Everton"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401878703",
-   "kind": "match",
-   "start": "2027-02-20T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:364",
-    "provider_name": "Liverpool",
-    "names": [
-     "Liverpool"
-    ],
-    "abbreviation": "LIV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "display": "Liverpool"
-   },
-   "away": {
-    "id": "espn:306",
-    "provider_name": "Hull City",
-    "names": [
-     "Hull",
-     "Hull City"
-    ],
-    "abbreviation": "HUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "display": "Hull City"
    },
    "sessions": [
     {
@@ -10063,122 +10062,6 @@
    ]
   },
   {
-   "id": "espn:401878705",
-   "kind": "match",
-   "start": "2027-02-20T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:359",
-    "provider_name": "Arsenal",
-    "names": [
-     "Arsenal"
-    ],
-    "abbreviation": "ARS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "display": "Arsenal"
-   },
-   "away": {
-    "id": "espn:370",
-    "provider_name": "Fulham",
-    "names": [
-     "Fulham"
-    ],
-    "abbreviation": "FUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "display": "Fulham"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879134",
-   "kind": "match",
-   "start": "2027-02-20T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:393",
-    "provider_name": "Nottingham Forest",
-    "names": [
-     "Nottingham Forest",
-     "Nottm Forest"
-    ],
-    "abbreviation": "NFO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "display": "Nottingham Forest"
-   },
-   "away": {
-    "id": "espn:360",
-    "provider_name": "Manchester United",
-    "names": [
-     "Man United",
-     "Man Utd",
-     "Manchester United"
-    ],
-    "abbreviation": "MAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "display": "Manchester United"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879135",
-   "kind": "match",
-   "start": "2027-02-20T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:382",
-    "provider_name": "Manchester City",
-    "names": [
-     "Man City",
-     "Manchester City"
-    ],
-    "abbreviation": "MNC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "display": "Manchester City"
-   },
-   "away": {
-    "id": "espn:361",
-    "provider_name": "Newcastle United",
-    "names": [
-     "Newcastle",
-     "Newcastle United"
-    ],
-    "abbreviation": "NEW",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "display": "Newcastle United"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401879136",
    "kind": "match",
    "start": "2027-02-20T15:00:00Z",
@@ -10206,45 +10089,6 @@
     "abbreviation": "AVL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "display": "Aston Villa"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879137",
-   "kind": "match",
-   "start": "2027-02-20T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:331",
-    "provider_name": "Brighton & Hove Albion",
-    "names": [
-     "Brighton",
-     "Brighton & Hove Albion"
-    ],
-    "abbreviation": "BHA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "display": "Brighton"
-   },
-   "away": {
-    "id": "espn:367",
-    "provider_name": "Tottenham Hotspur",
-    "names": [
-     "Spurs",
-     "Tottenham Hotspur"
-    ],
-    "abbreviation": "TOT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "display": "Tottenham Hotspur"
    },
    "sessions": [
     {
@@ -10333,14 +10177,102 @@
    ]
   },
   {
-   "id": "espn:401878697",
+   "id": "espn:401879135",
    "kind": "match",
-   "start": "2027-02-27T15:00:00Z",
+   "start": "2027-02-20T17:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
+    "id": "espn:382",
+    "provider_name": "Manchester City",
+    "names": [
+     "Man City",
+     "Manchester City"
+    ],
+    "abbreviation": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "display": "Manchester City"
+   },
+   "away": {
+    "id": "espn:361",
+    "provider_name": "Newcastle United",
+    "names": [
+     "Newcastle",
+     "Newcastle United"
+    ],
+    "abbreviation": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "display": "Newcastle United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878703",
+   "kind": "match",
+   "start": "2027-02-21T14:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "display": "Liverpool"
+   },
+   "away": {
+    "id": "espn:306",
+    "provider_name": "Hull City",
+    "names": [
+     "Hull",
+     "Hull City"
+    ],
+    "abbreviation": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "display": "Hull City"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-21T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401879134",
+   "kind": "match",
+   "start": "2027-02-21T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:393",
+    "provider_name": "Nottingham Forest",
+    "names": [
+     "Nottingham Forest",
+     "Nottm Forest"
+    ],
+    "abbreviation": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "display": "Nottingham Forest"
+   },
+   "away": {
     "id": "espn:360",
     "provider_name": "Manchester United",
     "names": [
@@ -10352,21 +10284,88 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "display": "Manchester United"
    },
-   "away": {
-    "id": "espn:359",
-    "provider_name": "Arsenal",
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-21T16:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401879137",
+   "kind": "match",
+   "start": "2027-02-22T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:331",
+    "provider_name": "Brighton & Hove Albion",
     "names": [
-     "Arsenal"
+     "Brighton",
+     "Brighton & Hove Albion"
     ],
-    "abbreviation": "ARS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "display": "Arsenal"
+    "abbreviation": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "display": "Brighton"
+   },
+   "away": {
+    "id": "espn:367",
+    "provider_name": "Tottenham Hotspur",
+    "names": [
+     "Spurs",
+     "Tottenham Hotspur"
+    ],
+    "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "display": "Tottenham Hotspur"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T15:00:00Z",
+     "start": "2027-02-22T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878699",
+   "kind": "match",
+   "start": "2027-02-26T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:370",
+    "provider_name": "Fulham",
+    "names": [
+     "Fulham"
+    ],
+    "abbreviation": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "display": "Fulham"
+   },
+   "away": {
+    "id": "espn:357",
+    "provider_name": "Leeds United",
+    "names": [
+     "Leeds",
+     "Leeds United"
+    ],
+    "abbreviation": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "display": "Leeds United"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-26T20:00:00Z",
      "videos": []
     }
    ]
@@ -10374,7 +10373,7 @@
   {
    "id": "espn:401878698",
    "kind": "match",
-   "start": "2027-02-27T15:00:00Z",
+   "start": "2027-02-27T12:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10405,45 +10404,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401878699",
-   "kind": "match",
-   "start": "2027-02-27T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:370",
-    "provider_name": "Fulham",
-    "names": [
-     "Fulham"
-    ],
-    "abbreviation": "FUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "display": "Fulham"
-   },
-   "away": {
-    "id": "espn:357",
-    "provider_name": "Leeds United",
-    "names": [
-     "Leeds",
-     "Leeds United"
-    ],
-    "abbreviation": "LEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "display": "Leeds United"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T15:00:00Z",
+     "start": "2027-02-27T12:30:00Z",
      "videos": []
     }
    ]
@@ -10514,44 +10475,6 @@
     "abbreviation": "SUN",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "display": "Sunderland"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T15:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401879129",
-   "kind": "match",
-   "start": "2027-02-27T15:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:367",
-    "provider_name": "Tottenham Hotspur",
-    "names": [
-     "Spurs",
-     "Tottenham Hotspur"
-    ],
-    "abbreviation": "TOT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "display": "Tottenham Hotspur"
-   },
-   "away": {
-    "id": "espn:364",
-    "provider_name": "Liverpool",
-    "names": [
-     "Liverpool"
-    ],
-    "abbreviation": "LIV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "display": "Liverpool"
    },
    "sessions": [
     {
@@ -10679,9 +10602,47 @@
    ]
   },
   {
+   "id": "espn:401879129",
+   "kind": "match",
+   "start": "2027-02-27T17:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:367",
+    "provider_name": "Tottenham Hotspur",
+    "names": [
+     "Spurs",
+     "Tottenham Hotspur"
+    ],
+    "abbreviation": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "display": "Tottenham Hotspur"
+   },
+   "away": {
+    "id": "espn:364",
+    "provider_name": "Liverpool",
+    "names": [
+     "Liverpool"
+    ],
+    "abbreviation": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "display": "Liverpool"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-27T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401879133",
    "kind": "match",
-   "start": "2027-02-27T15:00:00Z",
+   "start": "2027-02-28T14:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10710,7 +10671,46 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T15:00:00Z",
+     "start": "2027-02-28T14:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401878697",
+   "kind": "match",
+   "start": "2027-02-28T16:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:360",
+    "provider_name": "Manchester United",
+    "names": [
+     "Man United",
+     "Man Utd",
+     "Manchester United"
+    ],
+    "abbreviation": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "display": "Manchester United"
+   },
+   "away": {
+    "id": "espn:359",
+    "provider_name": "Arsenal",
+    "names": [
+     "Arsenal"
+    ],
+    "abbreviation": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "display": "Arsenal"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-28T16:30:00Z",
      "videos": []
     }
    ]

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "eredivisie",
  "season": "2026-27",
- "updated": "2026-12-22T08:53:47Z",
+ "updated": "2026-12-22T16:45:53Z",
  "events": [
   {
    "id": "espn:401875655",
@@ -7832,44 +7832,6 @@
    ]
   },
   {
-   "id": "espn:401875671",
-   "kind": "match",
-   "start": "2027-01-23T17:45:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:142",
-    "provider_name": "Feyenoord Rotterdam",
-    "names": [
-     "Feyenoord",
-     "Feyenoord Rotterdam"
-    ],
-    "abbreviation": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "display": "Feyenoord"
-   },
-   "away": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-23T17:45:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875672",
    "kind": "match",
    "start": "2027-01-23T19:00:00Z",
@@ -7902,44 +7864,6 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-01-23T19:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875668",
-   "kind": "match",
-   "start": "2027-01-23T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:148",
-    "provider_name": "PSV Eindhoven",
-    "names": [
-     "PSV",
-     "PSV Eindhoven"
-    ],
-    "abbreviation": "PSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-    "display": "PSV"
-   },
-   "away": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
-    "names": [
-     "ADO Den Haag"
-    ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-23T20:00:00Z",
      "videos": []
     }
    ]
@@ -8023,7 +7947,7 @@
   {
    "id": "espn:401875669",
    "kind": "match",
-   "start": "2027-01-24T13:30:00Z",
+   "start": "2027-01-24T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8048,44 +7972,6 @@
     "abbreviation": "WIL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
     "display": "Willem II"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-24T13:30:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875674",
-   "kind": "match",
-   "start": "2027-01-24T15:45:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:140",
-    "provider_name": "AZ Alkmaar",
-    "names": [
-     "AZ",
-     "AZ Alkmaar"
-    ],
-    "abbreviation": "AZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-    "display": "AZ"
-   },
-   "away": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
    },
    "sessions": [
     {
@@ -8438,6 +8324,44 @@
    ]
   },
   {
+   "id": "espn:401875517",
+   "kind": "match",
+   "start": "2027-02-05T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "away": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+    "display": "Sparta Rotterdam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-05T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401875529",
    "kind": "match",
    "start": "2027-02-05T20:00:00Z",
@@ -8475,62 +8399,52 @@
    ]
   },
   {
-   "id": "espn:401875517",
+   "id": "espn:401875671",
    "kind": "match",
-   "start": "2027-02-06T20:00:00Z",
+   "start": "2027-02-07T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
     "names": [
-     "FC Twente"
+     "Feyenoord",
+     "Feyenoord Rotterdam"
     ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
+    "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "display": "Feyenoord"
    },
    "away": {
-    "id": "espn:151",
-    "provider_name": "Sparta Rotterdam",
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
     "names": [
-     "Sparta",
-     "Sparta Rotterdam"
+     "PEC Zwolle"
     ],
-    "abbreviation": "SPA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-    "display": "Sparta Rotterdam"
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-06T20:00:00Z",
+     "start": "2027-02-07T13:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875656",
+   "id": "espn:401875674",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-07T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "away": {
     "id": "espn:140",
     "provider_name": "AZ Alkmaar",
     "names": [
@@ -8541,70 +8455,43 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "display": "AZ"
    },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875657",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
-    "names": [
-     "Excelsior"
-    ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
-   },
    "away": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
     "names": [
-     "Ajax",
-     "Ajax Amsterdam"
+     "FC Utrecht"
     ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-07T15:45:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875703",
+   "id": "espn:401875697",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-09T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
     "names": [
-     "Willem II"
+     "NEC",
+     "NEC Nijmegen"
     ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
    },
    "away": {
     "id": "espn:151",
@@ -8621,44 +8508,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-09T19:00:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875704",
+   "id": "espn:401875668",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-10T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:3735",
-    "provider_name": "Telstar",
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
     "names": [
-     "Telstar"
+     "PSV",
+     "PSV Eindhoven"
     ],
-    "abbreviation": "TEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-    "display": "Telstar"
+    "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "display": "PSV"
    },
    "away": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
     "names": [
-     "Heerenveen"
+     "ADO Den Haag"
     ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-10T19:00:00Z",
      "videos": []
     }
    ]
@@ -8666,7 +8554,7 @@
   {
    "id": "espn:401875705",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-12T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8696,7 +8584,84 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-12T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875709",
+   "kind": "match",
+   "start": "2027-02-13T15:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "display": "Feyenoord"
+   },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-13T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875656",
+   "kind": "match",
+   "start": "2027-02-13T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "away": {
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
+    "names": [
+     "AZ",
+     "AZ Alkmaar"
+    ],
+    "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "display": "AZ"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-13T17:45:00Z",
      "videos": []
     }
    ]
@@ -8704,7 +8669,7 @@
   {
    "id": "espn:401875706",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8734,44 +8699,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875707",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
-   "away": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T19:00:00Z",
      "videos": []
     }
    ]
@@ -8815,9 +8743,235 @@
    ]
   },
   {
-   "id": "espn:401875709",
+   "id": "espn:401875707",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-14T11:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "away": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T11:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875657",
+   "kind": "match",
+   "start": "2027-02-14T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "away": {
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
+    "names": [
+     "Ajax",
+     "Ajax Amsterdam"
+    ],
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T13:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875703",
+   "kind": "match",
+   "start": "2027-02-14T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "away": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+    "display": "Sparta Rotterdam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T13:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875704",
+   "kind": "match",
+   "start": "2027-02-14T15:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3735",
+    "provider_name": "Telstar",
+    "names": [
+     "Telstar"
+    ],
+    "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+    "display": "Telstar"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-14T15:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875696",
+   "kind": "match",
+   "start": "2027-02-19T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "away": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-19T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875695",
+   "kind": "match",
+   "start": "2027-02-20T15:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "display": "PSV"
+   },
+   "away": {
+    "id": "espn:3736",
+    "provider_name": "SC Cambuur",
+    "names": [
+     "Cambuur",
+     "SC Cambuur"
+    ],
+    "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+    "display": "SC Cambuur"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875698",
+   "kind": "match",
+   "start": "2027-02-20T17:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8834,21 +8988,57 @@
     "display": "Feyenoord"
    },
    "away": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
+    "id": "espn:3735",
+    "provider_name": "Telstar",
     "names": [
-     "NEC",
-     "NEC Nijmegen"
+     "Telstar"
     ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
+    "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+    "display": "Telstar"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-20T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875700",
+   "kind": "match",
+   "start": "2027-02-20T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-20T19:00:00Z",
      "videos": []
     }
    ]
@@ -8891,162 +9081,9 @@
    ]
   },
   {
-   "id": "espn:401875695",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:148",
-    "provider_name": "PSV Eindhoven",
-    "names": [
-     "PSV",
-     "PSV Eindhoven"
-    ],
-    "abbreviation": "PSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-    "display": "PSV"
-   },
-   "away": {
-    "id": "espn:3736",
-    "provider_name": "SC Cambuur",
-    "names": [
-     "Cambuur",
-     "SC Cambuur"
-    ],
-    "abbreviation": "CAM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-    "display": "SC Cambuur"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875696",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "away": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875697",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
-    "names": [
-     "NEC",
-     "NEC Nijmegen"
-    ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
-   },
-   "away": {
-    "id": "espn:151",
-    "provider_name": "Sparta Rotterdam",
-    "names": [
-     "Sparta",
-     "Sparta Rotterdam"
-    ],
-    "abbreviation": "SPA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-    "display": "Sparta Rotterdam"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875698",
-   "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:142",
-    "provider_name": "Feyenoord Rotterdam",
-    "names": [
-     "Feyenoord",
-     "Feyenoord Rotterdam"
-    ],
-    "abbreviation": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "display": "Feyenoord"
-   },
-   "away": {
-    "id": "espn:3735",
-    "provider_name": "Telstar",
-    "names": [
-     "Telstar"
-    ],
-    "abbreviation": "TEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-    "display": "Telstar"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875699",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T11:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9075,44 +9112,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T11:15:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875700",
+   "id": "espn:401875702",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
     "names": [
-     "FC Twente"
+     "Ajax",
+     "Ajax Amsterdam"
     ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
    },
    "away": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
     "names": [
-     "Excelsior"
+     "Go Ahead Eagles"
     ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T13:30:00Z",
      "videos": []
     }
    ]
@@ -9120,7 +9158,7 @@
   {
    "id": "espn:401875701",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-21T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9151,29 +9189,103 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-21T15:45:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875702",
+   "id": "espn:401875690",
    "kind": "match",
-   "start": "2027-02-20T20:00:00Z",
+   "start": "2027-02-26T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
     "names": [
-     "Ajax",
-     "Ajax Amsterdam"
+     "Fortuna",
+     "Fortuna Sittard"
     ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-26T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875691",
+   "kind": "match",
+   "start": "2027-02-27T15:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-27T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875686",
+   "kind": "match",
+   "start": "2027-02-27T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3735",
+    "provider_name": "Telstar",
+    "names": [
+     "Telstar"
+    ],
+    "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+    "display": "Telstar"
    },
    "away": {
     "id": "espn:3706",
@@ -9189,7 +9301,44 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-20T20:00:00Z",
+     "start": "2027-02-27T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875693",
+   "kind": "match",
+   "start": "2027-02-27T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
+   },
+   "away": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-27T19:00:00Z",
      "videos": []
     }
    ]
@@ -9232,46 +9381,9 @@
    ]
   },
   {
-   "id": "espn:401875686",
-   "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3735",
-    "provider_name": "Telstar",
-    "names": [
-     "Telstar"
-    ],
-    "abbreviation": "TEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-    "display": "Telstar"
-   },
-   "away": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875687",
    "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
+   "start": "2027-02-28T11:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9302,7 +9414,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
+     "start": "2027-02-28T11:15:00Z",
      "videos": []
     }
    ]
@@ -9310,7 +9422,7 @@
   {
    "id": "espn:401875688",
    "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
+   "start": "2027-02-28T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9340,121 +9452,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875689",
-   "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
-    "names": [
-     "NEC",
-     "NEC Nijmegen"
-    ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
-   },
-   "away": {
-    "id": "espn:140",
-    "provider_name": "AZ Alkmaar",
-    "names": [
-     "AZ",
-     "AZ Alkmaar"
-    ],
-    "abbreviation": "AZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-    "display": "AZ"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875690",
-   "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "away": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875691",
-   "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
-    "names": [
-     "Excelsior"
-    ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
-   },
-   "away": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
+     "start": "2027-02-28T13:30:00Z",
      "videos": []
     }
    ]
@@ -9462,7 +9460,7 @@
   {
    "id": "espn:401875692",
    "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
+   "start": "2027-02-28T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9493,44 +9491,83 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
+     "start": "2027-02-28T13:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875693",
+   "id": "espn:401875689",
    "kind": "match",
-   "start": "2027-02-27T20:00:00Z",
+   "start": "2027-02-28T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
     "names": [
-     "ADO Den Haag"
+     "NEC",
+     "NEC Nijmegen"
     ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
    },
    "away": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
     "names": [
-     "FC Twente"
+     "AZ",
+     "AZ Alkmaar"
     ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
+    "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "display": "AZ"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-27T20:00:00Z",
+     "start": "2027-02-28T15:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875679",
+   "kind": "match",
+   "start": "2027-03-05T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-05T19:00:00Z",
      "videos": []
     }
    ]
@@ -9538,7 +9575,7 @@
   {
    "id": "espn:401875677",
    "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
+   "start": "2027-03-06T15:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9568,120 +9605,82 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
+     "start": "2027-03-06T15:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875678",
+   "id": "espn:401875682",
    "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
+   "start": "2027-03-06T17:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
+    "id": "espn:152",
+    "provider_name": "FC Twente",
     "names": [
-     "PEC Zwolle"
+     "FC Twente"
     ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
    },
    "away": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
     "names": [
-     "Willem II"
+     "AZ",
+     "AZ Alkmaar"
     ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
+    "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "display": "AZ"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
+     "start": "2027-03-06T17:45:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875679",
+   "id": "espn:401875683",
    "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
+   "start": "2027-03-06T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
     "names": [
-     "Go Ahead Eagles"
+     "FC Groningen"
     ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
    },
    "away": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
+    "id": "espn:3735",
+    "provider_name": "Telstar",
     "names": [
-     "Excelsior"
+     "Telstar"
     ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
+    "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+    "display": "Telstar"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875680",
-   "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "away": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
-    "names": [
-     "NEC",
-     "NEC Nijmegen"
-    ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
+     "start": "2027-03-06T19:00:00Z",
      "videos": []
     }
    ]
@@ -9725,84 +9724,9 @@
    ]
   },
   {
-   "id": "espn:401875682",
-   "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "away": {
-    "id": "espn:140",
-    "provider_name": "AZ Alkmaar",
-    "names": [
-     "AZ",
-     "AZ Alkmaar"
-    ],
-    "abbreviation": "AZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-    "display": "AZ"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875683",
-   "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "away": {
-    "id": "espn:3735",
-    "provider_name": "Telstar",
-    "names": [
-     "Telstar"
-    ],
-    "abbreviation": "TEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-    "display": "Telstar"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875684",
    "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
+   "start": "2027-03-07T11:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9832,7 +9756,44 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
+     "start": "2027-03-07T11:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875678",
+   "kind": "match",
+   "start": "2027-03-07T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "away": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-07T13:30:00Z",
      "videos": []
     }
    ]
@@ -9840,7 +9801,7 @@
   {
    "id": "espn:401875710",
    "kind": "match",
-   "start": "2027-03-06T20:00:00Z",
+   "start": "2027-03-07T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -9871,105 +9832,29 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-06T20:00:00Z",
+     "start": "2027-03-07T13:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875711",
+   "id": "espn:401875680",
    "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
+   "start": "2027-03-07T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
     "names": [
-     "Ajax",
-     "Ajax Amsterdam"
+     "Fortuna",
+     "Fortuna Sittard"
     ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
-   },
-   "away": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875712",
-   "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:140",
-    "provider_name": "AZ Alkmaar",
-    "names": [
-     "AZ",
-     "AZ Alkmaar"
-    ],
-    "abbreviation": "AZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-    "display": "AZ"
-   },
-   "away": {
-    "id": "espn:151",
-    "provider_name": "Sparta Rotterdam",
-    "names": [
-     "Sparta",
-     "Sparta Rotterdam"
-    ],
-    "abbreviation": "SPA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-    "display": "Sparta Rotterdam"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875713",
-   "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
-    "names": [
-     "Excelsior"
-    ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
    },
    "away": {
     "id": "espn:147",
@@ -9986,120 +9871,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875714",
-   "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "away": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875715",
-   "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
-   "away": {
-    "id": "espn:142",
-    "provider_name": "Feyenoord Rotterdam",
-    "names": [
-     "Feyenoord",
-     "Feyenoord Rotterdam"
-    ],
-    "abbreviation": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "display": "Feyenoord"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875716",
-   "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3736",
-    "provider_name": "SC Cambuur",
-    "names": [
-     "Cambuur",
-     "SC Cambuur"
-    ],
-    "abbreviation": "CAM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-    "display": "SC Cambuur"
-   },
-   "away": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
-    "names": [
-     "ADO Den Haag"
-    ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
+     "start": "2027-03-07T15:45:00Z",
      "videos": []
     }
    ]
@@ -10107,7 +9879,7 @@
   {
    "id": "espn:401875717",
    "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
+   "start": "2027-03-12T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10137,7 +9909,82 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
+     "start": "2027-03-12T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875714",
+   "kind": "match",
+   "start": "2027-03-13T15:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "away": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-13T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875715",
+   "kind": "match",
+   "start": "2027-03-13T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-13T17:45:00Z",
      "videos": []
     }
    ]
@@ -10181,51 +10028,25 @@
    ]
   },
   {
-   "id": "espn:401875719",
+   "id": "espn:401875716",
    "kind": "match",
-   "start": "2027-03-13T20:00:00Z",
+   "start": "2027-03-14T11:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
+    "id": "espn:3736",
+    "provider_name": "SC Cambuur",
     "names": [
-     "Willem II"
+     "Cambuur",
+     "SC Cambuur"
     ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
+    "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+    "display": "SC Cambuur"
    },
    "away": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875720",
-   "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
     "id": "espn:2726",
     "provider_name": "ADO Den Haag",
     "names": [
@@ -10235,29 +10056,19 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
     "display": "ADO Den Haag"
    },
-   "away": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
-    "names": [
-     "Willem II"
-    ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
-   },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-14T11:15:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875721",
+   "id": "espn:401875712",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-14T13:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10274,6 +10085,34 @@
     "display": "AZ"
    },
    "away": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+    "display": "Sparta Rotterdam"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-14T13:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875713",
+   "kind": "match",
+   "start": "2027-03-14T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
     "id": "espn:2566",
     "provider_name": "Excelsior",
     "names": [
@@ -10283,62 +10122,83 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
     "display": "Excelsior"
    },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
+   },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-14T13:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875722",
+   "id": "espn:401875711",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-14T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
     "names": [
-     "FC Groningen"
+     "Ajax",
+     "Ajax Amsterdam"
     ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
    },
    "away": {
-    "id": "espn:148",
-    "provider_name": "PSV Eindhoven",
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
     "names": [
-     "PSV",
-     "PSV Eindhoven"
+     "PEC Zwolle"
     ],
-    "abbreviation": "PSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-    "display": "PSV"
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-14T15:45:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875723",
+   "id": "espn:401875719",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-14T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "away": {
     "id": "espn:152",
     "provider_name": "FC Twente",
     "names": [
@@ -10348,21 +10208,11 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
     "display": "FC Twente"
    },
-   "away": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-14T19:00:00Z",
      "videos": []
     }
    ]
@@ -10370,7 +10220,7 @@
   {
    "id": "espn:401875724",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-19T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10400,7 +10250,157 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-19T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875720",
+   "kind": "match",
+   "start": "2027-03-20T15:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
+   },
+   "away": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-20T15:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875728",
+   "kind": "match",
+   "start": "2027-03-20T17:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3735",
+    "provider_name": "Telstar",
+    "names": [
+     "Telstar"
+    ],
+    "abbreviation": "TEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+    "display": "Telstar"
+   },
+   "away": {
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
+    "names": [
+     "Fortuna",
+     "Fortuna Sittard"
+    ],
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-20T17:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875722",
+   "kind": "match",
+   "start": "2027-03-20T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-20T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875727",
+   "kind": "match",
+   "start": "2027-03-20T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-20T20:00:00Z",
      "videos": []
     }
    ]
@@ -10408,7 +10408,7 @@
   {
    "id": "espn:401875725",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-21T11:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10439,7 +10439,82 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
+     "start": "2027-03-21T11:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875721",
+   "kind": "match",
+   "start": "2027-03-21T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
+    "names": [
+     "AZ",
+     "AZ Alkmaar"
+    ],
+    "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "display": "AZ"
+   },
+   "away": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-21T13:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875723",
+   "kind": "match",
+   "start": "2027-03-21T13:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "away": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-03-21T13:30:00Z",
      "videos": []
     }
    ]
@@ -10447,7 +10522,7 @@
   {
    "id": "espn:401875726",
    "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
+   "start": "2027-03-21T15:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10478,157 +10553,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875727",
-   "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "away": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875728",
-   "kind": "match",
-   "start": "2027-03-20T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3735",
-    "provider_name": "Telstar",
-    "names": [
-     "Telstar"
-    ],
-    "abbreviation": "TEL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-    "display": "Telstar"
-   },
-   "away": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-03-20T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875729",
-   "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
-    "names": [
-     "Ajax",
-     "Ajax Amsterdam"
-    ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
-   },
-   "away": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875730",
-   "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
-    "names": [
-     "Excelsior"
-    ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
-   },
-   "away": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
+     "start": "2027-03-21T15:45:00Z",
      "videos": []
     }
    ]
@@ -10636,7 +10561,7 @@
   {
    "id": "espn:401875731",
    "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
+   "start": "2027-04-03T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10667,7 +10592,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
+     "start": "2027-04-03T14:30:00Z",
      "videos": []
     }
    ]
@@ -10675,7 +10600,7 @@
   {
    "id": "espn:401875732",
    "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
+   "start": "2027-04-03T16:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10705,7 +10630,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
+     "start": "2027-04-03T16:45:00Z",
      "videos": []
     }
    ]
@@ -10788,9 +10713,83 @@
    ]
   },
   {
+   "id": "espn:401875730",
+   "kind": "match",
+   "start": "2027-04-03T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "away": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-03T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875737",
+   "kind": "match",
+   "start": "2027-04-04T10:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-04T10:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
    "id": "espn:401875735",
    "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
+   "start": "2027-04-04T12:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10819,7 +10818,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
+     "start": "2027-04-04T12:30:00Z",
      "videos": []
     }
    ]
@@ -10827,7 +10826,7 @@
   {
    "id": "espn:401875736",
    "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
+   "start": "2027-04-04T12:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10857,82 +10856,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
+     "start": "2027-04-04T12:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875737",
+   "id": "espn:401875729",
    "kind": "match",
-   "start": "2027-04-03T18:00:00Z",
+   "start": "2027-04-04T14:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
     "names": [
-     "Willem II"
+     "Ajax",
+     "Ajax Amsterdam"
     ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
    },
    "away": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
+    "id": "espn:152",
+    "provider_name": "FC Twente",
     "names": [
-     "FC Utrecht"
+     "FC Twente"
     ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-03T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875738",
-   "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
-    "names": [
-     "ADO Den Haag"
-    ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
-   },
-   "away": {
-    "id": "espn:142",
-    "provider_name": "Feyenoord Rotterdam",
-    "names": [
-     "Feyenoord",
-     "Feyenoord Rotterdam"
-    ],
-    "abbreviation": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "display": "Feyenoord"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-04T14:45:00Z",
      "videos": []
     }
    ]
@@ -10940,7 +10902,7 @@
   {
    "id": "espn:401875739",
    "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
+   "start": "2027-04-09T18:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -10969,121 +10931,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875740",
-   "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "away": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
-    "names": [
-     "Ajax",
-     "Ajax Amsterdam"
-    ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875741",
-   "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
-    "names": [
-     "NEC",
-     "NEC Nijmegen"
-    ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
-   },
-   "away": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875742",
-   "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:2565",
-    "provider_name": "PEC Zwolle",
-    "names": [
-     "PEC Zwolle"
-    ],
-    "abbreviation": "PEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-    "display": "PEC Zwolle"
-   },
-   "away": {
-    "id": "espn:148",
-    "provider_name": "PSV Eindhoven",
-    "names": [
-     "PSV",
-     "PSV Eindhoven"
-    ],
-    "abbreviation": "PSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-    "display": "PSV"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-09T18:00:00Z",
      "videos": []
     }
    ]
@@ -11091,7 +10939,7 @@
   {
    "id": "espn:401875743",
    "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
+   "start": "2027-04-10T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11122,7 +10970,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-10T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875742",
+   "kind": "match",
+   "start": "2027-04-10T16:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2565",
+    "provider_name": "PEC Zwolle",
+    "names": [
+     "PEC Zwolle"
+    ],
+    "abbreviation": "PEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "display": "PEC Zwolle"
+   },
+   "away": {
+    "id": "espn:148",
+    "provider_name": "PSV Eindhoven",
+    "names": [
+     "PSV",
+     "PSV Eindhoven"
+    ],
+    "abbreviation": "PSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "display": "PSV"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-10T16:45:00Z",
      "videos": []
     }
    ]
@@ -11130,7 +11016,7 @@
   {
    "id": "espn:401875744",
    "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
+   "start": "2027-04-10T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11160,7 +11046,121 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-10T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875738",
+   "kind": "match",
+   "start": "2027-04-11T10:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-11T10:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875740",
+   "kind": "match",
+   "start": "2027-04-11T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "away": {
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
+    "names": [
+     "Ajax",
+     "Ajax Amsterdam"
+    ],
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-11T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875741",
+   "kind": "match",
+   "start": "2027-04-11T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-11T12:30:00Z",
      "videos": []
     }
    ]
@@ -11168,7 +11168,7 @@
   {
    "id": "espn:401875745",
    "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
+   "start": "2027-04-11T14:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11198,7 +11198,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-11T14:45:00Z",
      "videos": []
     }
    ]
@@ -11206,7 +11206,7 @@
   {
    "id": "espn:401875746",
    "kind": "match",
-   "start": "2027-04-10T18:00:00Z",
+   "start": "2027-04-11T18:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11235,7 +11235,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-10T18:00:00Z",
+     "start": "2027-04-11T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875749",
+   "kind": "match",
+   "start": "2027-04-23T18:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "away": {
+    "id": "espn:147",
+    "provider_name": "NEC Nijmegen",
+    "names": [
+     "NEC",
+     "NEC Nijmegen"
+    ],
+    "abbreviation": "NEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "display": "NEC Nijmegen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-23T18:00:00Z",
      "videos": []
     }
    ]
@@ -11243,7 +11281,7 @@
   {
    "id": "espn:401875747",
    "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
+   "start": "2027-04-24T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11274,82 +11312,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
+     "start": "2027-04-24T14:30:00Z",
      "videos": []
     }
    ]
   },
   {
-   "id": "espn:401875748",
+   "id": "espn:401875751",
    "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
+   "start": "2027-04-24T16:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:2566",
-    "provider_name": "Excelsior",
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
     "names": [
-     "Excelsior"
+     "Fortuna",
+     "Fortuna Sittard"
     ],
-    "abbreviation": "EXC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "display": "Excelsior"
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
    },
    "away": {
-    "id": "espn:156",
-    "provider_name": "Willem II",
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
     "names": [
-     "Willem II"
+     "FC Groningen"
     ],
-    "abbreviation": "WIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-    "display": "Willem II"
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875749",
-   "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "away": {
-    "id": "espn:147",
-    "provider_name": "NEC Nijmegen",
-    "names": [
-     "NEC",
-     "NEC Nijmegen"
-    ],
-    "abbreviation": "NEC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-    "display": "NEC Nijmegen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
+     "start": "2027-04-24T16:45:00Z",
      "videos": []
     }
    ]
@@ -11394,84 +11395,9 @@
    ]
   },
   {
-   "id": "espn:401875751",
-   "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "away": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875752",
-   "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
-   "away": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875753",
    "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
+   "start": "2027-04-24T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11500,7 +11426,81 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
+     "start": "2027-04-24T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875752",
+   "kind": "match",
+   "start": "2027-04-25T10:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-25T10:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875748",
+   "kind": "match",
+   "start": "2027-04-25T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:2566",
+    "provider_name": "Excelsior",
+    "names": [
+     "Excelsior"
+    ],
+    "abbreviation": "EXC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+    "display": "Excelsior"
+   },
+   "away": {
+    "id": "espn:156",
+    "provider_name": "Willem II",
+    "names": [
+     "Willem II"
+    ],
+    "abbreviation": "WIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+    "display": "Willem II"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-04-25T12:30:00Z",
      "videos": []
     }
    ]
@@ -11508,7 +11508,7 @@
   {
    "id": "espn:401875754",
    "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
+   "start": "2027-04-25T12:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11539,7 +11539,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
+     "start": "2027-04-25T12:30:00Z",
      "videos": []
     }
    ]
@@ -11547,7 +11547,7 @@
   {
    "id": "espn:401875755",
    "kind": "match",
-   "start": "2027-04-24T18:00:00Z",
+   "start": "2027-04-25T14:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11576,46 +11576,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-04-24T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875756",
-   "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
-    "names": [
-     "Ajax",
-     "Ajax Amsterdam"
-    ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
-   },
-   "away": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
+     "start": "2027-04-25T14:45:00Z",
      "videos": []
     }
    ]
@@ -11623,7 +11584,7 @@
   {
    "id": "espn:401875757",
    "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
+   "start": "2027-04-30T18:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11653,44 +11614,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875758",
-   "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "away": {
-    "id": "espn:2726",
-    "provider_name": "ADO Den Haag",
-    "names": [
-     "ADO Den Haag"
-    ],
-    "abbreviation": "ADO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-    "display": "ADO Den Haag"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
+     "start": "2027-04-30T18:00:00Z",
      "videos": []
     }
    ]
@@ -11698,7 +11622,7 @@
   {
    "id": "espn:401875759",
    "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
+   "start": "2027-05-01T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11728,7 +11652,44 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
+     "start": "2027-05-01T14:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875762",
+   "kind": "match",
+   "start": "2027-05-01T16:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "away": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-01T16:45:00Z",
      "videos": []
     }
    ]
@@ -11774,7 +11735,7 @@
   {
    "id": "espn:401875761",
    "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
+   "start": "2027-05-01T19:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11804,82 +11765,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875762",
-   "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "away": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875763",
-   "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:151",
-    "provider_name": "Sparta Rotterdam",
-    "names": [
-     "Sparta",
-     "Sparta Rotterdam"
-    ],
-    "abbreviation": "SPA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-    "display": "Sparta Rotterdam"
-   },
-   "away": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
+     "start": "2027-05-01T19:00:00Z",
      "videos": []
     }
    ]
@@ -11887,7 +11773,7 @@
   {
    "id": "espn:401875764",
    "kind": "match",
-   "start": "2027-05-01T18:00:00Z",
+   "start": "2027-05-02T10:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11917,7 +11803,121 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-01T18:00:00Z",
+     "start": "2027-05-02T10:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875758",
+   "kind": "match",
+   "start": "2027-05-02T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "away": {
+    "id": "espn:2726",
+    "provider_name": "ADO Den Haag",
+    "names": [
+     "ADO Den Haag"
+    ],
+    "abbreviation": "ADO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "display": "ADO Den Haag"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-02T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875763",
+   "kind": "match",
+   "start": "2027-05-02T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:151",
+    "provider_name": "Sparta Rotterdam",
+    "names": [
+     "Sparta",
+     "Sparta Rotterdam"
+    ],
+    "abbreviation": "SPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+    "display": "Sparta Rotterdam"
+   },
+   "away": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-02T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875756",
+   "kind": "match",
+   "start": "2027-05-02T14:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
+    "names": [
+     "Ajax",
+     "Ajax Amsterdam"
+    ],
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
+   },
+   "away": {
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
+    "names": [
+     "Fortuna",
+     "Fortuna Sittard"
+    ],
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-02T14:45:00Z",
      "videos": []
     }
    ]
@@ -11925,7 +11925,7 @@
   {
    "id": "espn:401875765",
    "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
+   "start": "2027-05-08T14:30:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -11955,159 +11955,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875766",
-   "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:140",
-    "provider_name": "AZ Alkmaar",
-    "names": [
-     "AZ",
-     "AZ Alkmaar"
-    ],
-    "abbreviation": "AZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-    "display": "AZ"
-   },
-   "away": {
-    "id": "espn:139",
-    "provider_name": "Ajax Amsterdam",
-    "names": [
-     "Ajax",
-     "Ajax Amsterdam"
-    ],
-    "abbreviation": "AJA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-    "display": "Ajax"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875767",
-   "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:152",
-    "provider_name": "FC Twente",
-    "names": [
-     "FC Twente"
-    ],
-    "abbreviation": "TWE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-    "display": "FC Twente"
-   },
-   "away": {
-    "id": "espn:145",
-    "provider_name": "FC Groningen",
-    "names": [
-     "FC Groningen"
-    ],
-    "abbreviation": "GRO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-    "display": "FC Groningen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875768",
-   "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:153",
-    "provider_name": "FC Utrecht",
-    "names": [
-     "FC Utrecht"
-    ],
-    "abbreviation": "UTR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-    "display": "FC Utrecht"
-   },
-   "away": {
-    "id": "espn:142",
-    "provider_name": "Feyenoord Rotterdam",
-    "names": [
-     "Feyenoord",
-     "Feyenoord Rotterdam"
-    ],
-    "abbreviation": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "display": "Feyenoord"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401875769",
-   "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:143",
-    "provider_name": "Fortuna Sittard",
-    "names": [
-     "Fortuna",
-     "Fortuna Sittard"
-    ],
-    "abbreviation": "FOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-    "display": "Fortuna Sittard"
-   },
-   "away": {
-    "id": "espn:3706",
-    "provider_name": "Go Ahead Eagles",
-    "names": [
-     "Go Ahead Eagles"
-    ],
-    "abbreviation": "GAE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-    "display": "Go Ahead Eagles"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
+     "start": "2027-05-08T14:30:00Z",
      "videos": []
     }
    ]
@@ -12115,7 +11963,7 @@
   {
    "id": "espn:401875770",
    "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
+   "start": "2027-05-08T16:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -12145,7 +11993,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
+     "start": "2027-05-08T16:45:00Z",
      "videos": []
     }
    ]
@@ -12189,44 +12037,6 @@
    ]
   },
   {
-   "id": "espn:401875772",
-   "kind": "match",
-   "start": "2027-05-08T18:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:3736",
-    "provider_name": "SC Cambuur",
-    "names": [
-     "Cambuur",
-     "SC Cambuur"
-    ],
-    "abbreviation": "CAM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-    "display": "SC Cambuur"
-   },
-   "away": {
-    "id": "espn:146",
-    "provider_name": "Heerenveen",
-    "names": [
-     "Heerenveen"
-    ],
-    "abbreviation": "HEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-    "display": "Heerenveen"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-05-08T18:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401875773",
    "kind": "match",
    "start": "2027-05-08T18:00:00Z",
@@ -12259,6 +12069,196 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-05-08T18:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875769",
+   "kind": "match",
+   "start": "2027-05-08T19:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:143",
+    "provider_name": "Fortuna Sittard",
+    "names": [
+     "Fortuna",
+     "Fortuna Sittard"
+    ],
+    "abbreviation": "FOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+    "display": "Fortuna Sittard"
+   },
+   "away": {
+    "id": "espn:3706",
+    "provider_name": "Go Ahead Eagles",
+    "names": [
+     "Go Ahead Eagles"
+    ],
+    "abbreviation": "GAE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "display": "Go Ahead Eagles"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-08T19:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875768",
+   "kind": "match",
+   "start": "2027-05-09T10:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:153",
+    "provider_name": "FC Utrecht",
+    "names": [
+     "FC Utrecht"
+    ],
+    "abbreviation": "UTR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "display": "FC Utrecht"
+   },
+   "away": {
+    "id": "espn:142",
+    "provider_name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord",
+     "Feyenoord Rotterdam"
+    ],
+    "abbreviation": "FEY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "display": "Feyenoord"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-09T10:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875766",
+   "kind": "match",
+   "start": "2027-05-09T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:140",
+    "provider_name": "AZ Alkmaar",
+    "names": [
+     "AZ",
+     "AZ Alkmaar"
+    ],
+    "abbreviation": "AZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "display": "AZ"
+   },
+   "away": {
+    "id": "espn:139",
+    "provider_name": "Ajax Amsterdam",
+    "names": [
+     "Ajax",
+     "Ajax Amsterdam"
+    ],
+    "abbreviation": "AJA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "display": "Ajax"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-09T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875772",
+   "kind": "match",
+   "start": "2027-05-09T12:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:3736",
+    "provider_name": "SC Cambuur",
+    "names": [
+     "Cambuur",
+     "SC Cambuur"
+    ],
+    "abbreviation": "CAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+    "display": "SC Cambuur"
+   },
+   "away": {
+    "id": "espn:146",
+    "provider_name": "Heerenveen",
+    "names": [
+     "Heerenveen"
+    ],
+    "abbreviation": "HEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "display": "Heerenveen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-09T12:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401875767",
+   "kind": "match",
+   "start": "2027-05-09T14:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:152",
+    "provider_name": "FC Twente",
+    "names": [
+     "FC Twente"
+    ],
+    "abbreviation": "TWE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "display": "FC Twente"
+   },
+   "away": {
+    "id": "espn:145",
+    "provider_name": "FC Groningen",
+    "names": [
+     "FC Groningen"
+    ],
+    "abbreviation": "GRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+    "display": "FC Groningen"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-05-09T14:45:00Z",
      "videos": []
     }
    ]

@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-22T08:53:47Z",
+ "updated": "2026-12-22T16:45:53Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -7546,43 +7546,6 @@
    ]
   },
   {
-   "id": "espn:401882737",
-   "kind": "match",
-   "start": "2027-01-09T17:30:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:94",
-    "provider_name": "Valencia",
-    "names": [
-     "Valencia"
-    ],
-    "abbreviation": "VAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "display": "Valencia"
-   },
-   "away": {
-    "id": "espn:99",
-    "provider_name": "Málaga",
-    "names": [
-     "Málaga"
-    ],
-    "abbreviation": "MCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "display": "Málaga"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-09T17:30:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401882739",
    "kind": "match",
    "start": "2027-01-09T20:00:00Z",
@@ -7652,6 +7615,43 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2027-01-10T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882737",
+   "kind": "match",
+   "start": "2027-01-10T15:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:94",
+    "provider_name": "Valencia",
+    "names": [
+     "Valencia"
+    ],
+    "abbreviation": "VAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "display": "Valencia"
+   },
+   "away": {
+    "id": "espn:99",
+    "provider_name": "Málaga",
+    "names": [
+     "Málaga"
+    ],
+    "abbreviation": "MCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "display": "Málaga"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-10T15:15:00Z",
      "videos": []
     }
    ]
