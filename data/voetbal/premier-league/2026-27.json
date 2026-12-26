@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-25T22:55:03Z",
+ "updated": "2026-12-26T16:24:47Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6509,7 +6509,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:362",
     "provider_name": "Aston Villa",
@@ -6547,7 +6547,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:367",
     "provider_name": "Tottenham Hotspur",
@@ -6586,7 +6586,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:370",
     "provider_name": "Fulham",
@@ -6624,7 +6624,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:373",
     "provider_name": "Ipswich Town",
@@ -6662,7 +6662,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:368",
     "provider_name": "Everton",
