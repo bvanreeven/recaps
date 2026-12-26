@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-26T16:24:47Z",
+ "updated": "2026-12-26T20:54:01Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6547,7 +6547,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:367",
     "provider_name": "Tottenham Hotspur",
@@ -6575,7 +6575,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-26T15:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "Lt-9od2FZr8",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -6586,7 +6591,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:370",
     "provider_name": "Fulham",
@@ -6624,7 +6629,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:373",
     "provider_name": "Ipswich Town",
@@ -6662,7 +6667,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:368",
     "provider_name": "Everton",
@@ -6699,7 +6704,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:306",
     "provider_name": "Hull City",
@@ -6737,7 +6742,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:361",
     "provider_name": "Newcastle United",

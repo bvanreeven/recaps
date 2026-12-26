@@ -19,7 +19,7 @@ voetbal/knvb-beker/2026-27: 42 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/premier-league/2026-27: 74 with video, 86 played without video
+voetbal/premier-league/2026-27: 75 with video, 86 played without video
     - 2026-12-05 Leeds United - Ipswich Town  [espn:401879211]
     - 2026-12-05 Aston Villa - Crystal Palace  [espn:401879215]
     - 2026-12-05 AFC Bournemouth - Hull City  [espn:401879216]
