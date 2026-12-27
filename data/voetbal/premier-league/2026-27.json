@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-27T14:37:59Z",
+ "updated": "2026-12-27T19:47:11Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6791,7 +6791,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:388",
     "provider_name": "Coventry City",
@@ -6829,7 +6829,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:360",
     "provider_name": "Manchester United",
@@ -6858,7 +6858,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-27T16:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "duimaB5CXTI",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -6869,7 +6874,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:384",
     "provider_name": "Crystal Palace",
