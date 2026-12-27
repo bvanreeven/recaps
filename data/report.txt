@@ -19,10 +19,7 @@ voetbal/knvb-beker/2026-27: 42 with video, 52 played without video
     - 2026-09-23 Zwaluwen '30 - Purmersteijn  [espn:401916912]
     - 2026-09-23 Germania - Kozakken Boys  [espn:401916913]
     ... and 37 older
-voetbal/premier-league/2026-27: 78 with video, 87 played without video
-    - 2026-12-05 Aston Villa - Crystal Palace  [espn:401879215]
-    - 2026-12-05 AFC Bournemouth - Hull City  [espn:401879216]
-    - 2026-12-05 Nottingham Forest - Brighton  [espn:401878747]
+voetbal/premier-league/2026-27: 79 with video, 90 played without video
     - 2026-12-06 Everton - Fulham  [espn:401879212]
     - 2026-12-12 Ipswich Town - Newcastle United  [espn:401878744]
     - 2026-12-12 Fulham - Brentford  [espn:401879206]
@@ -35,7 +32,10 @@ voetbal/premier-league/2026-27: 78 with video, 87 played without video
     - 2026-12-20 Sunderland - Crystal Palace  [espn:401878738]
     - 2026-12-20 Nottingham Forest - Everton  [espn:401879198]
     - 2026-12-26 Aston Villa - Leeds United  [espn:401878737]
-    ... and 72 older
+    - 2026-12-26 Fulham - Brighton  [espn:401878734]
+    - 2026-12-26 Ipswich Town - Brentford  [espn:401879196]
+    - 2026-12-26 Everton - Sunderland  [espn:401879197]
+    ... and 75 older
 voetbal/laliga/2026-27: 98 with video, 74 played without video
     - 2026-12-05 Rayo Vallecano - Levante  [espn:401882779]
     - 2026-12-05 Villarreal - Real Sociedad  [espn:401882777]

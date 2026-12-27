@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-27T19:47:11Z",
+ "updated": "2026-12-27T23:54:16Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -6874,7 +6874,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:384",
     "provider_name": "Crystal Palace",
@@ -6901,7 +6901,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-27T19:00:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "dPc3L8Zss6E",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
