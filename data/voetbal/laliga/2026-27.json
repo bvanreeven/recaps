@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2026-12-29T09:35:58Z",
+ "updated": "2026-12-29T18:00:43Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -7810,159 +7810,9 @@
    ]
   },
   {
-   "id": "espn:401882727",
-   "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:102",
-    "provider_name": "Villarreal",
-    "names": [
-     "Villarreal"
-    ],
-    "abbreviation": "VIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "display": "Villarreal"
-   },
-   "away": {
-    "id": "espn:96",
-    "provider_name": "Alavés",
-    "names": [
-     "Alavés"
-    ],
-    "abbreviation": "ALA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "display": "Alavés"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401882728",
-   "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:101",
-    "provider_name": "Rayo Vallecano",
-    "names": [
-     "Rayo",
-     "Rayo Vallecano"
-    ],
-    "abbreviation": "RAY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "display": "Rayo Vallecano"
-   },
-   "away": {
-    "id": "espn:243",
-    "provider_name": "Sevilla",
-    "names": [
-     "Sevilla"
-    ],
-    "abbreviation": "SEV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "display": "Sevilla"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401882729",
-   "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:87",
-    "provider_name": "Racing Santander",
-    "names": [
-     "Racing",
-     "Racing Santander"
-    ],
-    "abbreviation": "RAC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "display": "Racing Santander"
-   },
-   "away": {
-    "id": "espn:97",
-    "provider_name": "Osasuna",
-    "names": [
-     "Osasuna"
-    ],
-    "abbreviation": "OSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-    "display": "Osasuna"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401882730",
-   "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:99",
-    "provider_name": "Málaga",
-    "names": [
-     "Málaga"
-    ],
-    "abbreviation": "MCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "display": "Málaga"
-   },
-   "away": {
-    "id": "espn:86",
-    "provider_name": "Real Madrid",
-    "names": [
-     "Real Madrid"
-    ],
-    "abbreviation": "RMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "display": "Real Madrid"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401882731",
    "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
+   "start": "2027-01-15T20:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -7991,7 +7841,160 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
+     "start": "2027-01-15T20:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882727",
+   "kind": "match",
+   "start": "2027-01-16T13:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:102",
+    "provider_name": "Villarreal",
+    "names": [
+     "Villarreal"
+    ],
+    "abbreviation": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "display": "Villarreal"
+   },
+   "away": {
+    "id": "espn:96",
+    "provider_name": "Alavés",
+    "names": [
+     "Alavés"
+    ],
+    "abbreviation": "ALA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "display": "Alavés"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T13:00:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882736",
+   "kind": "match",
+   "start": "2027-01-16T15:15:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:1068",
+    "provider_name": "Atlético Madrid",
+    "names": [
+     "Atlético",
+     "Atlético Madrid"
+    ],
+    "abbreviation": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "display": "Atlético Madrid"
+   },
+   "away": {
+    "id": "espn:89",
+    "provider_name": "Real Sociedad",
+    "names": [
+     "Real Sociedad"
+    ],
+    "abbreviation": "RSO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "display": "Real Sociedad"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T15:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882735",
+   "kind": "match",
+   "start": "2027-01-16T17:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:244",
+    "provider_name": "Real Betis",
+    "names": [
+     "Betis",
+     "Real Betis"
+    ],
+    "abbreviation": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "display": "Real Betis"
+   },
+   "away": {
+    "id": "espn:90",
+    "provider_name": "Deportivo",
+    "names": [
+     "Depor",
+     "Deportivo",
+     "Deportivo A Coruña",
+     "Deportivo La Coruña"
+    ],
+    "abbreviation": "DEP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "display": "Deportivo La Coruña"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T17:30:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882730",
+   "kind": "match",
+   "start": "2027-01-16T20:00:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:99",
+    "provider_name": "Málaga",
+    "names": [
+     "Málaga"
+    ],
+    "abbreviation": "MCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "display": "Málaga"
+   },
+   "away": {
+    "id": "espn:86",
+    "provider_name": "Real Madrid",
+    "names": [
+     "Real Madrid"
+    ],
+    "abbreviation": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "display": "Real Madrid"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-16T20:00:00Z",
      "videos": []
     }
    ]
@@ -7999,7 +8002,7 @@
   {
    "id": "espn:401882732",
    "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
+   "start": "2027-01-17T13:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8031,7 +8034,7 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
+     "start": "2027-01-17T13:00:00Z",
      "videos": []
     }
    ]
@@ -8039,7 +8042,7 @@
   {
    "id": "espn:401882733",
    "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
+   "start": "2027-01-17T15:15:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -8069,7 +8072,45 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
+     "start": "2027-01-17T15:15:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401882728",
+   "kind": "match",
+   "start": "2027-01-17T17:30:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:101",
+    "provider_name": "Rayo Vallecano",
+    "names": [
+     "Rayo",
+     "Rayo Vallecano"
+    ],
+    "abbreviation": "RAY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "display": "Rayo Vallecano"
+   },
+   "away": {
+    "id": "espn:243",
+    "provider_name": "Sevilla",
+    "names": [
+     "Sevilla"
+    ],
+    "abbreviation": "SEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "display": "Sevilla"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-01-17T17:30:00Z",
      "videos": []
     }
    ]
@@ -8112,80 +8153,39 @@
    ]
   },
   {
-   "id": "espn:401882735",
+   "id": "espn:401882729",
    "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
+   "start": "2027-01-18T20:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:244",
-    "provider_name": "Real Betis",
+    "id": "espn:87",
+    "provider_name": "Racing Santander",
     "names": [
-     "Betis",
-     "Real Betis"
+     "Racing",
+     "Racing Santander"
     ],
-    "abbreviation": "BET",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "display": "Real Betis"
+    "abbreviation": "RAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "display": "Racing Santander"
    },
    "away": {
-    "id": "espn:90",
-    "provider_name": "Deportivo",
+    "id": "espn:97",
+    "provider_name": "Osasuna",
     "names": [
-     "Depor",
-     "Deportivo",
-     "Deportivo A Coruña",
-     "Deportivo La Coruña"
+     "Osasuna"
     ],
-    "abbreviation": "DEP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "display": "Deportivo La Coruña"
+    "abbreviation": "OSA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "display": "Osasuna"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401882736",
-   "kind": "match",
-   "start": "2027-01-17T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:1068",
-    "provider_name": "Atlético Madrid",
-    "names": [
-     "Atlético",
-     "Atlético Madrid"
-    ],
-    "abbreviation": "ATM",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "display": "Atlético Madrid"
-   },
-   "away": {
-    "id": "espn:89",
-    "provider_name": "Real Sociedad",
-    "names": [
-     "Real Sociedad"
-    ],
-    "abbreviation": "RSO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "display": "Real Sociedad"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-01-17T20:00:00Z",
+     "start": "2027-01-18T20:00:00Z",
      "videos": []
     }
    ]
