@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "premier-league",
  "season": "2026-27",
- "updated": "2026-12-30T21:23:53Z",
+ "updated": "2026-12-31T02:42:29Z",
  "events": [
   {
    "id": "espn:401879301",
@@ -7043,7 +7043,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:388",
     "provider_name": "Coventry City",
@@ -7081,7 +7081,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:361",
     "provider_name": "Newcastle United",
@@ -7185,7 +7185,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-30T19:30:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "D7mZa86-hP4",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
@@ -7196,7 +7201,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:384",
     "provider_name": "Crystal Palace",
@@ -7235,7 +7240,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:373",
     "provider_name": "Ipswich Town",
@@ -7273,7 +7278,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "live",
+   "status": "finished",
    "home": {
     "id": "espn:362",
     "provider_name": "Aston Villa",
@@ -7299,7 +7304,12 @@
      "id": "match",
      "label": "Samenvatting",
      "start": "2026-12-30T20:15:00Z",
-     "videos": []
+     "videos": [
+      {
+       "id": "NFOK3ztoZg0",
+       "channel": "Viaplay Sport"
+      }
+     ]
     }
    ]
   },
