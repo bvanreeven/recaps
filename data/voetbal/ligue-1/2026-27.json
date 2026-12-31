@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "ligue-1",
  "season": "2026-27",
- "updated": "2026-12-31T10:54:28Z",
+ "updated": "2026-12-31T18:45:52Z",
  "events": [
   {
    "id": "espn:401876489",
@@ -6613,47 +6613,9 @@
    ]
   },
   {
-   "id": "espn:401876314",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:179",
-    "provider_name": "Toulouse",
-    "names": [
-     "Toulouse"
-    ],
-    "abbreviation": "TOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-    "display": "Toulouse"
-   },
-   "away": {
-    "id": "espn:174",
-    "provider_name": "AS Monaco",
-    "names": [
-     "AS Monaco",
-     "Monaco"
-    ],
-    "abbreviation": "MON",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-    "display": "AS Monaco"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
    "id": "espn:401876315",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-13T19:45:00Z",
    "stage": "",
    "leg": null,
    "group": null,
@@ -6682,7 +6644,83 @@
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401876318",
+   "kind": "match",
+   "start": "2027-02-13T19:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:273",
+    "provider_name": "Lorient",
+    "names": [
+     "Lorient"
+    ],
+    "abbreviation": "LOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "display": "Lorient"
+   },
+   "away": {
+    "id": "espn:3236",
+    "provider_name": "Le Havre AC",
+    "names": [
+     "Le Havre",
+     "Le Havre AC"
+    ],
+    "abbreviation": "HAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+    "display": "Le Havre"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-13T19:45:00Z",
+     "videos": []
+    }
+   ]
+  },
+  {
+   "id": "espn:401876322",
+   "kind": "match",
+   "start": "2027-02-13T19:45:00Z",
+   "stage": "",
+   "leg": null,
+   "group": null,
+   "status": "scheduled",
+   "home": {
+    "id": "espn:172",
+    "provider_name": "AJ Auxerre",
+    "names": [
+     "AJ Auxerre",
+     "Auxerre"
+    ],
+    "abbreviation": "AUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+    "display": "AJ Auxerre"
+   },
+   "away": {
+    "id": "espn:180",
+    "provider_name": "Strasbourg",
+    "names": [
+     "Strasbourg"
+    ],
+    "abbreviation": "STR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "display": "Strasbourg"
+   },
+   "sessions": [
+    {
+     "id": "match",
+     "label": "Samenvatting",
+     "start": "2027-02-13T19:45:00Z",
      "videos": []
     }
    ]
@@ -6755,44 +6793,6 @@
     "abbreviation": "RCL",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
     "display": "Lens"
-   },
-   "sessions": [
-    {
-     "id": "match",
-     "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
-     "videos": []
-    }
-   ]
-  },
-  {
-   "id": "espn:401876318",
-   "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
-   "stage": "",
-   "leg": null,
-   "group": null,
-   "status": "scheduled",
-   "home": {
-    "id": "espn:273",
-    "provider_name": "Lorient",
-    "names": [
-     "Lorient"
-    ],
-    "abbreviation": "LOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-    "display": "Lorient"
-   },
-   "away": {
-    "id": "espn:3236",
-    "provider_name": "Le Havre AC",
-    "names": [
-     "Le Havre",
-     "Le Havre AC"
-    ],
-    "abbreviation": "HAC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-    "display": "Le Havre"
    },
    "sessions": [
     {
@@ -6922,39 +6922,39 @@
    ]
   },
   {
-   "id": "espn:401876322",
+   "id": "espn:401876314",
    "kind": "match",
-   "start": "2027-02-13T20:00:00Z",
+   "start": "2027-02-14T14:00:00Z",
    "stage": "",
    "leg": null,
    "group": null,
    "status": "scheduled",
    "home": {
-    "id": "espn:172",
-    "provider_name": "AJ Auxerre",
+    "id": "espn:179",
+    "provider_name": "Toulouse",
     "names": [
-     "AJ Auxerre",
-     "Auxerre"
+     "Toulouse"
     ],
-    "abbreviation": "AUX",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-    "display": "AJ Auxerre"
+    "abbreviation": "TOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+    "display": "Toulouse"
    },
    "away": {
-    "id": "espn:180",
-    "provider_name": "Strasbourg",
+    "id": "espn:174",
+    "provider_name": "AS Monaco",
     "names": [
-     "Strasbourg"
+     "AS Monaco",
+     "Monaco"
     ],
-    "abbreviation": "STR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-    "display": "Strasbourg"
+    "abbreviation": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "display": "AS Monaco"
    },
    "sessions": [
     {
      "id": "match",
      "label": "Samenvatting",
-     "start": "2027-02-13T20:00:00Z",
+     "start": "2027-02-14T14:00:00Z",
      "videos": []
     }
    ]
