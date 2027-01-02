@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2027-01-01T23:37:54Z",
+ "updated": "2027-01-02T06:13:09Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -12889,7 +12889,7 @@
      "Osasuna"
     ],
     "abbreviation": "OSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "logo": "",
     "display": "Osasuna"
    },
    "away": {
@@ -12899,7 +12899,7 @@
      "Alavés"
     ],
     "abbreviation": "ALA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "logo": "",
     "display": "Alavés"
    },
    "sessions": [
@@ -14908,7 +14908,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "logo": "",
     "display": "Real Betis"
    },
    "away": {

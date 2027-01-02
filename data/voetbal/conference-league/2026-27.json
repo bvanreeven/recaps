@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "conference-league",
  "season": "2026-27",
- "updated": "2027-01-01T23:37:54Z",
+ "updated": "2027-01-02T06:13:09Z",
  "events": [
   {
    "id": "espn:401877789",
@@ -1341,7 +1341,7 @@
      "Torpedo Kutaisi"
     ],
     "abbreviation": "TORP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/612.png",
+    "logo": "",
     "display": "Torpedo Kutaisi"
    },
    "away": {
@@ -5474,7 +5474,7 @@
      "Coleraine"
     ],
     "abbreviation": "COL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2723.png",
+    "logo": "",
     "display": "Coleraine"
    },
    "away": {
@@ -7182,7 +7182,7 @@
      "Rigas Futbola Skola"
     ],
     "abbreviation": "RFS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12030.png",
+    "logo": "",
     "display": "Rigas Futbola Skola"
    },
    "away": {
@@ -7192,7 +7192,7 @@
      "Jablonec"
     ],
     "abbreviation": "JABL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+    "logo": "https://a.espncdn.com/guid/fa39b55a-2a89-565a-3218-24d1c53c18d3/logos/default.png",
     "display": "Jablonec"
    },
    "sessions": [
@@ -8477,7 +8477,7 @@
      "KAA Gent"
     ],
     "abbreviation": "GENT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+    "logo": "",
     "display": "KAA Gent"
    },
    "away": {
@@ -9158,7 +9158,7 @@
      "København"
     ],
     "abbreviation": "KBH",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+    "logo": "https://a.espncdn.com/guid/f611b64c-ced9-f373-0087-86b56a63d7d6/logos/default.png",
     "display": "FC Kopenhagen"
    },
    "away": {
@@ -9618,7 +9618,7 @@
      "Vienna"
     ],
     "abbreviation": "VIE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1382.png",
+    "logo": "",
     "display": "Austria Vienna"
    },
    "away": {
