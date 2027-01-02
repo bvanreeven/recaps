@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "laliga",
  "season": "2026-27",
- "updated": "2027-01-02T06:13:09Z",
+ "updated": "2027-01-02T13:45:04Z",
  "events": [
   {
    "id": "espn:401882926",
@@ -7054,7 +7054,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "live",
    "home": {
     "id": "espn:101",
     "provider_name": "Rayo Vallecano",
@@ -12889,7 +12889,7 @@
      "Osasuna"
     ],
     "abbreviation": "OSA",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
     "display": "Osasuna"
    },
    "away": {
@@ -12899,7 +12899,7 @@
      "Alavés"
     ],
     "abbreviation": "ALA",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
     "display": "Alavés"
    },
    "sessions": [
@@ -14908,7 +14908,7 @@
      "Real Betis"
     ],
     "abbreviation": "BET",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "display": "Real Betis"
    },
    "away": {

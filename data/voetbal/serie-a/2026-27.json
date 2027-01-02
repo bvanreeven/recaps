@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "serie-a",
  "season": "2026-27",
- "updated": "2027-01-02T06:13:09Z",
+ "updated": "2027-01-02T13:45:04Z",
  "events": [
   {
    "id": "espn:401874745",
@@ -5522,7 +5522,7 @@
      "Udinese"
     ],
     "abbreviation": "UDI",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
     "display": "Udinese"
    },
    "sessions": [
@@ -6464,7 +6464,7 @@
    "stage": "",
    "leg": null,
    "group": null,
-   "status": "scheduled",
+   "status": "finished",
    "home": {
     "id": "espn:2925",
     "provider_name": "Cagliari",

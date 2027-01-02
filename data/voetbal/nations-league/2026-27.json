@@ -2,7 +2,7 @@
  "sport": "voetbal",
  "competition": "nations-league",
  "season": "2026-27",
- "updated": "2027-01-02T06:13:09Z",
+ "updated": "2027-01-02T13:45:04Z",
  "events": [
   {
    "id": "espn:401861047",
@@ -6514,7 +6514,7 @@
      "België"
     ],
     "abbreviation": "BEL",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
     "display": "België"
    },
    "away": {
@@ -6525,7 +6525,7 @@
      "Germany"
     ],
     "abbreviation": "GER",
-    "logo": "",
+    "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
     "display": "Duitsland"
    },
    "sessions": [
